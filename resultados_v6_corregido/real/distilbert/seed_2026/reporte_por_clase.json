@@ -1,0 +1,295 @@
+{
+  "Administración de Empresas (Mocoa)": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 2.0,
+    "n_real": 2,
+    "reportable": false
+  },
+  "Admisiones": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 4.0,
+    "n_real": 4,
+    "reportable": false
+  },
+  "Apoyo Psicosocial": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 0.0,
+    "n_real": 0,
+    "reportable": false
+  },
+  "Archivo Central": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 1.0,
+    "n_real": 1,
+    "reportable": false
+  },
+  "Articulación": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 0.0,
+    "n_real": 0,
+    "reportable": false
+  },
+  "Atención al Usuario": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 2.0,
+    "n_real": 2,
+    "reportable": false
+  },
+  "Biblioteca": {
+    "precision": 0.09090909090909091,
+    "recall": 1.0,
+    "f1-score": 0.16666666666666666,
+    "support": 1.0,
+    "n_real": 1,
+    "reportable": false
+  },
+  "Bienestar Universitario": {
+    "precision": 0.08333333333333333,
+    "recall": 0.07692307692307693,
+    "f1-score": 0.08,
+    "support": 13.0,
+    "n_real": 13,
+    "reportable": true
+  },
+  "Centro de Investigación": {
+    "precision": 0.2,
+    "recall": 0.23076923076923078,
+    "f1-score": 0.21428571428571427,
+    "support": 13.0,
+    "n_real": 13,
+    "reportable": true
+  },
+  "Comunicaciones": {
+    "precision": 0.08333333333333333,
+    "recall": 1.0,
+    "f1-score": 0.15384615384615385,
+    "support": 1.0,
+    "n_real": 1,
+    "reportable": false
+  },
+  "Consejo Académico": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 22.0,
+    "n_real": 22,
+    "reportable": true
+  },
+  "Consejo Directivo": {
+    "precision": 0.2,
+    "recall": 0.2857142857142857,
+    "f1-score": 0.23529411764705882,
+    "support": 7.0,
+    "n_real": 7,
+    "reportable": false
+  },
+  "Contratación": {
+    "precision": 0.53125,
+    "recall": 0.3695652173913043,
+    "f1-score": 0.4358974358974359,
+    "support": 46.0,
+    "n_real": 46,
+    "reportable": true
+  },
+  "Control Interno": {
+    "precision": 0.09090909090909091,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.16,
+    "support": 3.0,
+    "n_real": 3,
+    "reportable": false
+  },
+  "Egresados": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 0.0,
+    "n_real": 0,
+    "reportable": false
+  },
+  "Facultad TIC": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 7.0,
+    "n_real": 7,
+    "reportable": false
+  },
+  "Facultad de Administración, Ciencias Económicas y Contables": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 12.0,
+    "n_real": 12,
+    "reportable": true
+  },
+  "Facultad de Ingeniería y Ciencias Básicas": {
+    "precision": 0.16,
+    "recall": 0.14814814814814814,
+    "f1-score": 0.15384615384615385,
+    "support": 27.0,
+    "n_real": 27,
+    "reportable": true
+  },
+  "Gratuidad": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 0.0,
+    "n_real": 0,
+    "reportable": false
+  },
+  "Internacionalización": {
+    "precision": 0.5,
+    "recall": 0.25,
+    "f1-score": 0.3333333333333333,
+    "support": 4.0,
+    "n_real": 4,
+    "reportable": false
+  },
+  "Jardín Botánico": {
+    "precision": 1.0,
+    "recall": 0.2,
+    "f1-score": 0.3333333333333333,
+    "support": 5.0,
+    "n_real": 5,
+    "reportable": false
+  },
+  "Logística de Eventos": {
+    "precision": 0.3333333333333333,
+    "recall": 0.16666666666666666,
+    "f1-score": 0.2222222222222222,
+    "support": 30.0,
+    "n_real": 30,
+    "reportable": true
+  },
+  "Moodle": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 0.0,
+    "n_real": 0,
+    "reportable": false
+  },
+  "Planeación": {
+    "precision": 0.2,
+    "recall": 0.2,
+    "f1-score": 0.2,
+    "support": 5.0,
+    "n_real": 5,
+    "reportable": false
+  },
+  "Posgrados": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 0.0,
+    "n_real": 0,
+    "reportable": false
+  },
+  "Presupuesto": {
+    "precision": 0.25,
+    "recall": 0.3333333333333333,
+    "f1-score": 0.2857142857142857,
+    "support": 3.0,
+    "n_real": 3,
+    "reportable": false
+  },
+  "Rectoría": {
+    "precision": 0.2558139534883721,
+    "recall": 0.42857142857142855,
+    "f1-score": 0.32038834951456313,
+    "support": 77.0,
+    "n_real": 77,
+    "reportable": true
+  },
+  "Recursos Físicos y Mantenimiento": {
+    "precision": 0.09090909090909091,
+    "recall": 1.0,
+    "f1-score": 0.16666666666666666,
+    "support": 1.0,
+    "n_real": 1,
+    "reportable": false
+  },
+  "Registro y Control Académico": {
+    "precision": 0.2,
+    "recall": 0.18181818181818182,
+    "f1-score": 0.19047619047619047,
+    "support": 22.0,
+    "n_real": 22,
+    "reportable": true
+  },
+  "Secretaría Ejecutiva": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 4.0,
+    "n_real": 4,
+    "reportable": false
+  },
+  "Talento Humano": {
+    "precision": 0.6153846153846154,
+    "recall": 0.21052631578947367,
+    "f1-score": 0.3137254901960784,
+    "support": 76.0,
+    "n_real": 76,
+    "reportable": true
+  },
+  "Tesorería": {
+    "precision": 0.6666666666666666,
+    "recall": 0.1111111111111111,
+    "f1-score": 0.19047619047619047,
+    "support": 18.0,
+    "n_real": 18,
+    "reportable": true
+  },
+  "Ventanilla Única": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 15.0,
+    "n_real": 15,
+    "reportable": true
+  },
+  "Vicerrectoría Académica": {
+    "precision": 0.13043478260869565,
+    "recall": 0.15,
+    "f1-score": 0.13953488372093023,
+    "support": 40.0,
+    "n_real": 40,
+    "reportable": true
+  },
+  "Vicerrectoría Administrativa": {
+    "precision": 0.15384615384615385,
+    "recall": 0.03225806451612903,
+    "f1-score": 0.05333333333333334,
+    "support": 62.0,
+    "n_real": 62,
+    "reportable": true
+  },
+  "accuracy": 0.1988527724665392,
+  "macro avg": {
+    "precision": 0.1667463841349079,
+    "recall": 0.20120204935482963,
+    "f1-score": 0.12425830060503747,
+    "support": 523.0
+  },
+  "weighted avg": {
+    "precision": 0.2882437287798411,
+    "recall": 0.1988527724665392,
+    "f1-score": 0.20495036353238189,
+    "support": 523.0
+  }
+}

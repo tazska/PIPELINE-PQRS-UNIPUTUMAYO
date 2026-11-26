@@ -1,0 +1,277 @@
+{
+  "version": "v6",
+  "fuente": "../backup_ventanilaunica/pqrs_anonimizado.csv",
+  "filas_origen": 531,
+  "columnas_origen": [
+    "fecha",
+    "titulo",
+    "descripcion",
+    "tipo_pqrs",
+    "oficina_responsable",
+    "etiqueta"
+  ],
+  "oficinas_origen": 29,
+  "sin_oficina": 8,
+  "fecha_min": "2026-07-10T17:26:05.301000Z",
+  "fecha_max": "2026-11-09T19:34:13.124000Z",
+  "duplicados_titulo_desc": 37,
+  "max_desc_chars": 5306,
+  "mediana_desc_chars": 530,
+  "tipos_pqrs": {
+    "Petición": 516,
+    "Queja": 6,
+    "Reclamo": 6,
+    "Demanda": 2,
+    "Sugerencia": 1
+  },
+  "oficinas_no_mapeadas": {},
+  "clases_sin_datos_reales": [
+    "Apoyo Psicosocial",
+    "Articulación",
+    "Egresados",
+    "Moodle",
+    "Posgrados",
+    "Gratuidad"
+  ],
+  "distribucion_clases": [
+    {
+      "clase_id": "C01",
+      "clase_nombre": "Rectoría",
+      "n_real": 77,
+      "n_sintetico_objetivo": 450
+    },
+    {
+      "clase_id": "C02",
+      "clase_nombre": "Talento Humano",
+      "n_real": 76,
+      "n_sintetico_objetivo": 450
+    },
+    {
+      "clase_id": "C03",
+      "clase_nombre": "Vicerrectoría Administrativa",
+      "n_real": 62,
+      "n_sintetico_objetivo": 450
+    },
+    {
+      "clase_id": "C04",
+      "clase_nombre": "Contratación",
+      "n_real": 46,
+      "n_sintetico_objetivo": 400
+    },
+    {
+      "clase_id": "C05",
+      "clase_nombre": "Vicerrectoría Académica",
+      "n_real": 40,
+      "n_sintetico_objetivo": 373
+    },
+    {
+      "clase_id": "C06",
+      "clase_nombre": "Logística de Eventos",
+      "n_real": 30,
+      "n_sintetico_objetivo": 323
+    },
+    {
+      "clase_id": "C07",
+      "clase_nombre": "Facultad de Ingeniería y Ciencias Básicas",
+      "n_real": 27,
+      "n_sintetico_objetivo": 306
+    },
+    {
+      "clase_id": "C08",
+      "clase_nombre": "Registro y Control Académico",
+      "n_real": 22,
+      "n_sintetico_objetivo": 276
+    },
+    {
+      "clase_id": "C09",
+      "clase_nombre": "Consejo Académico",
+      "n_real": 22,
+      "n_sintetico_objetivo": 276
+    },
+    {
+      "clase_id": "C10",
+      "clase_nombre": "Tesorería",
+      "n_real": 18,
+      "n_sintetico_objetivo": 250
+    },
+    {
+      "clase_id": "C11",
+      "clase_nombre": "Ventanilla Única",
+      "n_real": 15,
+      "n_sintetico_objetivo": 228
+    },
+    {
+      "clase_id": "C12",
+      "clase_nombre": "Centro de Investigación",
+      "n_real": 13,
+      "n_sintetico_objetivo": 213
+    },
+    {
+      "clase_id": "C13",
+      "clase_nombre": "Bienestar Universitario",
+      "n_real": 13,
+      "n_sintetico_objetivo": 213
+    },
+    {
+      "clase_id": "C14",
+      "clase_nombre": "Facultad de Administración, Ciencias Económicas y Contables",
+      "n_real": 12,
+      "n_sintetico_objetivo": 204
+    },
+    {
+      "clase_id": "C15",
+      "clase_nombre": "Consejo Directivo",
+      "n_real": 7,
+      "n_sintetico_objetivo": 156
+    },
+    {
+      "clase_id": "C16",
+      "clase_nombre": "Facultad TIC",
+      "n_real": 7,
+      "n_sintetico_objetivo": 156
+    },
+    {
+      "clase_id": "C17",
+      "clase_nombre": "Planeación",
+      "n_real": 5,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C18",
+      "clase_nombre": "Jardín Botánico",
+      "n_real": 5,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C19",
+      "clase_nombre": "Secretaría Ejecutiva",
+      "n_real": 4,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C20",
+      "clase_nombre": "Internacionalización",
+      "n_real": 4,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C21",
+      "clase_nombre": "Presupuesto",
+      "n_real": 3,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C22",
+      "clase_nombre": "Control Interno",
+      "n_real": 3,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C23",
+      "clase_nombre": "Administración de Empresas (Mocoa)",
+      "n_real": 2,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C24",
+      "clase_nombre": "Admisiones",
+      "n_real": 4,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C25",
+      "clase_nombre": "Atención al Usuario",
+      "n_real": 2,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C26",
+      "clase_nombre": "Archivo Central",
+      "n_real": 1,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C27",
+      "clase_nombre": "Biblioteca",
+      "n_real": 1,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C28",
+      "clase_nombre": "Comunicaciones",
+      "n_real": 1,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C29",
+      "clase_nombre": "Recursos Físicos y Mantenimiento",
+      "n_real": 1,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C30",
+      "clase_nombre": "Apoyo Psicosocial",
+      "n_real": 0,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C31",
+      "clase_nombre": "Articulación",
+      "n_real": 0,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C32",
+      "clase_nombre": "Egresados",
+      "n_real": 0,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C33",
+      "clase_nombre": "Moodle",
+      "n_real": 0,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C34",
+      "clase_nombre": "Posgrados",
+      "n_real": 0,
+      "n_sintetico_objetivo": 150
+    },
+    {
+      "clase_id": "C35",
+      "clase_nombre": "Gratuidad",
+      "n_real": 0,
+      "n_sintetico_objetivo": 150
+    }
+  ],
+  "splits": {
+    "train": {
+      "filas": 385,
+      "clases": 35
+    },
+    "val": {
+      "filas": 70,
+      "clases": 35
+    },
+    "test": {
+      "filas": 105,
+      "clases": 35
+    },
+    "test_real": {
+      "filas": 523,
+      "clases": 29
+    }
+  },
+  "verificacion": {
+    "clases_faltantes_en_train": [],
+    "textos_exactos_compartidos": 0,
+    "grupos_compartidos": "no_calculado_en_bootstrap",
+    "reales_en_train": 0
+  },
+  "advertencias": [
+    "El bootstrap sintético es un andamiaje de ejecución, no el corpus Simula.",
+    "La auditoría manual de PII (50 registros, doble anotación) está pendiente.",
+    "Las 6 clases sin datos reales no admiten F1 por clase en la prueba real."
+  ]
+}

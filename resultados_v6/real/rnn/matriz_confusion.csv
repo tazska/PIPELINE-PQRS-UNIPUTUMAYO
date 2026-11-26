@@ -1,0 +1,36 @@
+﻿,Administración de Empresas (Mocoa),Admisiones,Apoyo Psicosocial,Archivo Central,Articulación,Atención al Usuario,Biblioteca,Bienestar Universitario,Centro de Investigación,Comunicaciones,Consejo Académico,Consejo Directivo,Contratación,Control Interno,Egresados,Facultad TIC,"Facultad de Administración, Ciencias Económicas y Contables",Facultad de Ingeniería y Ciencias Básicas,Gratuidad,Internacionalización,Jardín Botánico,Logística de Eventos,Moodle,Planeación,Posgrados,Presupuesto,Rectoría,Recursos Físicos y Mantenimiento,Registro y Control Académico,Secretaría Ejecutiva,Talento Humano,Tesorería,Ventanilla Única,Vicerrectoría Académica,Vicerrectoría Administrativa
+Administración de Empresas (Mocoa),0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Admisiones,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0
+Apoyo Psicosocial,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Archivo Central,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Articulación,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Atención al Usuario,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Biblioteca,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bienestar Universitario,0,0,2,0,1,0,0,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,3,0,0,0,0,0,0,3,0
+Centro de Investigación,0,0,3,0,1,0,0,3,0,1,2,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0
+Comunicaciones,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Consejo Académico,1,0,0,1,0,1,1,1,0,0,2,0,0,1,0,1,1,0,0,2,0,0,0,0,2,0,0,0,1,1,1,1,0,4,0
+Consejo Directivo,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1,0,1,0
+Contratación,3,0,2,3,1,3,4,0,0,0,3,2,0,2,0,0,1,1,0,1,0,0,0,1,2,1,3,0,4,2,0,2,2,2,1
+Control Interno,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Egresados,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Facultad TIC,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+"Facultad de Administración, Ciencias Económicas y Contables",0,0,1,0,0,0,0,2,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,2,0,1,0,1,0,0,0,0,2,0
+Facultad de Ingeniería y Ciencias Básicas,3,0,3,0,4,0,0,3,2,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,3,0,3,0,0,0,3,0,0,1,0
+Gratuidad,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Internacionalización,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jardín Botánico,0,0,1,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Logística de Eventos,0,1,2,1,0,2,9,2,0,1,0,0,0,3,0,1,0,0,0,0,0,3,0,0,1,0,0,1,1,0,0,0,0,2,0
+Moodle,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Planeación,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0
+Posgrados,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Presupuesto,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+Rectoría,2,0,1,1,4,3,1,1,1,1,3,0,0,14,0,1,1,2,0,1,1,0,1,2,1,0,6,0,10,0,1,2,1,2,13
+Recursos Físicos y Mantenimiento,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Registro y Control Académico,1,1,1,2,0,5,0,1,2,0,1,0,0,4,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,2,0
+Secretaría Ejecutiva,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1
+Talento Humano,1,2,2,3,2,0,2,0,7,0,1,1,0,1,0,1,1,3,0,6,1,0,1,2,11,1,1,0,0,6,11,1,1,5,2
+Tesorería,2,0,0,0,0,0,1,0,0,1,2,0,0,1,1,0,1,1,0,0,0,0,0,0,2,0,0,1,0,0,1,1,1,0,2
+Ventanilla Única,2,0,1,0,0,0,4,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,1,0,0,0,0,0,2,1,0,1,0
+Vicerrectoría Académica,1,1,2,1,2,3,1,3,0,0,2,0,0,3,0,2,2,1,2,2,1,0,0,1,1,0,2,0,1,1,0,0,0,5,0
+Vicerrectoría Administrativa,1,1,3,0,2,1,8,4,2,2,1,3,0,4,0,2,1,0,0,0,2,5,0,1,4,1,3,1,4,0,1,3,1,1,0

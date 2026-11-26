@@ -1,0 +1,351 @@
+﻿id,titulo,descripcion,tipo_pqrs,oficina_responsable,etiqueta,clase_id,clase_nombre,origen,modelo_generador,version_prompt,complejidad,hash_registro
+BT-C21-012,Información general - Presupuesto,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Presupuesto porque una persona pide conocer requisitos, horarios o canales para un trámite de presupuesto. Mi intención es obtener una respuesta de presupuesto sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Presupuesto,Presupuesto,C21,Presupuesto,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ca1f494d37094af0
+BT-C09-012,Información general - Consejo Académico,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Consejo Académico porque una persona pide conocer requisitos, horarios o canales para un trámite de consejo académico. Mi intención es obtener una respuesta de consejo académico sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Consejo Académico,Consejo Académico,C09,Consejo Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,e1d787fd91589638
+BT-C10-011,Reiteración o cierre - Tesorería,"Buenos días, respetuosamente.
+
+Me dirijo a Tesorería porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de tesorería sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Tesorería,Tesorería,C10,Tesorería,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,09c7135cab3ff2d5
+BT-C11-012,Información general - Ventanilla Única,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Ventanilla Única porque una persona pide conocer requisitos, horarios o canales para un trámite de ventanilla única. Mi intención es obtener una respuesta de ventanilla única sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Ventanilla Única,Ventanilla Única,C11,Ventanilla Única,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c8cf43e237522e52
+BT-C13-012,Información general - Bienestar Universitario,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Bienestar Universitario porque una persona pide conocer requisitos, horarios o canales para un trámite de bienestar universitario. Mi intención es obtener una respuesta de bienestar universitario sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Bienestar Universitario,Bienestar Universitario,C13,Bienestar Universitario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,6d6d429ea857a7b4
+BT-C25-012,Información general - Atención al Usuario,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Atención al Usuario porque una persona pide conocer requisitos, horarios o canales para un trámite de atención al usuario. Mi intención es obtener una respuesta de atención al usuario sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Atención al Usuario,Atención al Usuario,C25,Atención al Usuario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,80e182aa1d9306a7
+BT-C29-012,Información general - Recursos Físicos y Mantenimiento,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Recursos Físicos y Mantenimiento porque una persona pide conocer requisitos, horarios o canales para un trámite de recursos físicos y mantenimiento. Mi intención es obtener una respuesta de recursos físicos y mantenimiento sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Recursos Físicos y Mantenimiento,Recursos Físicos y Mantenimiento,C29,Recursos Físicos y Mantenimiento,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,37ce80b0d7f649e8
+BT-C35-012,Información general - Gratuidad,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Gratuidad porque una persona pide conocer requisitos, horarios o canales para un trámite de gratuidad. Mi intención es obtener una respuesta de gratuidad sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Gratuidad,Gratuidad,C35,Gratuidad,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,92fe364247ad5f18
+BT-C35-011,Reiteración o cierre - Gratuidad,"Buenos días, respetuosamente.
+
+Me dirijo a Gratuidad porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de gratuidad sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Gratuidad,Gratuidad,C35,Gratuidad,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,55b35699096490ff
+BT-C33-012,Información general - Moodle,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Moodle porque una persona pide conocer requisitos, horarios o canales para un trámite de moodle. Mi intención es obtener una respuesta de moodle sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Moodle,Moodle,C33,Moodle,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,efde4d6162f66ab4
+BT-C05-012,Información general - Vicerrectoría Académica,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Vicerrectoría Académica porque una persona pide conocer requisitos, horarios o canales para un trámite de vicerrectoría académica. Mi intención es obtener una respuesta de vicerrectoría académica sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Vicerrectoría Académica,Vicerrectoría Académica,C05,Vicerrectoría Académica,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,9f5a0cb25ce13b04
+BT-C25-011,Reiteración o cierre - Atención al Usuario,"Buenos días, respetuosamente.
+
+Me dirijo a Atención al Usuario porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de atención al usuario sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Atención al Usuario,Atención al Usuario,C25,Atención al Usuario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,06378e5bf92ce666
+BT-C05-011,Reiteración o cierre - Vicerrectoría Académica,"Buenos días, respetuosamente.
+
+Me dirijo a Vicerrectoría Académica porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de vicerrectoría académica sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Vicerrectoría Académica,Vicerrectoría Académica,C05,Vicerrectoría Académica,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,f4811ff4a00d5ba8
+BT-C12-012,Información general - Centro de Investigación,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Centro de Investigación porque una persona pide conocer requisitos, horarios o canales para un trámite de centro de investigación. Mi intención es obtener una respuesta de centro de investigación sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Centro de Investigación,Centro de Investigación,C12,Centro de Investigación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,e3f55cee461c2324
+BT-C15-011,Reiteración o cierre - Consejo Directivo,"Buenos días, respetuosamente.
+
+Me dirijo a Consejo Directivo porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de consejo directivo sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Consejo Directivo,Consejo Directivo,C15,Consejo Directivo,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,55d2914da11a3ad7
+BT-C01-011,Reiteración o cierre - Rectoría,"Buenos días, respetuosamente.
+
+Me dirijo a Rectoría porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de rectoría sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Rectoría,Rectoría,C01,Rectoría,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,df4db79f37a7042d
+BT-C20-012,Información general - Internacionalización,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Internacionalización porque una persona pide conocer requisitos, horarios o canales para un trámite de internacionalización. Mi intención es obtener una respuesta de internacionalización sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Internacionalización,Internacionalización,C20,Internacionalización,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,631e546014c7ea6b
+BT-C13-011,Reiteración o cierre - Bienestar Universitario,"Buenos días, respetuosamente.
+
+Me dirijo a Bienestar Universitario porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de bienestar universitario sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Bienestar Universitario,Bienestar Universitario,C13,Bienestar Universitario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,3b553b86ceffeb0d
+BT-C26-012,Información general - Archivo Central,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Archivo Central porque una persona pide conocer requisitos, horarios o canales para un trámite de archivo central. Mi intención es obtener una respuesta de archivo central sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Archivo Central,Archivo Central,C26,Archivo Central,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ac5eea9f78564c22
+BT-C08-012,Información general - Registro y Control Académico,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Registro y Control Académico porque una persona pide conocer requisitos, horarios o canales para un trámite de registro y control académico. Mi intención es obtener una respuesta de registro y control académico sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Registro y Control Académico,Registro y Control Académico,C08,Registro y Control Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1dc8317e1416bfcb
+BT-C28-012,Información general - Comunicaciones,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Comunicaciones porque una persona pide conocer requisitos, horarios o canales para un trámite de comunicaciones. Mi intención es obtener una respuesta de comunicaciones sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Comunicaciones,Comunicaciones,C28,Comunicaciones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,30992e2167cbd731
+BT-C22-012,Información general - Control Interno,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Control Interno porque una persona pide conocer requisitos, horarios o canales para un trámite de control interno. Mi intención es obtener una respuesta de control interno sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Control Interno,Control Interno,C22,Control Interno,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,987c876e8bb1b6a1
+BT-C26-011,Reiteración o cierre - Archivo Central,"Buenos días, respetuosamente.
+
+Me dirijo a Archivo Central porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de archivo central sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Archivo Central,Archivo Central,C26,Archivo Central,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,2e8ab7a8d2a422ff
+BT-C17-012,Información general - Planeación,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Planeación porque una persona pide conocer requisitos, horarios o canales para un trámite de planeación. Mi intención es obtener una respuesta de planeación sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Planeación,Planeación,C17,Planeación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,afc7b3dc2fbf0e01
+BT-C34-012,Información general - Posgrados,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Posgrados porque una persona pide conocer requisitos, horarios o canales para un trámite de posgrados. Mi intención es obtener una respuesta de posgrados sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Posgrados,Posgrados,C34,Posgrados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,737bd97704eb36db
+BT-C21-011,Reiteración o cierre - Presupuesto,"Buenos días, respetuosamente.
+
+Me dirijo a Presupuesto porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de presupuesto sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Presupuesto,Presupuesto,C21,Presupuesto,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1eea8417e7dd10a2
+BT-C19-011,Reiteración o cierre - Secretaría Ejecutiva,"Buenos días, respetuosamente.
+
+Me dirijo a Secretaría Ejecutiva porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de secretaría ejecutiva sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Secretaría Ejecutiva,Secretaría Ejecutiva,C19,Secretaría Ejecutiva,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1cfea3b83a7eb385
+BT-C06-012,Información general - Logística de Eventos,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Logística de Eventos porque una persona pide conocer requisitos, horarios o canales para un trámite de logística de eventos. Mi intención es obtener una respuesta de logística de eventos sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Logística de Eventos,Logística de Eventos,C06,Logística de Eventos,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,bd83d6e6dcb2aeef
+BT-C14-012,"Información general - Facultad de Administración, Ciencias Económicas y Contables","Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Facultad de Administración, Ciencias Económicas y Contables porque una persona pide conocer requisitos, horarios o canales para un trámite de facultad de administración, ciencias económicas y contables. Mi intención es obtener una respuesta de facultad de administración, ciencias económicas y contables sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,"Facultad de Administración, Ciencias Económicas y Contables","Facultad de Administración, Ciencias Económicas y Contables",C14,"Facultad de Administración, Ciencias Económicas y Contables",bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,678673c06794e230
+BT-C04-012,Información general - Contratación,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Contratación porque una persona pide conocer requisitos, horarios o canales para un trámite de contratación. Mi intención es obtener una respuesta de contratación sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Contratación,Contratación,C04,Contratación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ef01f7f2297c2f05
+BT-C34-011,Reiteración o cierre - Posgrados,"Buenos días, respetuosamente.
+
+Me dirijo a Posgrados porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de posgrados sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Posgrados,Posgrados,C34,Posgrados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,54254b1c5e036cd0
+BT-C24-012,Información general - Admisiones,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Admisiones porque una persona pide conocer requisitos, horarios o canales para un trámite de admisiones. Mi intención es obtener una respuesta de admisiones sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Admisiones,Admisiones,C24,Admisiones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,9c2b0223f50dff34
+BT-C33-011,Reiteración o cierre - Moodle,"Buenos días, respetuosamente.
+
+Me dirijo a Moodle porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de moodle sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Moodle,Moodle,C33,Moodle,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,e6aac5fb3348fcd7
+BT-C07-012,Información general - Facultad de Ingeniería y Ciencias Básicas,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Facultad de Ingeniería y Ciencias Básicas porque una persona pide conocer requisitos, horarios o canales para un trámite de facultad de ingeniería y ciencias básicas. Mi intención es obtener una respuesta de facultad de ingeniería y ciencias básicas sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,C07,Facultad de Ingeniería y Ciencias Básicas,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,89dc1e63cda13f6e
+BT-C18-012,Información general - Jardín Botánico,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Jardín Botánico porque una persona pide conocer requisitos, horarios o canales para un trámite de jardín botánico. Mi intención es obtener una respuesta de jardín botánico sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Jardín Botánico,Jardín Botánico,C18,Jardín Botánico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,7ca3ee5fce2ff02c
+BT-C23-012,Información general - Administración de Empresas (Mocoa),"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Administración de Empresas (Mocoa) porque una persona pide conocer requisitos, horarios o canales para un trámite de administración de empresas (mocoa). Mi intención es obtener una respuesta de administración de empresas (mocoa) sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Administración de Empresas (Mocoa),Administración de Empresas (Mocoa),C23,Administración de Empresas (Mocoa),bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c39db95d2d669d98
+BT-C09-011,Reiteración o cierre - Consejo Académico,"Buenos días, respetuosamente.
+
+Me dirijo a Consejo Académico porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de consejo académico sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Consejo Académico,Consejo Académico,C09,Consejo Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,3a0db8571715966c
+BT-C04-011,Reiteración o cierre - Contratación,"Buenos días, respetuosamente.
+
+Me dirijo a Contratación porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de contratación sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Contratación,Contratación,C04,Contratación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,040b20e435e6e900
+BT-C08-011,Reiteración o cierre - Registro y Control Académico,"Buenos días, respetuosamente.
+
+Me dirijo a Registro y Control Académico porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de registro y control académico sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Registro y Control Académico,Registro y Control Académico,C08,Registro y Control Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,663e83420b156630
+BT-C23-011,Reiteración o cierre - Administración de Empresas (Mocoa),"Buenos días, respetuosamente.
+
+Me dirijo a Administración de Empresas (Mocoa) porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de administración de empresas (mocoa) sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Administración de Empresas (Mocoa),Administración de Empresas (Mocoa),C23,Administración de Empresas (Mocoa),bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,159200f47d60e1a4
+BT-C14-011,"Reiteración o cierre - Facultad de Administración, Ciencias Económicas y Contables","Buenos días, respetuosamente.
+
+Me dirijo a Facultad de Administración, Ciencias Económicas y Contables porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de facultad de administración, ciencias económicas y contables sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,"Facultad de Administración, Ciencias Económicas y Contables","Facultad de Administración, Ciencias Económicas y Contables",C14,"Facultad de Administración, Ciencias Económicas y Contables",bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,e0a9e143b71b73d1
+BT-C27-012,Información general - Biblioteca,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Biblioteca porque una persona pide conocer requisitos, horarios o canales para un trámite de biblioteca. Mi intención es obtener una respuesta de biblioteca sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Biblioteca,Biblioteca,C27,Biblioteca,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,5ec2df4b8956a255
+BT-C22-011,Reiteración o cierre - Control Interno,"Buenos días, respetuosamente.
+
+Me dirijo a Control Interno porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de control interno sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Control Interno,Control Interno,C22,Control Interno,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,9a5b3077668d71c3
+BT-C07-011,Reiteración o cierre - Facultad de Ingeniería y Ciencias Básicas,"Buenos días, respetuosamente.
+
+Me dirijo a Facultad de Ingeniería y Ciencias Básicas porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de facultad de ingeniería y ciencias básicas sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,C07,Facultad de Ingeniería y Ciencias Básicas,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,580abba9c7c741b5
+BT-C31-012,Información general - Articulación,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Articulación porque una persona pide conocer requisitos, horarios o canales para un trámite de articulación. Mi intención es obtener una respuesta de articulación sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Articulación,Articulación,C31,Articulación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1dedd59b8c890b0b
+BT-C03-012,Información general - Vicerrectoría Administrativa,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Vicerrectoría Administrativa porque una persona pide conocer requisitos, horarios o canales para un trámite de vicerrectoría administrativa. Mi intención es obtener una respuesta de vicerrectoría administrativa sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Vicerrectoría Administrativa,Vicerrectoría Administrativa,C03,Vicerrectoría Administrativa,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,363731c2d098c36b
+BT-C18-011,Reiteración o cierre - Jardín Botánico,"Buenos días, respetuosamente.
+
+Me dirijo a Jardín Botánico porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de jardín botánico sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Jardín Botánico,Jardín Botánico,C18,Jardín Botánico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,2bd9559abbfaf8fa
+BT-C01-012,Información general - Rectoría,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Rectoría porque una persona pide conocer requisitos, horarios o canales para un trámite de rectoría. Mi intención es obtener una respuesta de rectoría sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Rectoría,Rectoría,C01,Rectoría,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,afafbb4c23db3ba2
+BT-C02-012,Información general - Talento Humano,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Talento Humano porque una persona pide conocer requisitos, horarios o canales para un trámite de talento humano. Mi intención es obtener una respuesta de talento humano sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Talento Humano,Talento Humano,C02,Talento Humano,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,fa301428ec4387da
+BT-C28-011,Reiteración o cierre - Comunicaciones,"Buenos días, respetuosamente.
+
+Me dirijo a Comunicaciones porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de comunicaciones sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Comunicaciones,Comunicaciones,C28,Comunicaciones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,cc63a2975c48ca56
+BT-C32-011,Reiteración o cierre - Egresados,"Buenos días, respetuosamente.
+
+Me dirijo a Egresados porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de egresados sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Egresados,Egresados,C32,Egresados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,5a52274afad11237
+BT-C11-011,Reiteración o cierre - Ventanilla Única,"Buenos días, respetuosamente.
+
+Me dirijo a Ventanilla Única porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de ventanilla única sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Ventanilla Única,Ventanilla Única,C11,Ventanilla Única,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,b64d7e90e042b98d
+BT-C17-011,Reiteración o cierre - Planeación,"Buenos días, respetuosamente.
+
+Me dirijo a Planeación porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de planeación sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Planeación,Planeación,C17,Planeación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,a3f8c7d7e23780e6
+BT-C02-011,Reiteración o cierre - Talento Humano,"Buenos días, respetuosamente.
+
+Me dirijo a Talento Humano porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de talento humano sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Talento Humano,Talento Humano,C02,Talento Humano,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,0096f44c4c621558
+BT-C19-012,Información general - Secretaría Ejecutiva,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Secretaría Ejecutiva porque una persona pide conocer requisitos, horarios o canales para un trámite de secretaría ejecutiva. Mi intención es obtener una respuesta de secretaría ejecutiva sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Secretaría Ejecutiva,Secretaría Ejecutiva,C19,Secretaría Ejecutiva,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,033d9e8848ef95bb
+BT-C10-012,Información general - Tesorería,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Tesorería porque una persona pide conocer requisitos, horarios o canales para un trámite de tesorería. Mi intención es obtener una respuesta de tesorería sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Tesorería,Tesorería,C10,Tesorería,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,76bb59bdce6d96be
+BT-C24-011,Reiteración o cierre - Admisiones,"Buenos días, respetuosamente.
+
+Me dirijo a Admisiones porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de admisiones sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Admisiones,Admisiones,C24,Admisiones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,f9f988aba0f718ae
+BT-C12-011,Reiteración o cierre - Centro de Investigación,"Buenos días, respetuosamente.
+
+Me dirijo a Centro de Investigación porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de centro de investigación sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Centro de Investigación,Centro de Investigación,C12,Centro de Investigación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,f5c515ad59141c52
+BT-C15-012,Información general - Consejo Directivo,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Consejo Directivo porque una persona pide conocer requisitos, horarios o canales para un trámite de consejo directivo. Mi intención es obtener una respuesta de consejo directivo sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Consejo Directivo,Consejo Directivo,C15,Consejo Directivo,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,e9058d26df357573
+BT-C16-011,Reiteración o cierre - Facultad TIC,"Buenos días, respetuosamente.
+
+Me dirijo a Facultad TIC porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de facultad tic sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Facultad TIC,Facultad TIC,C16,Facultad TIC,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,60ca700cf34f1a6c
+BT-C03-011,Reiteración o cierre - Vicerrectoría Administrativa,"Buenos días, respetuosamente.
+
+Me dirijo a Vicerrectoría Administrativa porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de vicerrectoría administrativa sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Vicerrectoría Administrativa,Vicerrectoría Administrativa,C03,Vicerrectoría Administrativa,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,d4b3fe578b640000
+BT-C30-012,Información general - Apoyo Psicosocial,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Apoyo Psicosocial porque una persona pide conocer requisitos, horarios o canales para un trámite de apoyo psicosocial. Mi intención es obtener una respuesta de apoyo psicosocial sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Apoyo Psicosocial,Apoyo Psicosocial,C30,Apoyo Psicosocial,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,2242d8b107add215
+BT-C32-012,Información general - Egresados,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Egresados porque una persona pide conocer requisitos, horarios o canales para un trámite de egresados. Mi intención es obtener una respuesta de egresados sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Egresados,Egresados,C32,Egresados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,cd9e583ff9c228fb
+BT-C27-011,Reiteración o cierre - Biblioteca,"Buenos días, respetuosamente.
+
+Me dirijo a Biblioteca porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de biblioteca sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Biblioteca,Biblioteca,C27,Biblioteca,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,d062b9de4e883d8c
+BT-C06-011,Reiteración o cierre - Logística de Eventos,"Buenos días, respetuosamente.
+
+Me dirijo a Logística de Eventos porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de logística de eventos sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Logística de Eventos,Logística de Eventos,C06,Logística de Eventos,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,cdbc149e6f6519c5
+BT-C20-011,Reiteración o cierre - Internacionalización,"Buenos días, respetuosamente.
+
+Me dirijo a Internacionalización porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de internacionalización sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Internacionalización,Internacionalización,C20,Internacionalización,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,54886758ed20c27e
+BT-C30-011,Reiteración o cierre - Apoyo Psicosocial,"Buenos días, respetuosamente.
+
+Me dirijo a Apoyo Psicosocial porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de apoyo psicosocial sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Apoyo Psicosocial,Apoyo Psicosocial,C30,Apoyo Psicosocial,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,8205df09e25c0a84
+BT-C16-012,Información general - Facultad TIC,"Me dirijo a ustedes de manera respetuosa.
+
+Me dirijo a Facultad TIC porque una persona pide conocer requisitos, horarios o canales para un trámite de facultad tic. Mi intención es obtener una respuesta de facultad tic sobre información general. El caso involucra a ciudadano o estudiante y tiene urgencia baja. Espero como resultado: respuesta informativa con enlaces y pasos.
+
+Quedo atento a su respuesta.",Petición,Facultad TIC,Facultad TIC,C16,Facultad TIC,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,b824d11f92ff12f6
+BT-C29-011,Reiteración o cierre - Recursos Físicos y Mantenimiento,"Buenos días, respetuosamente.
+
+Me dirijo a Recursos Físicos y Mantenimiento porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de recursos físicos y mantenimiento sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Recursos Físicos y Mantenimiento,Recursos Físicos y Mantenimiento,C29,Recursos Físicos y Mantenimiento,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,8956505c1bb9937d
+BT-C31-011,Reiteración o cierre - Articulación,"Buenos días, respetuosamente.
+
+Me dirijo a Articulación porque el solicitante reitera un caso o pide confirmar el cierre. Mi intención es obtener una respuesta de articulación sobre reiteración o cierre. El caso involucra a peticionario y tiene urgencia media. Espero como resultado: estado actualizado y compromiso de cierre.
+
+Gracias por su atención.",Petición,Articulación,Articulación,C31,Articulación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,597058bab32e4aee

@@ -1,0 +1,19 @@
+{
+  "modelo": "GRU",
+  "familia": "clasico",
+  "n_muestras_evaluadas": 1123,
+  "n_clases": 35,
+  "accuracy": 0.7702582368655387,
+  "precision_weighted": 0.7667771120862337,
+  "recall_weighted": 0.7702582368655387,
+  "f1_weighted": 0.7662885849932558,
+  "f1_macro": 0.77756414543142,
+  "accuracy_top3": 0.8682101513802315,
+  "tasa_enrutamiento_correcto": 0.7702582368655387,
+  "tiempo_inferencia_ms_por_solicitud": 0.3087511059664779,
+  "tiempo_total_segundos": 0.3467274920003547,
+  "umbral_confianza": 0.6,
+  "cobertura_automatica": 0.8780053428317008,
+  "accuracy_sobre_umbral": 0.8427991886409736,
+  "confianza_promedio": 0.8881467580795288
+}

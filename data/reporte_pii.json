@@ -1,0 +1,17 @@
+{
+  "metodo": "marcadores tipados + regex (correo, teléfono, URL, documento)",
+  "registros_con_pii": 481,
+  "por_marcador": {
+    "PERSONA": 479,
+    "CEDULA": 140,
+    "CORREO": 143,
+    "TELEFONO": 78,
+    "NUMERO": 96,
+    "DIRECCION": 58,
+    "URL": 52
+  },
+  "restos_sin_enmascarar": {},
+  "auditoria_manual_pendiente": true,
+  "meta_recall": 0.98,
+  "meta_precision": 0.95
+}

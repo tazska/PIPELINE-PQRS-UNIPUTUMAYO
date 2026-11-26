@@ -1,0 +1,14 @@
+# Corpus grandes y artefactos binarios -> Git LFS
+# (ejecuta `git lfs install` antes de `git add` si quieres usarlos con LFS)
+data/sintetico/**/*.csv filter=lfs diff=lfs merge=lfs -text
+data/catalogo_oficinas_v6.csv filter=lfs diff=lfs merge=lfs -text
+data/taxonomias_v6.json filter=lfs diff=lfs merge=lfs -text
+data/crudo/*.csv filter=lfs diff=lfs merge=lfs -text
+resultados_v6/**/*.npz filter=lfs diff=lfs merge=lfs -text
+resultados_v6_corregido/**/*.npz filter=lfs diff=lfs merge=lfs -text
+modelos_v6/** filter=lfs diff=lfs merge=lfs -text
+
+# No normalizar finales de línea en datos
+*.csv -text
+*.json -text
+*.ipynb -text

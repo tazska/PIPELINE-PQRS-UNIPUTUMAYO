@@ -1,0 +1,19 @@
+{
+  "modelo": "ALBETO",
+  "familia": "transformer",
+  "n_muestras_evaluadas": 1123,
+  "n_clases": 35,
+  "accuracy": 0.7791629563668745,
+  "precision_weighted": 0.7884395287468943,
+  "recall_weighted": 0.7791629563668745,
+  "f1_weighted": 0.780217586929863,
+  "f1_macro": 0.7996323828159291,
+  "accuracy_top3": 0.8575244879786287,
+  "tasa_enrutamiento_correcto": 0.7791629563668745,
+  "tiempo_inferencia_ms_por_solicitud": 20.573083372215812,
+  "tiempo_total_segundos": 23.103572626998357,
+  "umbral_confianza": 0.6,
+  "cobertura_automatica": 0.9528049866429208,
+  "accuracy_sobre_umbral": 0.8102803738317756,
+  "confianza_promedio": 0.9500041007995605
+}

@@ -1,0 +1,161 @@
+Dispositivo: cuda
+[CodificadorOficinas] 35 clases, construidas solo desde train.
+Sintético train=5298 | reales=523 en 29 clases | grupos=483
+/home/taszka/Documents/TESISI/COLAB NOTEBOOK/pqrs_v6_afterimage/.venv/lib/python3.13/site-packages/sklearn/model_selection/_split.py:1036: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+
+=== Parte 1/5: prueba=106 reales ===
+  entrenamiento=7063 (reales distintos=353) | calibración=64
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 23374.41it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: dccuchile/distilbert-base-spanish-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  época  1 | pérdida 3.0467 | exactitud calibración 0.344
+  época  2 | pérdida 1.0047 | exactitud calibración 0.438
+  época  3 | pérdida 0.5065 | exactitud calibración 0.484
+  época  4 | pérdida 0.3246 | exactitud calibración 0.469
+  época  5 | pérdida 0.2215 | exactitud calibración 0.469
+  época  6 | pérdida 0.1432 | exactitud calibración 0.438
+  parada temprana en la época 6
+  exactitud en la parte 1: 0.500 | T=1.50 | 25.7 min
+
+=== Parte 2/5: prueba=105 reales ===
+  entrenamiento=7073 (reales distintos=355) | calibración=63
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 14007.63it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: dccuchile/distilbert-base-spanish-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  época  1 | pérdida 3.0165 | exactitud calibración 0.460
+  época  2 | pérdida 1.0145 | exactitud calibración 0.508
+  época  3 | pérdida 0.5126 | exactitud calibración 0.429
+  época  4 | pérdida 0.3327 | exactitud calibración 0.444
+  época  5 | pérdida 0.2424 | exactitud calibración 0.413
+  parada temprana en la época 5
+  exactitud en la parte 2: 0.448 | T=1.22 | 21.2 min
+
+=== Parte 3/5: prueba=104 reales ===
+  entrenamiento=7098 (reales distintos=360) | calibración=59
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 14215.09it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: dccuchile/distilbert-base-spanish-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  época  1 | pérdida 3.0459 | exactitud calibración 0.356
+  época  2 | pérdida 1.0465 | exactitud calibración 0.525
+  época  3 | pérdida 0.5154 | exactitud calibración 0.492
+  época  4 | pérdida 0.3449 | exactitud calibración 0.525
+  época  5 | pérdida 0.2395 | exactitud calibración 0.508
+  parada temprana en la época 5
+  exactitud en la parte 3: 0.452 | T=1.10 | 19.9 min
+
+=== Parte 4/5: prueba=104 reales ===
+  entrenamiento=7093 (reales distintos=359) | calibración=60
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 14870.25it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: dccuchile/distilbert-base-spanish-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  época  1 | pérdida 3.0331 | exactitud calibración 0.467
+  época  2 | pérdida 1.0109 | exactitud calibración 0.550
+  época  3 | pérdida 0.5187 | exactitud calibración 0.467
+  época  4 | pérdida 0.3207 | exactitud calibración 0.500
+  época  5 | pérdida 0.2226 | exactitud calibración 0.483
+  parada temprana en la época 5
+  exactitud en la parte 4: 0.481 | T=1.11 | 20.0 min
+
+=== Parte 5/5: prueba=104 reales ===
+  entrenamiento=7093 (reales distintos=359) | calibración=60
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 20114.64it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: dccuchile/distilbert-base-spanish-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_projector.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  época  1 | pérdida 3.0354 | exactitud calibración 0.333
+  época  2 | pérdida 1.0197 | exactitud calibración 0.417
+  época  3 | pérdida 0.5151 | exactitud calibración 0.417
+  época  4 | pérdida 0.3347 | exactitud calibración 0.433
+  época  5 | pérdida 0.2308 | exactitud calibración 0.483
+  época  6 | pérdida 0.1522 | exactitud calibración 0.500
+  época  7 | pérdida 0.1088 | exactitud calibración 0.467
+  época  8 | pérdida 0.0693 | exactitud calibración 0.467
+  época  9 | pérdida 0.0480 | exactitud calibración 0.450
+  parada temprana en la época 9
+  exactitud en la parte 5: 0.471 | T=2.09 | 35.2 min
+
+================ RESUMEN ================
+Exactitud          0.4704
+F1 macro (29)      0.3290
+Top-3              0.6807
+ECE                0.2143 -> calibrado 0.0680
+Umbral 0,6 sin calibrar: cobertura 0.606 | acierto 0.568 | reducción 0.344
+Umbral 0,6 calibrado:    cobertura 0.415 | acierto 0.650 | reducción 0.270
+Original (sin reales): exactitud 0.2447 | F1 macro 0.1642 | McNemar p=9.962e-21
+[OK] /home/taszka/Documents/TESISI/COLAB NOTEBOOK/pqrs_v6_afterimage/resultados_v6_cv_real/distilbeto/sintetico_mas_reales/seed_42

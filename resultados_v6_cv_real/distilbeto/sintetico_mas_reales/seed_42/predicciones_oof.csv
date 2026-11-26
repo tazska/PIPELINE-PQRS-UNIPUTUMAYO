@@ -1,0 +1,524 @@
+﻿clase_nombre,predicho,confianza,confianza_calibrada,parte
+Talento Humano,Ventanilla Única,0.4047564,0.22195147,1
+Admisiones,Admisiones,0.6987395,0.38078654,1
+Admisiones,Admisiones,0.8468586,0.7786116,3
+Admisiones,Admisiones,0.9562494,0.4684184,5
+Ventanilla Única,Vicerrectoría Académica,0.15294679,0.13610578,3
+Planeación,Talento Humano,0.61186683,0.53447056,3
+Planeación,Talento Humano,0.46903428,0.3939596,4
+Talento Humano,Talento Humano,0.7004037,0.6119604,4
+Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Académica,0.31945872,0.27903223,3
+Talento Humano,Talento Humano,0.8852821,0.754331,2
+Bienestar Universitario,Bienestar Universitario,0.72665846,0.5683872,2
+Talento Humano,Talento Humano,0.22177726,0.17460202,2
+Talento Humano,Talento Humano,0.93947387,0.69609165,1
+Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.64054334,0.49553186,2
+Internacionalización,Internacionalización,0.5995368,0.52487147,4
+Internacionalización,Bienestar Universitario,0.37167448,0.28854704,2
+Vicerrectoría Académica,Vicerrectoría Académica,0.19069035,0.15285341,2
+Talento Humano,Talento Humano,0.99738926,0.76568294,5
+Vicerrectoría Administrativa,"Facultad de Administración, Ciencias Económicas y Contables",0.94058573,0.43547437,5
+Control Interno,"Facultad de Administración, Ciencias Económicas y Contables",0.9913053,0.6583577,5
+Talento Humano,Talento Humano,0.9971003,0.7560443,5
+Talento Humano,Talento Humano,0.9966468,0.7419801,5
+Talento Humano,Talento Humano,0.68738884,0.60623425,3
+Vicerrectoría Académica,Vicerrectoría Académica,0.37691924,0.33157256,4
+Atención al Usuario,"Facultad de Administración, Ciencias Económicas y Contables",0.20751406,0.18453115,4
+Talento Humano,Talento Humano,0.927746,0.8767943,4
+Contratación,Contratación,0.88034254,0.8221888,3
+Contratación,Contratación,0.38220432,0.29375482,2
+Talento Humano,Talento Humano,0.8197564,0.7457827,4
+Talento Humano,Registro y Control Académico,0.7656063,0.47074178,1
+"Facultad de Administración, Ciencias Económicas y Contables",Facultad de Ingeniería y Ciencias Básicas,0.34478006,0.12689961,5
+Talento Humano,Talento Humano,0.96868044,0.7759701,1
+Talento Humano,Talento Humano,0.44559038,0.30368933,1
+Talento Humano,Talento Humano,0.99606067,0.7434835,5
+Centro de Investigación,Logística de Eventos,0.34997803,0.27283585,2
+Rectoría,Vicerrectoría Académica,0.28223374,0.22813688,2
+Talento Humano,Vicerrectoría Administrativa,0.24954136,0.22001462,3
+Vicerrectoría Administrativa,Rectoría,0.63784456,0.4064161,1
+Administración de Empresas (Mocoa),Tesorería,0.87850434,0.60525274,1
+Talento Humano,Contratación,0.8756465,0.8163652,3
+Talento Humano,Talento Humano,0.9449097,0.90679294,3
+Registro y Control Académico,Talento Humano,0.5198182,0.24389498,5
+Bienestar Universitario,Vicerrectoría Académica,0.88470817,0.4957917,5
+Vicerrectoría Administrativa,Registro y Control Académico,0.14645064,0.13301405,3
+Vicerrectoría Académica,Consejo Directivo,0.84744287,0.7899229,4
+Tesorería,Tesorería,0.5730227,0.35847324,1
+Vicerrectoría Administrativa,Recursos Físicos y Mantenimiento,0.84997696,0.48162758,5
+Tesorería,Tesorería,0.96558505,0.50342613,5
+Talento Humano,Talento Humano,0.9009603,0.8427274,4
+Contratación,Contratación,0.95281714,0.7438559,1
+Rectoría,Vicerrectoría Académica,0.3437755,0.3000471,4
+Talento Humano,Talento Humano,0.9972772,0.75582063,5
+Vicerrectoría Académica,Rectoría,0.9452981,0.5183086,5
+Consejo Académico,Consejo Académico,0.38030443,0.33837906,3
+Tesorería,Tesorería,0.9362061,0.693711,1
+Facultad de Ingeniería y Ciencias Básicas,Consejo Académico,0.41742268,0.32724607,2
+Vicerrectoría Académica,Rectoría,0.8386675,0.5353695,1
+Presupuesto,Contratación,0.76483226,0.68856114,4
+Contratación,Contratación,0.89897853,0.6405737,1
+Contratación,Rectoría,0.990712,0.71036345,5
+Talento Humano,Vicerrectoría Administrativa,0.28733456,0.25251082,3
+Internacionalización,Internacionalización,0.38681075,0.3385355,3
+Tesorería,Presupuesto,0.9213254,0.6742677,1
+Contratación,Talento Humano,0.27633846,0.24372996,4
+Contratación,Contratación,0.9889932,0.6797862,5
+"Facultad de Administración, Ciencias Económicas y Contables",Administración de Empresas (Mocoa),0.7132105,0.3904477,5
+Talento Humano,Talento Humano,0.8390928,0.7668045,4
+Rectoría,Bienestar Universitario,0.40201205,0.34758916,3
+Consejo Académico,Egresados,0.8962683,0.76934725,2
+Talento Humano,Talento Humano,0.928969,0.8225416,2
+Admisiones,Egresados,0.8962683,0.76934725,2
+Bienestar Universitario,Bienestar Universitario,0.82027847,0.7453353,3
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.44914013,0.30640152,1
+Contratación,Contratación,0.8892145,0.8272063,4
+Contratación,Contratación,0.61799204,0.40637589,1
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.8563004,0.7912943,3
+Talento Humano,Vicerrectoría Administrativa,0.9020832,0.84751236,3
+Talento Humano,Talento Humano,0.99383307,0.70956737,5
+Contratación,Contratación,0.8079283,0.65717113,2
+Consejo Académico,Facultad de Ingeniería y Ciencias Básicas,0.66475135,0.5943765,3
+Consejo Académico,Consejo Académico,0.7889271,0.52414197,1
+Contratación,Contratación,0.64212304,0.5718918,4
+Vicerrectoría Administrativa,Logística de Eventos,0.6327398,0.5780218,3
+Talento Humano,Talento Humano,0.923439,0.81158805,2
+Tesorería,Vicerrectoría Administrativa,0.38528582,0.3396656,4
+Contratación,Contratación,0.92790395,0.6974018,1
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.24369572,0.21344072,3
+Vicerrectoría Administrativa,Presupuesto,0.43470362,0.38728446,3
+Registro y Control Académico,Vicerrectoría Académica,0.56161714,0.28529438,5
+Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.98550236,0.6050821,5
+Facultad de Ingeniería y Ciencias Básicas,Jardín Botánico,0.39617643,0.33814105,4
+Contratación,Contratación,0.75607187,0.6820969,3
+Comunicaciones,Comunicaciones,0.70204616,0.6164699,4
+Vicerrectoría Académica,Centro de Investigación,0.36590597,0.31474644,4
+Presupuesto,Vicerrectoría Administrativa,0.9898282,0.6640802,5
+Vicerrectoría Administrativa,Talento Humano,0.32859632,0.26287988,2
+Vicerrectoría Administrativa,Presupuesto,0.93232375,0.8859067,4
+Rectoría,Vicerrectoría Administrativa,0.4715129,0.41105276,3
+Internacionalización,Internacionalización,0.9862023,0.60429084,5
+Consejo Académico,Vicerrectoría Académica,0.38064,0.23353924,1
+Vicerrectoría Académica,Facultad de Ingeniería y Ciencias Básicas,0.39783436,0.33729556,4
+Registro y Control Académico,Registro y Control Académico,0.27508157,0.24815196,3
+Talento Humano,Talento Humano,0.93273526,0.88461053,4
+Vicerrectoría Académica,Vicerrectoría Académica,0.606366,0.37479708,1
+Vicerrectoría Administrativa,Logística de Eventos,0.99064976,0.67453307,5
+Consejo Académico,Consejo Académico,0.5022253,0.44609967,4
+Contratación,Contratación,0.99547344,0.7419847,5
+Vicerrectoría Académica,Vicerrectoría Académica,0.7870902,0.39065182,5
+Jardín Botánico,Jardín Botánico,0.9966608,0.7288514,5
+Rectoría,"Facultad de Administración, Ciencias Económicas y Contables",0.8460109,0.7016282,2
+Tesorería,Registro y Control Académico,0.37582418,0.33134592,3
+Tesorería,Facultad de Ingeniería y Ciencias Básicas,0.4825178,0.38298956,2
+Talento Humano,Talento Humano,0.9831549,0.6196566,5
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.6824709,0.60529363,4
+Registro y Control Académico,Registro y Control Académico,0.46010214,0.34865198,2
+Talento Humano,Facultad de Ingeniería y Ciencias Básicas,0.5042085,0.37906808,2
+Vicerrectoría Académica,Vicerrectoría Académica,0.7420941,0.47056454,1
+Facultad de Ingeniería y Ciencias Básicas,Rectoría,0.7194821,0.6407551,4
+Centro de Investigación,Rectoría,0.23374693,0.20603324,3
+Bienestar Universitario,Bienestar Universitario,0.9947531,0.6959007,5
+Tesorería,Tesorería,0.7588507,0.68747914,3
+Talento Humano,Talento Humano,0.9963133,0.7542734,5
+"Facultad de Administración, Ciencias Económicas y Contables",Facultad de Ingeniería y Ciencias Básicas,0.31902343,0.2839092,4
+Vicerrectoría Administrativa,Control Interno,0.98031384,0.8259424,1
+Vicerrectoría Académica,Control Interno,0.98031384,0.8259424,1
+Tesorería,Tesorería,0.123454936,0.08577926,1
+Vicerrectoría Administrativa,Contratación,0.74989015,0.48427558,1
+Consejo Académico,Registro y Control Académico,0.30548623,0.22442763,1
+Administración de Empresas (Mocoa),"Facultad de Administración, Ciencias Económicas y Contables",0.5584965,0.48747203,3
+Talento Humano,Talento Humano,0.90788776,0.8493361,4
+Talento Humano,Talento Humano,0.9958587,0.7392708,5
+Talento Humano,Talento Humano,0.9477661,0.91025114,3
+Vicerrectoría Administrativa,Logística de Eventos,0.4926723,0.39078772,1
+Vicerrectoría Administrativa,Logística de Eventos,0.76616085,0.70391095,3
+Contratación,Contratación,0.81430405,0.66617453,2
+Tesorería,Contratación,0.9914123,0.69172615,5
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.8824975,0.41579688,5
+Registro y Control Académico,Registro y Control Académico,0.5541779,0.42372125,2
+Talento Humano,Talento Humano,0.94148374,0.7081352,1
+Registro y Control Académico,Registro y Control Académico,0.6884385,0.46117827,1
+Ventanilla Única,Vicerrectoría Administrativa,0.41902128,0.360971,4
+Archivo Central,Contratación,0.9725112,0.5516223,5
+Ventanilla Única,Vicerrectoría Administrativa,0.27903515,0.24584992,4
+Talento Humano,Vicerrectoría Académica,0.40088704,0.32474244,2
+Rectoría,Contratación,0.54993075,0.39485037,1
+Ventanilla Única,Secretaría Ejecutiva,0.8108474,0.7397793,4
+Vicerrectoría Académica,Bienestar Universitario,0.3080432,0.26605886,4
+Rectoría,Bienestar Universitario,0.24135458,0.21191141,4
+Secretaría Ejecutiva,Secretaría Ejecutiva,0.47464597,0.42671585,3
+Bienestar Universitario,Facultad de Ingeniería y Ciencias Básicas,0.33268797,0.2091371,1
+Rectoría,Rectoría,0.960684,0.7654612,1
+Contratación,Contratación,0.43244687,0.37629563,4
+Vicerrectoría Administrativa,Rectoría,0.31265128,0.27387792,4
+Rectoría,Rectoría,0.888599,0.7615888,2
+Vicerrectoría Académica,Vicerrectoría Académica,0.65740395,0.51407963,2
+Rectoría,Rectoría,0.78359216,0.7088977,4
+Rectoría,Rectoría,0.96276313,0.7704576,1
+Planeación,Ventanilla Única,0.18211994,0.1466687,2
+Rectoría,Rectoría,0.96276313,0.7704576,1
+Rectoría,Rectoría,0.96276313,0.7704576,1
+Vicerrectoría Administrativa,Talento Humano,0.8411032,0.69250286,2
+Rectoría,Rectoría,0.96276313,0.7704576,1
+Rectoría,Rectoría,0.96276313,0.7704576,1
+Rectoría,Rectoría,0.96276313,0.7704576,1
+Jardín Botánico,Logística de Eventos,0.25219467,0.222489,4
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.62367254,0.5449461,3
+Talento Humano,Talento Humano,0.9309708,0.8257997,2
+Talento Humano,Talento Humano,0.97338235,0.7923054,1
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.96100724,0.56955975,5
+"Facultad de Administración, Ciencias Económicas y Contables",Talento Humano,0.6612782,0.5702189,4
+"Facultad de Administración, Ciencias Económicas y Contables",Talento Humano,0.6612782,0.5702189,4
+Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.6612782,0.5702189,4
+Registro y Control Académico,Registro y Control Académico,0.3893181,0.33920237,4
+Rectoría,Rectoría,0.88459665,0.7536334,2
+Registro y Control Académico,Vicerrectoría Académica,0.51122206,0.3667128,1
+Rectoría,Rectoría,0.88459665,0.7536334,2
+Rectoría,Rectoría,0.88459665,0.7536334,2
+Rectoría,Rectoría,0.88459665,0.7536334,2
+Rectoría,Rectoría,0.88459665,0.7536334,2
+Contratación,Rectoría,0.7626516,0.68652827,3
+Vicerrectoría Académica,Facultad TIC,0.6086886,0.529667,3
+Talento Humano,Talento Humano,0.7875355,0.70966977,4
+Rectoría,Rectoría,0.8785107,0.81948185,3
+Rectoría,Rectoría,0.9964675,0.7367766,5
+Rectoría,Rectoría,0.99668103,0.74832046,5
+Bienestar Universitario,Vicerrectoría Académica,0.5398194,0.32403928,1
+Rectoría,Rectoría,0.89637834,0.84178877,3
+Contratación,Rectoría,0.53258157,0.27257717,5
+Rectoría,Rectoría,0.89612937,0.7706122,2
+Rectoría,Rectoría,0.89637834,0.84178877,3
+Contratación,Vicerrectoría Administrativa,0.33027765,0.15883848,5
+Rectoría,Rectoría,0.946829,0.73122126,1
+Tesorería,Facultad de Ingeniería y Ciencias Básicas,0.62691826,0.4784418,2
+Rectoría,Rectoría,0.89637834,0.84178877,3
+Planeación,Vicerrectoría Administrativa,0.907009,0.6321189,1
+Vicerrectoría Administrativa,Logística de Eventos,0.6878806,0.5439083,2
+Rectoría,Rectoría,0.86081654,0.7933886,4
+Talento Humano,Rectoría,0.35591218,0.21573386,1
+Facultad de Ingeniería y Ciencias Básicas,Bienestar Universitario,0.8690108,0.80627334,3
+Vicerrectoría Académica,Bienestar Universitario,0.99261475,0.6788954,5
+Presupuesto,Contratación,0.42657557,0.3272091,2
+Centro de Investigación,"Facultad de Administración, Ciencias Económicas y Contables",0.6559058,0.57674885,3
+Talento Humano,Talento Humano,0.9292213,0.821981,2
+Contratación,Contratación,0.71943957,0.6450016,3
+Talento Humano,Talento Humano,0.8399244,0.76974094,3
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.75129336,0.5048992,1
+Vicerrectoría Académica,Gratuidad,0.9549405,0.86919594,2
+Vicerrectoría Académica,Vicerrectoría Administrativa,0.95490444,0.57238907,5
+Talento Humano,Vicerrectoría Administrativa,0.35294145,0.21233119,1
+Contratación,Contratación,0.83362067,0.6910174,2
+Vicerrectoría Académica,Logística de Eventos,0.2746777,0.24005795,4
+Vicerrectoría Académica,Talento Humano,0.30306885,0.26941976,3
+Talento Humano,Talento Humano,0.8686894,0.80660546,3
+Talento Humano,Talento Humano,0.5001883,0.4401512,3
+Biblioteca,Vicerrectoría Administrativa,0.5820452,0.36863014,1
+Centro de Investigación,Rectoría,0.38629368,0.19169098,5
+Bienestar Universitario,Facultad de Ingeniería y Ciencias Básicas,0.31556994,0.19518562,1
+Contratación,Rectoría,0.37045598,0.32871607,4
+Tesorería,Contratación,0.72424674,0.6489417,4
+Talento Humano,Talento Humano,0.99730206,0.7593261,5
+Vicerrectoría Administrativa,Rectoría,0.38762277,0.33776623,3
+Registro y Control Académico,Registro y Control Académico,0.6594506,0.58140826,4
+Contratación,Contratación,0.88878244,0.8316917,3
+Contratación,Contratación,0.950507,0.7354919,1
+Contratación,Contratación,0.95044976,0.73505086,1
+Contratación,Contratación,0.85374445,0.7864706,4
+Atención al Usuario,Vicerrectoría Académica,0.68636525,0.45317084,1
+Consejo Académico,Rectoría,0.5452202,0.47752297,4
+Rectoría,Rectoría,0.69165885,0.6099867,4
+Vicerrectoría Administrativa,Internacionalización,0.9122951,0.63909936,1
+Bienestar Universitario,Bienestar Universitario,0.49068978,0.43132842,4
+Vicerrectoría Académica,Vicerrectoría Académica,0.55154717,0.34226516,1
+Contratación,Facultad de Ingeniería y Ciencias Básicas,0.4385601,0.34037316,2
+Jardín Botánico,Jardín Botánico,0.8636235,0.7991483,3
+Rectoría,Articulación,0.9906433,0.7046241,5
+Vicerrectoría Académica,Consejo Académico,0.98852974,0.64060366,5
+Registro y Control Académico,Registro y Control Académico,0.5570683,0.4891339,3
+Vicerrectoría Administrativa,Logística de Eventos,0.40490812,0.3458248,4
+Contratación,Contratación,0.9256789,0.6865716,1
+Contratación,Contratación,0.8645632,0.7300441,2
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.40946233,0.3515421,3
+Talento Humano,Apoyo Psicosocial,0.2490945,0.19607599,2
+Facultad TIC,Facultad TIC,0.98590535,0.8536124,1
+Vicerrectoría Académica,Consejo Académico,0.10940066,0.09022195,2
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.76596475,0.39909932,5
+Recursos Físicos y Mantenimiento,Logística de Eventos,0.6980438,0.6406887,3
+Facultad TIC,Consejo Académico,0.8594104,0.79375696,4
+Vicerrectoría Académica,Vicerrectoría Académica,0.45201582,0.349605,2
+Rectoría,Rectoría,0.8859911,0.75848997,2
+"Facultad de Administración, Ciencias Económicas y Contables",Consejo Académico,0.31356618,0.24509229,2
+Contratación,Talento Humano,0.8577573,0.43574062,5
+Centro de Investigación,Rectoría,0.22191685,0.15037267,1
+Talento Humano,Talento Humano,0.7219889,0.6450114,3
+Facultad TIC,Facultad de Ingeniería y Ciencias Básicas,0.43950897,0.34876883,2
+Vicerrectoría Administrativa,Logística de Eventos,0.50664276,0.36828914,1
+Contratación,Talento Humano,0.6399383,0.5762292,4
+Centro de Investigación,Vicerrectoría Académica,0.7745054,0.37032804,5
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.7222587,0.4381661,1
+Vicerrectoría Administrativa,Rectoría,0.4272923,0.3710576,4
+Vicerrectoría Administrativa,Logística de Eventos,0.45622137,0.4058058,4
+Talento Humano,Talento Humano,0.9255184,0.81663835,2
+Rectoría,Rectoría,0.7228156,0.64749795,4
+Rectoría,Rectoría,0.8518532,0.788632,3
+Consejo Directivo,Consejo Directivo,0.7269463,0.58712363,2
+Tesorería,Vicerrectoría Administrativa,0.9029404,0.5270149,5
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.5168414,0.4549739,3
+Facultad TIC,Facultad de Ingeniería y Ciencias Básicas,0.5168414,0.4549739,3
+Vicerrectoría Administrativa,Logística de Eventos,0.8664255,0.6075345,1
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.65359163,0.57488406,3
+Vicerrectoría Administrativa,Logística de Eventos,0.62838006,0.511498,2
+Rectoría,"Facultad de Administración, Ciencias Económicas y Contables",0.6499164,0.50194633,2
+Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Administrativa,0.5148314,0.3015543,1
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.49090585,0.36075792,2
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.5785359,0.2990165,5
+Rectoría,Rectoría,0.69899863,0.61989146,4
+Vicerrectoría Administrativa,Archivo Central,0.16739322,0.13707265,2
+Vicerrectoría Administrativa,Logística de Eventos,0.5973458,0.53442365,4
+Rectoría,Contratación,0.7767098,0.6158785,2
+Consejo Académico,"Facultad de Administración, Ciencias Económicas y Contables",0.46554652,0.40801862,4
+"Facultad de Administración, Ciencias Económicas y Contables",Rectoría,0.9779755,0.6376557,5
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.18225414,0.16407914,4
+Vicerrectoría Administrativa,Logística de Eventos,0.43930563,0.3912688,4
+Registro y Control Académico,Registro y Control Académico,0.9907506,0.6684304,5
+Registro y Control Académico,Registro y Control Académico,0.9907506,0.6684304,5
+Vicerrectoría Administrativa,Logística de Eventos,0.88494205,0.77367264,2
+Vicerrectoría Administrativa,Logística de Eventos,0.36605597,0.31747457,4
+Rectoría,Vicerrectoría Administrativa,0.26860636,0.23616375,3
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.30703446,0.26962954,4
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.38588148,0.35335413,4
+Consejo Académico,Talento Humano,0.23567075,0.18744305,2
+Consejo Académico,Consejo Académico,0.91275805,0.68486136,1
+Talento Humano,Talento Humano,0.6028624,0.36061636,1
+Talento Humano,Talento Humano,0.8843526,0.4496439,5
+Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Académica,0.22246979,0.19988897,4
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.5042102,0.39807582,2
+Vicerrectoría Administrativa,Ventanilla Única,0.96661633,0.5533897,5
+Consejo Académico,Recursos Físicos y Mantenimiento,0.8134235,0.6732981,2
+Consejo Académico,Centro de Investigación,0.6664303,0.5068384,2
+Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Académica,0.47321865,0.27394575,1
+Vicerrectoría Administrativa,Logística de Eventos,0.7991618,0.59158635,1
+Ventanilla Única,Planeación,0.18367048,0.14248565,2
+Vicerrectoría Administrativa,Logística de Eventos,0.72723824,0.6045018,2
+Contratación,Talento Humano,0.5183713,0.45858693,3
+Vicerrectoría Administrativa,Logística de Eventos,0.9928867,0.6951793,5
+Talento Humano,Talento Humano,0.45630604,0.39173812,4
+Contratación,Contratación,0.8915754,0.6366019,1
+Contratación,Contratación,0.9926898,0.68091124,5
+Talento Humano,Talento Humano,0.9326092,0.8838253,4
+Jardín Botánico,Facultad de Ingeniería y Ciencias Básicas,0.597452,0.4402754,2
+Centro de Investigación,Vicerrectoría Administrativa,0.19040978,0.17180659,4
+Tesorería,Tesorería,0.29583186,0.25829315,4
+Vicerrectoría Académica,Vicerrectoría Académica,0.342419,0.23337236,1
+Talento Humano,Talento Humano,0.99718875,0.775163,5
+Rectoría,Consejo Académico,0.8456465,0.7770353,4
+Consejo Académico,Consejo Directivo,0.91779244,0.6707062,1
+Consejo Directivo,Consejo Académico,0.8456465,0.7770353,4
+Centro de Investigación,Consejo Académico,0.8456465,0.7770353,4
+Registro y Control Académico,Consejo Académico,0.43901104,0.33843648,2
+Consejo Directivo,Consejo Directivo,0.9781569,0.612967,5
+Rectoría,Consejo Académico,0.72894144,0.51641023,1
+Rectoría,Centro de Investigación,0.7762074,0.4783,1
+Vicerrectoría Académica,Rectoría,0.9932807,0.6995291,5
+Rectoría,Jardín Botánico,0.99635375,0.73042667,5
+Jardín Botánico,Planeación,0.91152054,0.6401302,1
+Planeación,Jardín Botánico,0.9961541,0.7265671,5
+Registro y Control Académico,Vicerrectoría Académica,0.24947646,0.21883757,4
+Vicerrectoría Académica,Vicerrectoría Académica,0.24947646,0.21883757,4
+Rectoría,Rectoría,0.89238954,0.539713,5
+Facultad TIC,Consejo Académico,0.8055103,0.7412355,3
+Tesorería,Tesorería,0.46536478,0.41430083,4
+Vicerrectoría Administrativa,Logística de Eventos,0.92057973,0.869724,4
+Consejo Académico,Registro y Control Académico,0.5247926,0.46079433,3
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.6830108,0.5241556,2
+Logística de Eventos,Vicerrectoría Académica,0.61174196,0.35105276,5
+Vicerrectoría Académica,Vicerrectoría Académica,0.8814851,0.62517214,1
+Talento Humano,Talento Humano,0.72479224,0.4487782,1
+"Facultad de Administración, Ciencias Económicas y Contables",Consejo Académico,0.53670716,0.31994802,1
+Logística de Eventos,Logística de Eventos,0.5118392,0.42520568,2
+Logística de Eventos,Logística de Eventos,0.9444834,0.75723726,1
+Rectoría,Recursos Físicos y Mantenimiento,0.33106807,0.29342037,3
+Vicerrectoría Administrativa,Rectoría,0.73258746,0.44342178,5
+Logística de Eventos,Logística de Eventos,0.9949008,0.710612,5
+Talento Humano,Talento Humano,0.9456533,0.85171956,2
+Centro de Investigación,Facultad TIC,0.6676707,0.3838329,1
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.46577078,0.36033788,2
+Bienestar Universitario,Facultad de Ingeniería y Ciencias Básicas,0.8599208,0.71253675,2
+Logística de Eventos,Logística de Eventos,0.9791725,0.83494955,1
+Rectoría,Rectoría,0.73646265,0.45895475,1
+"Facultad de Administración, Ciencias Económicas y Contables",Logística de Eventos,0.9791725,0.83494955,1
+Contratación,Contratación,0.42974764,0.37207296,4
+Logística de Eventos,Vicerrectoría Administrativa,0.41753134,0.3752033,3
+Vicerrectoría Administrativa,Logística de Eventos,0.444753,0.3449551,2
+Registro y Control Académico,Registro y Control Académico,0.41587213,0.36574614,3
+Rectoría,Rectoría,0.23623076,0.20928888,3
+Centro de Investigación,Centro de Investigación,0.71944916,0.56141245,2
+Vicerrectoría Académica,Vicerrectoría Académica,0.21145467,0.16867207,2
+Logística de Eventos,Vicerrectoría Administrativa,0.49139982,0.42642483,3
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.27994347,0.1713076,1
+Rectoría,Centro de Investigación,0.74476343,0.5779754,2
+Rectoría,Secretaría Ejecutiva,0.13987733,0.12548882,3
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.9755602,0.79935247,1
+Registro y Control Académico,Registro y Control Académico,0.94890815,0.72876114,1
+Vicerrectoría Académica,Gratuidad,0.7934261,0.7176818,3
+Vicerrectoría Administrativa,Rectoría,0.32494035,0.20603636,1
+Contratación,Contratación,0.8382692,0.53815514,1
+Contratación,Talento Humano,0.75335264,0.601476,2
+Logística de Eventos,Logística de Eventos,0.3957237,0.35801667,3
+Rectoría,Registro y Control Académico,0.5929564,0.51849,3
+Consejo Directivo,Registro y Control Académico,0.5929564,0.51849,3
+Vicerrectoría Administrativa,Centro de Investigación,0.27443758,0.21909948,2
+Contratación,Contratación,0.88328063,0.61465484,1
+Tesorería,Admisiones,0.22162624,0.17932315,2
+Vicerrectoría Académica,Vicerrectoría Académica,0.58085865,0.51391,4
+Talento Humano,Posgrados,0.7809831,0.4862943,1
+Rectoría,Rectoría,0.15250652,0.13617714,4
+Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.5015492,0.33077365,1
+Rectoría,Rectoría,0.99392796,0.73535675,5
+Contratación,Rectoría,0.99392796,0.73535675,5
+Logística de Eventos,Comunicaciones,0.8016887,0.71780795,4
+Ventanilla Única,Facultad de Ingeniería y Ciencias Básicas,0.73089874,0.26509327,5
+Centro de Investigación,Facultad de Ingeniería y Ciencias Básicas,0.31121805,0.24882904,2
+Talento Humano,Vicerrectoría Académica,0.3807008,0.22275618,5
+Bienestar Universitario,Bienestar Universitario,0.51070786,0.44078544,3
+Logística de Eventos,Logística de Eventos,0.89652073,0.83821034,4
+Logística de Eventos,Logística de Eventos,0.98272955,0.6168978,5
+"Facultad de Administración, Ciencias Económicas y Contables",Admisiones,0.35280645,0.3125421,3
+Rectoría,Vicerrectoría Administrativa,0.6979249,0.55258936,2
+Logística de Eventos,Vicerrectoría Administrativa,0.6661084,0.38871202,5
+Logística de Eventos,Logística de Eventos,0.99430907,0.69815487,5
+Logística de Eventos,Logística de Eventos,0.8611167,0.7423368,2
+Logística de Eventos,Logística de Eventos,0.9491243,0.76178265,1
+Logística de Eventos,Logística de Eventos,0.8079789,0.74503136,3
+Logística de Eventos,Logística de Eventos,0.92392063,0.87373334,4
+Talento Humano,Talento Humano,0.9280708,0.8213528,2
+Logística de Eventos,Logística de Eventos,0.8188661,0.74736506,4
+"Facultad de Administración, Ciencias Económicas y Contables",Registro y Control Académico,0.33411017,0.25836176,2
+Ventanilla Única,Registro y Control Académico,0.33411017,0.25836176,2
+Rectoría,Rectoría,0.89039564,0.83265877,3
+Talento Humano,Registro y Control Académico,0.42767346,0.29830524,1
+Logística de Eventos,Logística de Eventos,0.3324636,0.29571435,3
+Talento Humano,Facultad de Ingeniería y Ciencias Básicas,0.4074622,0.35607284,3
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.7717315,0.6991496,3
+Registro y Control Académico,Registro y Control Académico,0.7927118,0.3209173,5
+Rectoría,Articulación,0.84574753,0.3200108,5
+Consejo Directivo,Articulación,0.84574753,0.3200108,5
+Centro de Investigación,Vicerrectoría Académica,0.65840715,0.3838457,1
+Talento Humano,Talento Humano,0.9527666,0.86684644,2
+Vicerrectoría Administrativa,Control Interno,0.91279906,0.86384135,3
+Bienestar Universitario,Atención al Usuario,0.37560177,0.32947528,3
+Rectoría,Rectoría,0.9707061,0.6250725,5
+Consejo Académico,Consejo Académico,0.2873231,0.257913,3
+"Facultad de Administración, Ciencias Económicas y Contables",Consejo Académico,0.2873231,0.257913,3
+Secretaría Ejecutiva,Secretaría Ejecutiva,0.14808965,0.12086257,2
+Bienestar Universitario,Internacionalización,0.6720744,0.50491965,2
+Talento Humano,Talento Humano,0.99714416,0.7625433,5
+Rectoría,Rectoría,0.65212035,0.5740176,4
+Ventanilla Única,Facultad TIC,0.86901027,0.8034239,3
+Ventanilla Única,Logística de Eventos,0.99177104,0.69645864,5
+Rectoría,Consejo Directivo,0.6605612,0.5989936,4
+Ventanilla Única,Vicerrectoría Administrativa,0.48113996,0.3586037,1
+Consejo Directivo,Rectoría,0.62310755,0.39923817,1
+Rectoría,Vicerrectoría Administrativa,0.4935738,0.31618246,1
+Control Interno,Control Interno,0.9265489,0.8801566,3
+Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Académica,0.2779424,0.17969969,1
+Logística de Eventos,Logística de Eventos,0.78331965,0.5448769,1
+Ventanilla Única,Rectoría,0.73358124,0.46512398,1
+Vicerrectoría Administrativa,Archivo Central,0.6343566,0.4887233,2
+Consejo Directivo,Archivo Central,0.6343566,0.4887233,2
+Rectoría,Vicerrectoría Administrativa,0.53715384,0.35324907,5
+Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Administrativa,0.53715384,0.35324907,5
+Logística de Eventos,Vicerrectoría Administrativa,0.9719549,0.7992817,1
+Consejo Académico,Consejo Académico,0.9155495,0.47083747,5
+Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.9926732,0.700027,5
+Contratación,Rectoría,0.80837315,0.73373693,3
+Registro y Control Académico,Registro y Control Académico,0.3878329,0.34229168,4
+Consejo Académico,Consejo Académico,0.54613805,0.20756917,5
+Logística de Eventos,Logística de Eventos,0.88237214,0.7691752,2
+Rectoría,Rectoría,0.72406095,0.3094949,5
+Logística de Eventos,Logística de Eventos,0.42464444,0.3493825,2
+Rectoría,Rectoría,0.47306478,0.41187215,3
+Tesorería,Talento Humano,0.82074285,0.7503704,3
+Tesorería,Tesorería,0.6024978,0.46482146,2
+Logística de Eventos,Logística de Eventos,0.8514265,0.7832734,4
+Facultad de Ingeniería y Ciencias Básicas,Jardín Botánico,0.17546639,0.14192393,2
+Consejo Académico,Gratuidad,0.53185564,0.26340753,5
+Secretaría Ejecutiva,Secretaría Ejecutiva,0.95592153,0.74336785,1
+Vicerrectoría Académica,Vicerrectoría Académica,0.58844,0.5221048,3
+Ventanilla Única,Registro y Control Académico,0.7104972,0.44290203,1
+Vicerrectoría Académica,Consejo Académico,0.9232926,0.87855965,3
+Vicerrectoría Administrativa,Centro de Investigación,0.8386761,0.34831408,5
+Rectoría,Vicerrectoría Administrativa,0.2742638,0.21476655,2
+Vicerrectoría Administrativa,Tesorería,0.4177576,0.26187238,1
+Talento Humano,Talento Humano,0.72932845,0.6425875,4
+Logística de Eventos,Logística de Eventos,0.7334922,0.657319,4
+Logística de Eventos,Logística de Eventos,0.5855074,0.5369326,3
+Facultad TIC,Facultad TIC,0.36528563,0.28181794,2
+Facultad TIC,Facultad TIC,0.984271,0.58553666,5
+Ventanilla Única,Talento Humano,0.9932808,0.6921049,5
+Ventanilla Única,Logística de Eventos,0.5855074,0.5369326,3
+Talento Humano,Talento Humano,0.99665135,0.7552752,5
+Vicerrectoría Académica,Vicerrectoría Académica,0.99422836,0.73128104,5
+Vicerrectoría Administrativa,Secretaría Ejecutiva,0.59371,0.51581013,3
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.87024015,0.34705204,5
+Talento Humano,Vicerrectoría Académica,0.24061726,0.15239672,1
+Registro y Control Académico,Facultad de Ingeniería y Ciencias Básicas,0.89728856,0.76969755,2
+Talento Humano,Rectoría,0.4013031,0.18647094,5
+Registro y Control Académico,Facultad de Ingeniería y Ciencias Básicas,0.9051794,0.78144825,2
+Vicerrectoría Académica,Vicerrectoría Académica,0.7969496,0.56556046,1
+Vicerrectoría Administrativa,Archivo Central,0.5980505,0.2271488,5
+Vicerrectoría Administrativa,Presupuesto,0.88908327,0.8336222,3
+Vicerrectoría Académica,Consejo Directivo,0.79873735,0.6623164,2
+Talento Humano,Talento Humano,0.55600286,0.47841406,4
+Talento Humano,Talento Humano,0.91937315,0.86976683,3
+Rectoría,Vicerrectoría Administrativa,0.29883695,0.27186158,3
+Talento Humano,Vicerrectoría Administrativa,0.29883695,0.27186158,3
+Vicerrectoría Académica,Registro y Control Académico,0.64565414,0.5706365,3
+Vicerrectoría Académica,Registro y Control Académico,0.4819868,0.4286959,3
+Facultad de Ingeniería y Ciencias Básicas,Registro y Control Académico,0.4090486,0.3565065,4
+Contratación,Rectoría,0.9022537,0.849039,3
+Rectoría,Rectoría,0.9022537,0.849039,3
+Talento Humano,Vicerrectoría Académica,0.5508123,0.31032667,1
+Talento Humano,Talento Humano,0.917298,0.86792886,3
+Rectoría,Rectoría,0.32462195,0.29031265,4
+Contratación,Rectoría,0.32462195,0.29031265,4
+Rectoría,Rectoría,0.9748718,0.6416332,5
+Centro de Investigación,Rectoría,0.9748718,0.6416332,5
+Rectoría,Rectoría,0.53675145,0.47874385,4
+Secretaría Ejecutiva,Rectoría,0.53675145,0.47874385,4
+Talento Humano,Talento Humano,0.9422197,0.89787,4
+Logística de Eventos,Logística de Eventos,0.8092147,0.68355286,2
+Consejo Académico,Facultad de Ingeniería y Ciencias Básicas,0.2868612,0.25947985,3
+Ventanilla Única,Ventanilla Única,0.2169479,0.18072647,2
+Rectoría,Talento Humano,0.6760385,0.5309552,2
+Vicerrectoría Académica,Talento Humano,0.6760385,0.5309552,2
+Talento Humano,Talento Humano,0.93018144,0.8266904,2
+Contratación,Contratación,0.9926301,0.7151375,5
+Rectoría,Control Interno,0.97092,0.78430414,1
+Control Interno,Rectoría,0.6219136,0.5513164,4
+Registro y Control Académico,Registro y Control Académico,0.93770295,0.70474577,1
+Rectoría,Vicerrectoría Académica,0.22306743,0.19853462,4
+Bienestar Universitario,Vicerrectoría Académica,0.22306743,0.19853462,4
+Rectoría,Vicerrectoría Académica,0.9918507,0.7066859,5
+Vicerrectoría Académica,Rectoría,0.7035959,0.6334327,3
+Registro y Control Académico,Consejo Académico,0.77211475,0.69660896,3
+Consejo Académico,Registro y Control Académico,0.47134787,0.4079828,4
+Rectoría,Control Interno,0.57018435,0.2838375,5
+Vicerrectoría Administrativa,Control Interno,0.57018435,0.2838375,5
+Vicerrectoría Académica,Control Interno,0.57018435,0.2838375,5
+Logística de Eventos,Vicerrectoría Administrativa,0.7971412,0.533312,1
+Contratación,Talento Humano,0.8571417,0.79186267,3
+Talento Humano,Contratación,0.39886367,0.35528082,4
+Rectoría,Contratación,0.39886367,0.35528082,4
+Rectoría,Rectoría,0.57868403,0.27805462,5
+Consejo Académico,Rectoría,0.57868403,0.27805462,5
+Rectoría,Facultad de Ingeniería y Ciencias Básicas,0.870602,0.37226343,5
+Talento Humano,Facultad de Ingeniería y Ciencias Básicas,0.33237204,0.24720052,2
+Logística de Eventos,Logística de Eventos,0.68611056,0.55399567,2
+Logística de Eventos,Logística de Eventos,0.9928376,0.7101728,5
+Contratación,Rectoría,0.6219845,0.47409683,2
+Rectoría,Contratación,0.7429824,0.45738518,1
+Talento Humano,Talento Humano,0.25398108,0.22223018,4
+Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.37972227,0.33545122,4
+Contratación,Facultad de Ingeniería y Ciencias Básicas,0.25538665,0.19125001,2

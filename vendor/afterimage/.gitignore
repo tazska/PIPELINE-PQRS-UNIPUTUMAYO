@@ -1,0 +1,48 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+docs/_build
+*.jsonl.lock
+
+# Virtual environments
+.venv
+.env
+
+# generated data files
+*.json
+*.jsonl
+
+# model files
+*.safetensors
+*.bin
+*.model
+*.jinja
+final_model*/
+checkpoints/
+
+# monitoring
+monitoring/
+.afterimage-monitoring
+logs/
+plots/
+*_logs/
+*.png
+*.log
+
+# todos
+TODO.md
+generation_architecture_and_roadmap.md
+HANDOVER.md
+docs/plans/
+
+# outputs
+output/
+outputs/
+
+# storage
+*.db
+*.pem

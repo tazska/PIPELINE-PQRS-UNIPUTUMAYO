@@ -1,0 +1,394 @@
+{
+  "modelo": "distilbeto",
+  "semilla": 42,
+  "variante": "sintetico_mas_reales",
+  "n_reales": 523,
+  "clases_reales": 29,
+  "repetir_reales": 5,
+  "epocas_max": 10,
+  "paciencia": 3,
+  "sin_calibrar": {
+    "accuracy": 0.47036328871892924,
+    "f1_macro_29": 0.3290350227574303,
+    "f1_weighted": 0.46444491313542446,
+    "ece": 0.214342884990043,
+    "confianza_promedio": 0.6702126860618591,
+    "cobertura_umbral": 0.6061185468451242,
+    "acierto_sobre_umbral": 0.5678233438485805,
+    "reduccion_tiempo": 0.3441682600382409,
+    "top3": 0.6806883365200764,
+    "pct_a_clases_sin_datos": 0.019120458891013385,
+    "curva": [
+      {
+        "umbral": 0.3,
+        "cobertura": 0.8986615678776291,
+        "acierto": 0.48936170212765956
+      },
+      {
+        "umbral": 0.35,
+        "cobertura": 0.8508604206500956,
+        "acierto": 0.5078651685393258
+      },
+      {
+        "umbral": 0.4,
+        "cobertura": 0.7973231357552581,
+        "acierto": 0.5179856115107914
+      },
+      {
+        "umbral": 0.45,
+        "cobertura": 0.745697896749522,
+        "acierto": 0.5358974358974359
+      },
+      {
+        "umbral": 0.5,
+        "cobertura": 0.7055449330783938,
+        "acierto": 0.5420054200542005
+      },
+      {
+        "umbral": 0.55,
+        "cobertura": 0.655831739961759,
+        "acierto": 0.5568513119533528
+      },
+      {
+        "umbral": 0.6,
+        "cobertura": 0.6061185468451242,
+        "acierto": 0.5678233438485805
+      },
+      {
+        "umbral": 0.65,
+        "cobertura": 0.5640535372848948,
+        "acierto": 0.5898305084745763
+      },
+      {
+        "umbral": 0.7,
+        "cobertura": 0.5086042065009561,
+        "acierto": 0.6090225563909775
+      },
+      {
+        "umbral": 0.75,
+        "cobertura": 0.45506692160611856,
+        "acierto": 0.6176470588235294
+      },
+      {
+        "umbral": 0.8,
+        "cobertura": 0.40535372848948376,
+        "acierto": 0.6367924528301887
+      },
+      {
+        "umbral": 0.85,
+        "cobertura": 0.34990439770554493,
+        "acierto": 0.6721311475409836
+      },
+      {
+        "umbral": 0.9,
+        "cobertura": 0.25047801147227533,
+        "acierto": 0.6641221374045801
+      },
+      {
+        "umbral": 0.95,
+        "cobertura": 0.1586998087954111,
+        "acierto": 0.6506024096385542
+      }
+    ]
+  },
+  "calibrado": {
+    "accuracy": 0.47036328871892924,
+    "f1_macro_29": 0.3290350227574303,
+    "f1_weighted": 0.46444491313542446,
+    "ece": 0.06801070312810903,
+    "confianza_promedio": 0.5200636386871338,
+    "cobertura_umbral": 0.4149139579349904,
+    "acierto_sobre_umbral": 0.6497695852534562,
+    "reduccion_tiempo": 0.2695984703632887,
+    "top3": 0.6806883365200764,
+    "pct_a_clases_sin_datos": 0.019120458891013385,
+    "curva": [
+      {
+        "umbral": 0.3,
+        "cobertura": 0.8030592734225621,
+        "acierto": 0.5261904761904762
+      },
+      {
+        "umbral": 0.35,
+        "cobertura": 0.7189292543021033,
+        "acierto": 0.5452127659574468
+      },
+      {
+        "umbral": 0.4,
+        "cobertura": 0.6347992351816444,
+        "acierto": 0.5692771084337349
+      },
+      {
+        "umbral": 0.45,
+        "cobertura": 0.5850860420650096,
+        "acierto": 0.5718954248366013
+      },
+      {
+        "umbral": 0.5,
+        "cobertura": 0.5277246653919694,
+        "acierto": 0.5978260869565217
+      },
+      {
+        "umbral": 0.55,
+        "cobertura": 0.4665391969407266,
+        "acierto": 0.6229508196721312
+      },
+      {
+        "umbral": 0.6,
+        "cobertura": 0.4149139579349904,
+        "acierto": 0.6497695852534562
+      },
+      {
+        "umbral": 0.65,
+        "cobertura": 0.34608030592734224,
+        "acierto": 0.6685082872928176
+      },
+      {
+        "umbral": 0.7,
+        "cobertura": 0.27724665391969405,
+        "acierto": 0.7034482758620689
+      },
+      {
+        "umbral": 0.75,
+        "cobertura": 0.1931166347992352,
+        "acierto": 0.7227722772277227
+      },
+      {
+        "umbral": 0.8,
+        "cobertura": 0.09177820267686425,
+        "acierto": 0.7083333333333334
+      },
+      {
+        "umbral": 0.85,
+        "cobertura": 0.03441682600382409,
+        "acierto": 0.7222222222222222
+      },
+      {
+        "umbral": 0.9,
+        "cobertura": 0.0038240917782026767,
+        "acierto": 1.0
+      },
+      {
+        "umbral": 0.95,
+        "cobertura": 0.0,
+        "acierto": null
+      }
+    ]
+  },
+  "partes": [
+    {
+      "parte": 1,
+      "n_prueba": 106,
+      "n_reales_entrenamiento": 353,
+      "n_calibracion": 64,
+      "temperatura": 1.497689962387085,
+      "exactitud_parte": 0.5,
+      "historial": [
+        {
+          "epoca": 1,
+          "perdida": 3.0466638892484466,
+          "exactitud_cal": 0.34375
+        },
+        {
+          "epoca": 2,
+          "perdida": 1.004701755873488,
+          "exactitud_cal": 0.4375
+        },
+        {
+          "epoca": 3,
+          "perdida": 0.5064579054915528,
+          "exactitud_cal": 0.484375
+        },
+        {
+          "epoca": 4,
+          "perdida": 0.3245517698567512,
+          "exactitud_cal": 0.46875
+        },
+        {
+          "epoca": 5,
+          "perdida": 0.22146608704085805,
+          "exactitud_cal": 0.46875
+        },
+        {
+          "epoca": 6,
+          "perdida": 0.14318047079143886,
+          "exactitud_cal": 0.4375
+        }
+      ],
+      "minutos": 25.7
+    },
+    {
+      "parte": 2,
+      "n_prueba": 105,
+      "n_reales_entrenamiento": 355,
+      "n_calibracion": 63,
+      "temperatura": 1.2181953191757202,
+      "exactitud_parte": 0.44761904761904764,
+      "historial": [
+        {
+          "epoca": 1,
+          "perdida": 3.016543644814674,
+          "exactitud_cal": 0.4603174603174603
+        },
+        {
+          "epoca": 2,
+          "perdida": 1.0145167776343516,
+          "exactitud_cal": 0.5079365079365079
+        },
+        {
+          "epoca": 3,
+          "perdida": 0.5125672066622071,
+          "exactitud_cal": 0.42857142857142855
+        },
+        {
+          "epoca": 4,
+          "perdida": 0.3326690394734085,
+          "exactitud_cal": 0.4444444444444444
+        },
+        {
+          "epoca": 5,
+          "perdida": 0.24235176265609723,
+          "exactitud_cal": 0.4126984126984127
+        }
+      ],
+      "minutos": 21.2
+    },
+    {
+      "parte": 3,
+      "n_prueba": 104,
+      "n_reales_entrenamiento": 360,
+      "n_calibracion": 59,
+      "temperatura": 1.10457181930542,
+      "exactitud_parte": 0.4519230769230769,
+      "historial": [
+        {
+          "epoca": 1,
+          "perdida": 3.045922894735594,
+          "exactitud_cal": 0.3559322033898305
+        },
+        {
+          "epoca": 2,
+          "perdida": 1.0465142236905054,
+          "exactitud_cal": 0.5254237288135594
+        },
+        {
+          "epoca": 3,
+          "perdida": 0.5153771766318797,
+          "exactitud_cal": 0.4915254237288136
+        },
+        {
+          "epoca": 4,
+          "perdida": 0.34492548969616227,
+          "exactitud_cal": 0.5254237288135594
+        },
+        {
+          "epoca": 5,
+          "perdida": 0.23945980371596912,
+          "exactitud_cal": 0.5084745762711864
+        }
+      ],
+      "minutos": 19.9
+    },
+    {
+      "parte": 4,
+      "n_prueba": 104,
+      "n_reales_entrenamiento": 359,
+      "n_calibracion": 60,
+      "temperatura": 1.1139715909957886,
+      "exactitud_parte": 0.4807692307692308,
+      "historial": [
+        {
+          "epoca": 1,
+          "perdida": 3.033112687033576,
+          "exactitud_cal": 0.4666666666666667
+        },
+        {
+          "epoca": 2,
+          "perdida": 1.0109383218862988,
+          "exactitud_cal": 0.55
+        },
+        {
+          "epoca": 3,
+          "perdida": 0.5186564250186354,
+          "exactitud_cal": 0.4666666666666667
+        },
+        {
+          "epoca": 4,
+          "perdida": 0.32072059414139736,
+          "exactitud_cal": 0.5
+        },
+        {
+          "epoca": 5,
+          "perdida": 0.22261559166987469,
+          "exactitud_cal": 0.48333333333333334
+        }
+      ],
+      "minutos": 20.0
+    },
+    {
+      "parte": 5,
+      "n_prueba": 104,
+      "n_reales_entrenamiento": 359,
+      "n_calibracion": 60,
+      "temperatura": 2.0928330421447754,
+      "exactitud_parte": 0.47115384615384615,
+      "historial": [
+        {
+          "epoca": 1,
+          "perdida": 3.035376999292288,
+          "exactitud_cal": 0.3333333333333333
+        },
+        {
+          "epoca": 2,
+          "perdida": 1.0197067318131794,
+          "exactitud_cal": 0.4166666666666667
+        },
+        {
+          "epoca": 3,
+          "perdida": 0.5150883523411713,
+          "exactitud_cal": 0.4166666666666667
+        },
+        {
+          "epoca": 4,
+          "perdida": 0.3347056381916208,
+          "exactitud_cal": 0.43333333333333335
+        },
+        {
+          "epoca": 5,
+          "perdida": 0.23080176977767936,
+          "exactitud_cal": 0.48333333333333334
+        },
+        {
+          "epoca": 6,
+          "perdida": 0.15220355661481047,
+          "exactitud_cal": 0.5
+        },
+        {
+          "epoca": 7,
+          "perdida": 0.10881831098415025,
+          "exactitud_cal": 0.4666666666666667
+        },
+        {
+          "epoca": 8,
+          "perdida": 0.06933671349202292,
+          "exactitud_cal": 0.4666666666666667
+        },
+        {
+          "epoca": 9,
+          "perdida": 0.04804497160413932,
+          "exactitud_cal": 0.45
+        }
+      ],
+      "minutos": 35.2
+    }
+  ],
+  "comparacion_original": {
+    "accuracy_original": 0.2447418738049713,
+    "f1_macro_29_original": 0.16423824556803124,
+    "mcnemar": {
+      "solo_original_acierta": 27,
+      "solo_nuevo_acierta": 145,
+      "p_value": 9.962498248584976e-21
+    }
+  }
+}

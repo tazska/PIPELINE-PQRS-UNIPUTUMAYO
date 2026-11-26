@@ -1,0 +1,524 @@
+﻿id,clase_nombre,predicho,confianza,acierto
+REAL-00008,Talento Humano,Vicerrectoría Administrativa,0.27420008,0
+REAL-00009,Admisiones,Vicerrectoría Administrativa,0.33023763,0
+REAL-00010,Admisiones,Vicerrectoría Administrativa,0.33023763,0
+REAL-00011,Admisiones,Vicerrectoría Administrativa,0.33023763,0
+REAL-00012,Ventanilla Única,Vicerrectoría Administrativa,0.1719082,0
+REAL-00013,Planeación,Facultad TIC,0.33276892,0
+REAL-00014,Planeación,Registro y Control Académico,0.18492569,0
+REAL-00015,Talento Humano,Registro y Control Académico,0.47859085,0
+REAL-00016,Facultad de Ingeniería y Ciencias Básicas,Registro y Control Académico,0.7744693,0
+REAL-00017,Talento Humano,Facultad TIC,0.2805309,0
+REAL-00018,Bienestar Universitario,Vicerrectoría Académica,0.90655726,0
+REAL-00019,Talento Humano,Talento Humano,0.95767605,1
+REAL-00020,Talento Humano,Talento Humano,0.37979588,1
+REAL-00021,Facultad de Ingeniería y Ciencias Básicas,Consejo Académico,0.7488571,0
+REAL-00022,Internacionalización,Ventanilla Única,0.17221184,0
+REAL-00023,Internacionalización,Vicerrectoría Académica,0.24644814,0
+REAL-00024,Vicerrectoría Académica,Presupuesto,0.33820826,0
+REAL-00025,Talento Humano,Talento Humano,0.707541,1
+REAL-00026,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.986868,1
+REAL-00027,Control Interno,"Facultad de Administración, Ciencias Económicas y Contables",0.35285926,0
+REAL-00028,Talento Humano,Tesorería,0.42598522,0
+REAL-00029,Talento Humano,Atención al Usuario,0.1710094,0
+REAL-00030,Talento Humano,Presupuesto,0.22201015,0
+REAL-00032,Vicerrectoría Académica,Atención al Usuario,0.41233185,0
+REAL-00033,Atención al Usuario,Egresados,0.11935205,0
+REAL-00034,Talento Humano,Talento Humano,0.95015556,1
+REAL-00035,Contratación,Secretaría Ejecutiva,0.28815556,0
+REAL-00036,Contratación,Tesorería,0.22394145,0
+REAL-00037,Talento Humano,Talento Humano,0.61208004,1
+REAL-00038,Talento Humano,Tesorería,0.3549374,0
+REAL-00039,"Facultad de Administración, Ciencias Económicas y Contables",Ventanilla Única,0.31485903,0
+REAL-00040,Talento Humano,Tesorería,0.404141,0
+REAL-00041,Talento Humano,Vicerrectoría Administrativa,0.623321,0
+REAL-00042,Talento Humano,Presupuesto,0.2698689,0
+REAL-00043,Centro de Investigación,Centro de Investigación,0.288386,1
+REAL-00044,Rectoría,Secretaría Ejecutiva,0.4813397,0
+REAL-00045,Talento Humano,Egresados,0.24534526,0
+REAL-00046,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.88565797,1
+REAL-00047,Administración de Empresas (Mocoa),Tesorería,0.78092825,0
+REAL-00048,Talento Humano,Atención al Usuario,0.5997855,0
+REAL-00049,Talento Humano,Atención al Usuario,0.25493425,0
+REAL-00050,Registro y Control Académico,Vicerrectoría Administrativa,0.6752995,0
+REAL-00051,Bienestar Universitario,Vicerrectoría Académica,0.63808715,0
+REAL-00052,Vicerrectoría Administrativa,Registro y Control Académico,0.13414437,0
+REAL-00053,Vicerrectoría Académica,Secretaría Ejecutiva,0.87907356,0
+REAL-00054,Tesorería,Tesorería,0.28957617,1
+REAL-00055,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.24660972,1
+REAL-00056,Tesorería,Vicerrectoría Académica,0.30093342,0
+REAL-00057,Talento Humano,Presupuesto,0.2698689,0
+REAL-00058,Contratación,Atención al Usuario,0.3283433,0
+REAL-00059,Rectoría,Rectoría,0.30678296,1
+REAL-00060,Talento Humano,Ventanilla Única,0.28775865,0
+REAL-00061,Vicerrectoría Académica,Registro y Control Académico,0.5486154,0
+REAL-00062,Consejo Académico,Secretaría Ejecutiva,0.5208895,0
+REAL-00063,Tesorería,Vicerrectoría Administrativa,0.9048909,0
+REAL-00064,Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Académica,0.48571044,0
+REAL-00065,Vicerrectoría Académica,Vicerrectoría Administrativa,0.3197096,0
+REAL-00066,Presupuesto,Contratación,0.14463462,0
+REAL-00067,Contratación,Bienestar Universitario,0.19507708,0
+REAL-00068,Contratación,Tesorería,0.3849584,0
+REAL-00069,Talento Humano,Posgrados,0.11637031,0
+REAL-00070,Internacionalización,Vicerrectoría Administrativa,0.8379991,0
+REAL-00071,Tesorería,Vicerrectoría Administrativa,0.37485382,0
+REAL-00072,Contratación,Posgrados,0.36192766,0
+REAL-00073,Contratación,Vicerrectoría Administrativa,0.69416696,0
+REAL-00074,"Facultad de Administración, Ciencias Económicas y Contables",Administración de Empresas (Mocoa),0.60701007,0
+REAL-00075,Talento Humano,Talento Humano,0.9644988,1
+REAL-00076,Rectoría,Articulación,0.7615976,0
+REAL-00077,Consejo Académico,Egresados,0.9484212,0
+REAL-00078,Talento Humano,Consejo Académico,0.39690143,0
+REAL-00079,Admisiones,Egresados,0.9484212,0
+REAL-00080,Bienestar Universitario,Articulación,0.45355853,0
+REAL-00081,Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.73064506,1
+REAL-00082,Contratación,Atención al Usuario,0.36042,0
+REAL-00083,Contratación,Atención al Usuario,0.20693545,0
+REAL-00084,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.9682814,1
+REAL-00085,Talento Humano,Vicerrectoría Administrativa,0.63437575,0
+REAL-00086,Talento Humano,Vicerrectoría Administrativa,0.73025817,0
+REAL-00087,Contratación,Secretaría Ejecutiva,0.33789366,0
+REAL-00088,Consejo Académico,Facultad de Ingeniería y Ciencias Básicas,0.6003811,0
+REAL-00089,Consejo Académico,Secretaría Ejecutiva,0.5597979,0
+REAL-00090,Contratación,Vicerrectoría Académica,0.20033273,0
+REAL-00091,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.45398188,1
+REAL-00092,Talento Humano,Rectoría,0.33844197,0
+REAL-00093,Tesorería,Vicerrectoría Administrativa,0.31564072,0
+REAL-00094,Contratación,Atención al Usuario,0.269122,0
+REAL-00095,Facultad de Ingeniería y Ciencias Básicas,Jardín Botánico,0.44066495,0
+REAL-00096,Vicerrectoría Administrativa,Atención al Usuario,0.6629908,0
+REAL-00097,Registro y Control Académico,Vicerrectoría Académica,0.44889623,0
+REAL-00098,Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.9190617,0
+REAL-00099,Facultad de Ingeniería y Ciencias Básicas,Moodle,0.24426052,0
+REAL-00100,Contratación,Vicerrectoría Administrativa,0.22189607,0
+REAL-00101,Comunicaciones,Rectoría,0.31677434,0
+REAL-00102,Vicerrectoría Académica,Bienestar Universitario,0.29926306,0
+REAL-00103,Presupuesto,Vicerrectoría Administrativa,0.9507532,0
+REAL-00104,Vicerrectoría Administrativa,Admisiones,0.17207411,0
+REAL-00105,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.9507532,1
+REAL-00106,Rectoría,Vicerrectoría Académica,0.26458636,0
+REAL-00107,Internacionalización,Internacionalización,0.5160325,1
+REAL-00108,Consejo Académico,Vicerrectoría Administrativa,0.668332,0
+REAL-00109,Vicerrectoría Académica,Tesorería,0.42736873,0
+REAL-00110,Registro y Control Académico,Talento Humano,0.22140642,0
+REAL-00111,Talento Humano,Talento Humano,0.42806473,1
+REAL-00112,Vicerrectoría Académica,Jardín Botánico,0.3165793,0
+REAL-00113,Vicerrectoría Administrativa,Comunicaciones,0.8366272,0
+REAL-00114,Consejo Académico,"Facultad de Administración, Ciencias Económicas y Contables",0.78892714,0
+REAL-00115,Contratación,Contratación,0.31014928,1
+REAL-00116,Vicerrectoría Académica,Articulación,0.99832684,0
+REAL-00117,Jardín Botánico,Vicerrectoría Académica,0.3034957,0
+REAL-00118,Rectoría,Vicerrectoría Administrativa,0.57570255,0
+REAL-00119,Tesorería,Vicerrectoría Administrativa,0.83204603,0
+REAL-00120,Tesorería,Vicerrectoría Académica,0.865313,0
+REAL-00121,Talento Humano,Talento Humano,0.2169852,1
+REAL-00122,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.9634066,1
+REAL-00123,Registro y Control Académico,Planeación,0.40449128,0
+REAL-00124,Talento Humano,Talento Humano,0.9491835,1
+REAL-00125,Vicerrectoría Académica,Vicerrectoría Académica,0.99829787,1
+REAL-00126,Facultad de Ingeniería y Ciencias Básicas,Rectoría,0.8204259,0
+REAL-00127,Centro de Investigación,Atención al Usuario,0.776577,0
+REAL-00128,Bienestar Universitario,Bienestar Universitario,0.70620584,1
+REAL-00129,Tesorería,Secretaría Ejecutiva,0.3044974,0
+REAL-00130,Talento Humano,Registro y Control Académico,0.20643507,0
+REAL-00131,"Facultad de Administración, Ciencias Económicas y Contables",Planeación,0.5403087,0
+REAL-00132,Vicerrectoría Administrativa,Control Interno,0.95194125,0
+REAL-00133,Vicerrectoría Académica,Control Interno,0.95194125,0
+REAL-00134,Tesorería,Tesorería,0.6783665,1
+REAL-00135,Vicerrectoría Administrativa,Control Interno,0.28243795,0
+REAL-00136,Consejo Académico,Vicerrectoría Académica,0.4896866,0
+REAL-00137,Administración de Empresas (Mocoa),Vicerrectoría Administrativa,0.37172717,0
+REAL-00138,Talento Humano,Talento Humano,0.7855154,1
+REAL-00139,Talento Humano,Consejo Académico,0.20322436,0
+REAL-00140,Talento Humano,Posgrados,0.18742232,0
+REAL-00141,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.78891677,1
+REAL-00142,Vicerrectoría Administrativa,Biblioteca,0.71901417,0
+REAL-00143,Contratación,Contratación,0.25755557,1
+REAL-00144,Tesorería,Vicerrectoría Administrativa,0.85405475,0
+REAL-00145,Vicerrectoría Administrativa,Rectoría,0.3066056,0
+REAL-00146,Registro y Control Académico,Vicerrectoría Académica,0.24527235,0
+REAL-00147,Talento Humano,Talento Humano,0.48643616,1
+REAL-00148,Registro y Control Académico,Secretaría Ejecutiva,0.96587443,0
+REAL-00149,Ventanilla Única,Vicerrectoría Administrativa,0.97161496,0
+REAL-00150,Archivo Central,Contratación,0.79183125,0
+REAL-00151,Ventanilla Única,Ventanilla Única,0.56876904,1
+REAL-00152,Talento Humano,Talento Humano,0.22044441,1
+REAL-00153,Rectoría,Control Interno,0.30314645,0
+REAL-00154,Ventanilla Única,Vicerrectoría Académica,0.53394026,0
+REAL-00155,Vicerrectoría Académica,Rectoría,0.3709644,0
+REAL-00156,Rectoría,Rectoría,0.3624509,1
+REAL-00157,Secretaría Ejecutiva,Vicerrectoría Administrativa,0.4642613,0
+REAL-00158,Bienestar Universitario,Rectoría,0.18732007,0
+REAL-00159,Rectoría,Vicerrectoría Académica,0.87669015,0
+REAL-00160,Contratación,Archivo Central,0.42298603,0
+REAL-00161,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.20994017,1
+REAL-00162,Rectoría,Presupuesto,0.5963046,0
+REAL-00163,Vicerrectoría Académica,Vicerrectoría Académica,0.9651872,1
+REAL-00164,Rectoría,Vicerrectoría Académica,0.52321285,0
+REAL-00165,Rectoría,Vicerrectoría Académica,0.587661,0
+REAL-00166,Planeación,Ventanilla Única,0.42942315,0
+REAL-00167,Rectoría,Vicerrectoría Académica,0.587661,0
+REAL-00168,Rectoría,Vicerrectoría Académica,0.587661,0
+REAL-00169,Vicerrectoría Administrativa,Talento Humano,0.4041373,0
+REAL-00170,Rectoría,Vicerrectoría Académica,0.587661,0
+REAL-00171,Rectoría,Vicerrectoría Académica,0.587661,0
+REAL-00172,Rectoría,Vicerrectoría Académica,0.587661,0
+REAL-00173,Jardín Botánico,Admisiones,0.20299326,0
+REAL-00174,Vicerrectoría Administrativa,Bienestar Universitario,0.19309424,0
+REAL-00175,Talento Humano,Tesorería,0.19979429,0
+REAL-00176,Talento Humano,Tesorería,0.31559426,0
+REAL-00177,Vicerrectoría Administrativa,Bienestar Universitario,0.23162386,0
+REAL-00178,"Facultad de Administración, Ciencias Económicas y Contables",Vicerrectoría Administrativa,0.75311273,0
+REAL-00179,"Facultad de Administración, Ciencias Económicas y Contables",Vicerrectoría Administrativa,0.75311273,0
+REAL-00180,Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Administrativa,0.75311273,0
+REAL-00181,Registro y Control Académico,"Facultad de Administración, Ciencias Económicas y Contables",0.20101401,0
+REAL-00182,Rectoría,Vicerrectoría Académica,0.8540888,0
+REAL-00183,Registro y Control Académico,Vicerrectoría Académica,0.7204413,0
+REAL-00184,Rectoría,Vicerrectoría Académica,0.8540888,0
+REAL-00185,Rectoría,Vicerrectoría Académica,0.8540888,0
+REAL-00186,Rectoría,Vicerrectoría Académica,0.8540888,0
+REAL-00187,Rectoría,Vicerrectoría Académica,0.8540888,0
+REAL-00188,Contratación,Atención al Usuario,0.26997823,0
+REAL-00189,Vicerrectoría Académica,Facultad TIC,0.51762676,0
+REAL-00190,Talento Humano,Rectoría,0.45628613,0
+REAL-00191,Rectoría,Vicerrectoría Administrativa,0.3846576,0
+REAL-00192,Rectoría,Vicerrectoría Académica,0.7800215,0
+REAL-00193,Rectoría,Vicerrectoría Académica,0.8907694,0
+REAL-00194,Bienestar Universitario,Vicerrectoría Académica,0.9934481,0
+REAL-00195,Rectoría,Vicerrectoría Académica,0.562086,0
+REAL-00196,Contratación,"Facultad de Administración, Ciencias Económicas y Contables",0.48444232,0
+REAL-00197,Rectoría,Vicerrectoría Académica,0.45785832,0
+REAL-00198,Rectoría,Vicerrectoría Académica,0.562086,0
+REAL-00199,Contratación,Vicerrectoría Administrativa,0.37162897,0
+REAL-00200,Rectoría,Vicerrectoría Académica,0.83091074,0
+REAL-00201,Tesorería,Vicerrectoría Académica,0.546336,0
+REAL-00202,Rectoría,Vicerrectoría Académica,0.562086,0
+REAL-00203,Planeación,Planeación,0.9645385,1
+REAL-00204,Vicerrectoría Administrativa,Biblioteca,0.9949586,0
+REAL-00205,Rectoría,Vicerrectoría Académica,0.7272534,0
+REAL-00206,Talento Humano,Presupuesto,0.16494271,0
+REAL-00207,Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Académica,0.9984509,0
+REAL-00208,Vicerrectoría Académica,Vicerrectoría Académica,0.9741053,1
+REAL-00209,Presupuesto,Vicerrectoría Administrativa,0.94662327,0
+REAL-00210,Centro de Investigación,Vicerrectoría Administrativa,0.43646398,0
+REAL-00211,Talento Humano,Talento Humano,0.8412812,1
+REAL-00212,Contratación,Vicerrectoría Administrativa,0.60316205,0
+REAL-00213,Talento Humano,Presupuesto,0.19492583,0
+REAL-00214,Vicerrectoría Administrativa,Atención al Usuario,0.25093204,0
+REAL-00215,Vicerrectoría Académica,Gratuidad,0.999691,0
+REAL-00216,Vicerrectoría Académica,Archivo Central,0.45695847,0
+REAL-00217,Talento Humano,Atención al Usuario,0.28596947,0
+REAL-00218,Contratación,Contratación,0.8173529,1
+REAL-00219,Vicerrectoría Académica,Rectoría,0.63565814,0
+REAL-00220,Vicerrectoría Académica,Ventanilla Única,0.7258033,0
+REAL-00221,Talento Humano,Presupuesto,0.16281576,0
+REAL-00222,Talento Humano,Ventanilla Única,0.3119343,0
+REAL-00223,Biblioteca,Archivo Central,0.60494727,0
+REAL-00224,Centro de Investigación,Rectoría,0.25285557,0
+REAL-00225,Bienestar Universitario,Consejo Académico,0.34332365,0
+REAL-00226,Contratación,Vicerrectoría Administrativa,0.9017649,0
+REAL-00227,Tesorería,Contratación,0.8598226,0
+REAL-00228,Talento Humano,Talento Humano,0.82304466,1
+REAL-00229,Vicerrectoría Administrativa,Comunicaciones,0.24883981,0
+REAL-00230,Registro y Control Académico,Registro y Control Académico,0.61827433,1
+REAL-00231,Contratación,Vicerrectoría Administrativa,0.15298961,0
+REAL-00232,Contratación,Contratación,0.28459585,1
+REAL-00233,Contratación,Facultad TIC,0.27380693,0
+REAL-00234,Contratación,Atención al Usuario,0.12277041,0
+REAL-00235,Atención al Usuario,Atención al Usuario,0.6398699,1
+REAL-00236,Consejo Académico,Secretaría Ejecutiva,0.19889767,0
+REAL-00237,Rectoría,Vicerrectoría Administrativa,0.32674077,0
+REAL-00238,Vicerrectoría Administrativa,Rectoría,0.4403331,0
+REAL-00239,Bienestar Universitario,Articulación,0.8411307,0
+REAL-00240,Vicerrectoría Académica,Vicerrectoría Administrativa,0.7077827,0
+REAL-00241,Contratación,Contratación,0.6869678,1
+REAL-00242,Jardín Botánico,Vicerrectoría Académica,0.71779585,0
+REAL-00243,Rectoría,Articulación,0.7222817,0
+REAL-00244,Vicerrectoría Académica,Vicerrectoría Académica,0.16949424,1
+REAL-00245,Registro y Control Académico,Ventanilla Única,0.22870265,0
+REAL-00246,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.37379566,1
+REAL-00247,Contratación,Secretaría Ejecutiva,0.1942962,0
+REAL-00248,Contratación,Contratación,0.34769255,1
+REAL-00249,Vicerrectoría Administrativa,Atención al Usuario,0.24302317,0
+REAL-00250,Talento Humano,Talento Humano,0.9425845,1
+REAL-00251,Facultad TIC,Articulación,0.40420738,0
+REAL-00252,Vicerrectoría Académica,Vicerrectoría Administrativa,0.41853556,0
+REAL-00253,Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.99872917,1
+REAL-00254,Recursos Físicos y Mantenimiento,Recursos Físicos y Mantenimiento,0.40583736,1
+REAL-00255,Facultad TIC,Gratuidad,0.982301,0
+REAL-00256,Vicerrectoría Académica,Vicerrectoría Administrativa,0.22650427,0
+REAL-00257,Rectoría,Atención al Usuario,0.6005643,0
+REAL-00258,"Facultad de Administración, Ciencias Económicas y Contables",Registro y Control Académico,0.4659788,0
+REAL-00259,Contratación,Egresados,0.10483412,0
+REAL-00260,Centro de Investigación,Registro y Control Académico,0.28553876,0
+REAL-00261,Talento Humano,Vicerrectoría Administrativa,0.34140807,0
+REAL-00262,Facultad TIC,Vicerrectoría Administrativa,0.18268827,0
+REAL-00263,Vicerrectoría Administrativa,Ventanilla Única,0.47370794,0
+REAL-00264,Contratación,Vicerrectoría Administrativa,0.44379237,0
+REAL-00265,Centro de Investigación,Articulación,0.7578566,0
+REAL-00266,Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.37107587,0
+REAL-00267,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.21196498,1
+REAL-00268,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.55516344,1
+REAL-00269,Talento Humano,Tesorería,0.27034062,0
+REAL-00270,Rectoría,Presupuesto,0.47447312,0
+REAL-00271,Rectoría,Vicerrectoría Académica,0.8775195,0
+REAL-00272,Consejo Directivo,Secretaría Ejecutiva,0.62882286,0
+REAL-00273,Tesorería,Ventanilla Única,0.5766848,0
+REAL-00274,Facultad de Ingeniería y Ciencias Básicas,Centro de Investigación,0.8916944,0
+REAL-00275,Facultad TIC,Centro de Investigación,0.8916944,0
+REAL-00276,Vicerrectoría Administrativa,Logística de Eventos,0.8732684,0
+REAL-00277,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.73169595,1
+REAL-00278,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.24215166,1
+REAL-00279,Rectoría,"Facultad de Administración, Ciencias Económicas y Contables",0.73248404,0
+REAL-00280,Facultad de Ingeniería y Ciencias Básicas,Articulación,0.4328994,0
+REAL-00281,Facultad de Ingeniería y Ciencias Básicas,Bienestar Universitario,0.25556412,0
+REAL-00282,Vicerrectoría Administrativa,Logística de Eventos,0.7452283,0
+REAL-00283,Rectoría,Presupuesto,0.5790965,0
+REAL-00284,Vicerrectoría Administrativa,Talento Humano,0.8119291,0
+REAL-00285,Vicerrectoría Administrativa,Bienestar Universitario,0.58083504,0
+REAL-00286,Rectoría,Secretaría Ejecutiva,0.30002493,0
+REAL-00287,Consejo Académico,Vicerrectoría Académica,0.97308075,0
+REAL-00288,"Facultad de Administración, Ciencias Económicas y Contables",Vicerrectoría Administrativa,0.32738647,0
+REAL-00289,Vicerrectoría Administrativa,Control Interno,0.2774776,0
+REAL-00290,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.55516344,1
+REAL-00291,Registro y Control Académico,Registro y Control Académico,0.97834104,1
+REAL-00292,Registro y Control Académico,Registro y Control Académico,0.97834104,1
+REAL-00293,Vicerrectoría Administrativa,Logística de Eventos,0.98988473,0
+REAL-00294,Vicerrectoría Administrativa,Biblioteca,0.4684071,0
+REAL-00295,Rectoría,Vicerrectoría Administrativa,0.32999521,0
+REAL-00296,Vicerrectoría Administrativa,Control Interno,0.98730266,0
+REAL-00297,Vicerrectoría Administrativa,Logística de Eventos,0.94916284,0
+REAL-00298,Consejo Académico,Posgrados,0.30223528,0
+REAL-00299,Consejo Académico,Secretaría Ejecutiva,0.46086922,0
+REAL-00300,Talento Humano,Registro y Control Académico,0.4705775,0
+REAL-00301,Talento Humano,Ventanilla Única,0.2705953,0
+REAL-00302,Facultad de Ingeniería y Ciencias Básicas,Internacionalización,0.14996009,0
+REAL-00303,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.77416086,1
+REAL-00304,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.26560706,1
+REAL-00305,Consejo Académico,Recursos Físicos y Mantenimiento,0.4531885,0
+REAL-00306,Consejo Académico,Logística de Eventos,0.49962422,0
+REAL-00307,Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Administrativa,0.60796523,0
+REAL-00308,Vicerrectoría Administrativa,Logística de Eventos,0.49366474,0
+REAL-00309,Ventanilla Única,Talento Humano,0.8448026,0
+REAL-00310,Vicerrectoría Administrativa,Logística de Eventos,0.99934953,0
+REAL-00311,Contratación,Ventanilla Única,0.43564442,0
+REAL-00312,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.9651109,1
+REAL-00313,Talento Humano,Vicerrectoría Administrativa,0.6283257,0
+REAL-00314,Contratación,Rectoría,0.41188338,0
+REAL-00315,Contratación,Vicerrectoría Administrativa,0.89038014,0
+REAL-00316,Talento Humano,Talento Humano,0.5351734,1
+REAL-00317,Jardín Botánico,Vicerrectoría Administrativa,0.46398273,0
+REAL-00318,Centro de Investigación,Rectoría,0.27409524,0
+REAL-00319,Tesorería,Consejo Académico,0.36369818,0
+REAL-00320,Vicerrectoría Académica,Administración de Empresas (Mocoa),0.79296947,0
+REAL-00321,Talento Humano,Vicerrectoría Administrativa,0.43993738,0
+REAL-00322,Rectoría,Consejo Académico,0.9842764,0
+REAL-00323,Consejo Académico,Consejo Académico,0.96218944,1
+REAL-00324,Consejo Directivo,Consejo Académico,0.9842764,0
+REAL-00325,Centro de Investigación,Consejo Académico,0.9842764,0
+REAL-00326,Registro y Control Académico,Tesorería,0.9161966,0
+REAL-00327,Consejo Directivo,Consejo Directivo,0.91525203,1
+REAL-00328,Rectoría,Recursos Físicos y Mantenimiento,0.25131497,0
+REAL-00329,Rectoría,Posgrados,0.3688481,0
+REAL-00330,Vicerrectoría Académica,Rectoría,0.9602208,0
+REAL-00331,Rectoría,Vicerrectoría Administrativa,0.8432509,0
+REAL-00332,Jardín Botánico,Vicerrectoría Administrativa,0.7662776,0
+REAL-00333,Planeación,Vicerrectoría Administrativa,0.68945277,0
+REAL-00334,Registro y Control Académico,Vicerrectoría Administrativa,0.24469532,0
+REAL-00335,Vicerrectoría Académica,Vicerrectoría Administrativa,0.24469532,0
+REAL-00336,Rectoría,Atención al Usuario,0.36696082,0
+REAL-00337,Facultad TIC,Registro y Control Académico,0.71609616,0
+REAL-00338,Tesorería,Vicerrectoría Administrativa,0.823844,0
+REAL-00339,Vicerrectoría Administrativa,Logística de Eventos,0.99251306,0
+REAL-00340,Consejo Académico,Control Interno,0.55550766,0
+REAL-00341,Facultad de Ingeniería y Ciencias Básicas,Bienestar Universitario,0.5313189,0
+REAL-00342,Logística de Eventos,Archivo Central,0.6766948,0
+REAL-00343,Vicerrectoría Académica,Bienestar Universitario,0.7643226,0
+REAL-00344,Talento Humano,Talento Humano,0.8267264,1
+REAL-00345,"Facultad de Administración, Ciencias Económicas y Contables",Atención al Usuario,0.5028868,0
+REAL-00346,Logística de Eventos,Logística de Eventos,0.9462393,1
+REAL-00347,Logística de Eventos,Vicerrectoría Administrativa,0.9883885,0
+REAL-00348,Rectoría,Posgrados,0.23929444,0
+REAL-00349,Vicerrectoría Administrativa,Bienestar Universitario,0.27137977,0
+REAL-00350,Logística de Eventos,Vicerrectoría Administrativa,0.8503581,0
+REAL-00351,Talento Humano,Talento Humano,0.9885554,1
+REAL-00352,Centro de Investigación,Administración de Empresas (Mocoa),0.7240755,0
+REAL-00353,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.6041337,1
+REAL-00354,Bienestar Universitario,Vicerrectoría Administrativa,0.5520182,0
+REAL-00355,Logística de Eventos,Logística de Eventos,0.9926036,1
+REAL-00356,Rectoría,Vicerrectoría Administrativa,0.6672315,0
+REAL-00357,"Facultad de Administración, Ciencias Económicas y Contables",Logística de Eventos,0.9926036,0
+REAL-00358,Contratación,Vicerrectoría Administrativa,0.22924958,0
+REAL-00359,Logística de Eventos,Biblioteca,0.23182915,0
+REAL-00360,Vicerrectoría Administrativa,Planeación,0.635533,0
+REAL-00361,Registro y Control Académico,Contratación,0.62075084,0
+REAL-00362,Rectoría,Rectoría,0.7403183,1
+REAL-00363,Centro de Investigación,Bienestar Universitario,0.19292639,0
+REAL-00364,Vicerrectoría Académica,"Facultad de Administración, Ciencias Económicas y Contables",0.43457648,0
+REAL-00365,Logística de Eventos,Vicerrectoría Administrativa,0.46737576,0
+REAL-00366,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.6502086,1
+REAL-00367,Rectoría,Rectoría,0.20499784,1
+REAL-00368,Rectoría,Planeación,0.45598242,0
+REAL-00369,Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.6785054,0
+REAL-00370,Registro y Control Académico,Registro y Control Académico,0.99600357,1
+REAL-00371,Vicerrectoría Académica,Atención al Usuario,0.99719304,0
+REAL-00372,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.22032124,1
+REAL-00373,Contratación,Contratación,0.3582668,1
+REAL-00374,Contratación,Vicerrectoría Académica,0.19124113,0
+REAL-00375,Logística de Eventos,Archivo Central,0.37919438,0
+REAL-00376,Rectoría,Registro y Control Académico,0.9213837,0
+REAL-00377,Consejo Directivo,Registro y Control Académico,0.9213837,0
+REAL-00378,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.80403036,1
+REAL-00379,Contratación,Rectoría,0.2233366,0
+REAL-00380,Tesorería,Comunicaciones,0.18761371,0
+REAL-00381,Vicerrectoría Académica,Facultad TIC,0.9420498,0
+REAL-00382,Talento Humano,Vicerrectoría Administrativa,0.5546435,0
+REAL-00383,Rectoría,Vicerrectoría Administrativa,0.7638524,0
+REAL-00384,Vicerrectoría Administrativa,Ventanilla Única,0.25352237,0
+REAL-00385,Rectoría,Rectoría,0.9788548,1
+REAL-00386,Contratación,Rectoría,0.9788548,0
+REAL-00387,Logística de Eventos,Apoyo Psicosocial,0.21436019,0
+REAL-00388,Ventanilla Única,Comunicaciones,0.20952037,0
+REAL-00389,Centro de Investigación,Facultad de Ingeniería y Ciencias Básicas,0.75598556,0
+REAL-00390,Talento Humano,Atención al Usuario,0.10431607,0
+REAL-00391,Bienestar Universitario,Articulación,0.9115434,0
+REAL-00392,Logística de Eventos,Vicerrectoría Administrativa,0.8503581,0
+REAL-00393,Logística de Eventos,Admisiones,0.3513224,0
+REAL-00394,"Facultad de Administración, Ciencias Económicas y Contables",Vicerrectoría Académica,0.92849463,0
+REAL-00395,Rectoría,Registro y Control Académico,0.37725997,0
+REAL-00396,Logística de Eventos,Archivo Central,0.48287678,0
+REAL-00397,Logística de Eventos,Vicerrectoría Administrativa,0.77186733,0
+REAL-00398,Logística de Eventos,Vicerrectoría Administrativa,0.86373097,0
+REAL-00399,Logística de Eventos,Admisiones,0.2896264,0
+REAL-00400,Logística de Eventos,Logística de Eventos,0.8532033,1
+REAL-00401,Logística de Eventos,Logística de Eventos,0.41643545,1
+REAL-00402,Talento Humano,Talento Humano,0.66439164,1
+REAL-00403,Logística de Eventos,Presupuesto,0.21881329,0
+REAL-00404,"Facultad de Administración, Ciencias Económicas y Contables",Registro y Control Académico,0.58390605,0
+REAL-00405,Ventanilla Única,Registro y Control Académico,0.58390605,0
+REAL-00406,Rectoría,Rectoría,0.67138577,1
+REAL-00407,Talento Humano,Registro y Control Académico,0.56661046,0
+REAL-00408,Logística de Eventos,Vicerrectoría Académica,0.5127002,0
+REAL-00409,Talento Humano,Vicerrectoría Administrativa,0.44070652,0
+REAL-00410,Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.28774074,0
+REAL-00411,Registro y Control Académico,Secretaría Ejecutiva,0.21927686,0
+REAL-00412,Rectoría,Centro de Investigación,0.9216334,0
+REAL-00413,Consejo Directivo,Centro de Investigación,0.9216334,0
+REAL-00414,Centro de Investigación,Registro y Control Académico,0.33977807,0
+REAL-00415,Talento Humano,Talento Humano,0.69876766,1
+REAL-00416,Vicerrectoría Administrativa,Control Interno,0.9939474,0
+REAL-00417,Bienestar Universitario,Vicerrectoría Académica,0.6388042,0
+REAL-00418,Rectoría,Vicerrectoría Administrativa,0.94746083,0
+REAL-00419,Consejo Académico,"Facultad de Administración, Ciencias Económicas y Contables",0.2970531,0
+REAL-00420,"Facultad de Administración, Ciencias Económicas y Contables","Facultad de Administración, Ciencias Económicas y Contables",0.2970531,1
+REAL-00421,Secretaría Ejecutiva,Atención al Usuario,0.41756347,0
+REAL-00422,Bienestar Universitario,Articulación,0.8653482,0
+REAL-00423,Talento Humano,Talento Humano,0.9858677,1
+REAL-00424,Rectoría,Control Interno,0.73179895,0
+REAL-00425,Ventanilla Única,Moodle,0.2955045,0
+REAL-00426,Ventanilla Única,Vicerrectoría Académica,0.29916742,0
+REAL-00427,Rectoría,Control Interno,0.995682,0
+REAL-00428,Ventanilla Única,Vicerrectoría Administrativa,0.81482095,0
+REAL-00429,Consejo Directivo,Control Interno,0.9983706,0
+REAL-00430,Rectoría,Tesorería,0.11046365,0
+REAL-00431,Control Interno,Control Interno,0.9481731,1
+REAL-00432,Facultad de Ingeniería y Ciencias Básicas,Bienestar Universitario,0.49402058,0
+REAL-00433,Logística de Eventos,Logística de Eventos,0.47211164,1
+REAL-00434,Ventanilla Única,Atención al Usuario,0.3533491,0
+REAL-00435,Vicerrectoría Administrativa,Rectoría,0.36634517,0
+REAL-00436,Consejo Directivo,Rectoría,0.36634517,0
+REAL-00437,Rectoría,Vicerrectoría Académica,0.4579915,0
+REAL-00438,Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Académica,0.4579915,0
+REAL-00439,Logística de Eventos,Vicerrectoría Administrativa,0.45194486,0
+REAL-00440,Consejo Académico,Vicerrectoría Académica,0.7726972,0
+REAL-00441,Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.6706767,0
+REAL-00442,Contratación,Vicerrectoría Administrativa,0.24221548,0
+REAL-00443,Registro y Control Académico,Ventanilla Única,0.31434172,0
+REAL-00444,Consejo Académico,Secretaría Ejecutiva,0.45981407,0
+REAL-00445,Logística de Eventos,Vicerrectoría Administrativa,0.77186733,0
+REAL-00446,Rectoría,Articulación,0.28642792,0
+REAL-00447,Logística de Eventos,Comunicaciones,0.372861,0
+REAL-00448,Rectoría,Comunicaciones,0.24822274,0
+REAL-00449,Tesorería,Ventanilla Única,0.18554257,0
+REAL-00450,Tesorería,Contratación,0.79473776,0
+REAL-00451,Logística de Eventos,Logística de Eventos,0.9257584,1
+REAL-00452,Facultad de Ingeniería y Ciencias Básicas,Talento Humano,0.82415587,0
+REAL-00453,Consejo Académico,Gratuidad,0.9918791,0
+REAL-00454,Secretaría Ejecutiva,Vicerrectoría Administrativa,0.81158346,0
+REAL-00455,Vicerrectoría Académica,Presupuesto,0.14220107,0
+REAL-00456,Ventanilla Única,Ventanilla Única,0.579742,1
+REAL-00457,Vicerrectoría Académica,Tesorería,0.20421253,0
+REAL-00458,Vicerrectoría Administrativa,Contratación,0.35895956,0
+REAL-00459,Rectoría,Vicerrectoría Administrativa,0.4021393,0
+REAL-00460,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.43450418,1
+REAL-00461,Talento Humano,Ventanilla Única,0.43164662,0
+REAL-00462,Logística de Eventos,Biblioteca,0.88190436,0
+REAL-00463,Logística de Eventos,Biblioteca,0.39835343,0
+REAL-00464,Facultad TIC,Jardín Botánico,0.30583692,0
+REAL-00465,Facultad TIC,Jardín Botánico,0.24849269,0
+REAL-00466,Ventanilla Única,Talento Humano,0.54605794,0
+REAL-00467,Ventanilla Única,Biblioteca,0.39835343,0
+REAL-00468,Talento Humano,Archivo Central,0.1977416,0
+REAL-00469,Vicerrectoría Académica,Tesorería,0.59616023,0
+REAL-00470,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.41174546,1
+REAL-00471,Facultad de Ingeniería y Ciencias Básicas,Secretaría Ejecutiva,0.21068163,0
+REAL-00472,Talento Humano,Rectoría,0.829429,0
+REAL-00473,Registro y Control Académico,Facultad de Ingeniería y Ciencias Básicas,0.98151714,0
+REAL-00474,Talento Humano,Ventanilla Única,0.48298693,0
+REAL-00475,Registro y Control Académico,Facultad de Ingeniería y Ciencias Básicas,0.9713225,0
+REAL-00476,Vicerrectoría Académica,Tesorería,0.59616023,0
+REAL-00477,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.80969566,1
+REAL-00478,Vicerrectoría Administrativa,Vicerrectoría Administrativa,0.2680493,1
+REAL-00479,Vicerrectoría Académica,Secretaría Ejecutiva,0.9489295,0
+REAL-00480,Talento Humano,Rectoría,0.231133,0
+REAL-00481,Talento Humano,Ventanilla Única,0.323649,0
+REAL-00482,Rectoría,Atención al Usuario,0.3575922,0
+REAL-00483,Talento Humano,Atención al Usuario,0.3575922,0
+REAL-00484,Vicerrectoría Académica,Secretaría Ejecutiva,0.5366814,0
+REAL-00485,Vicerrectoría Académica,Secretaría Ejecutiva,0.9814169,0
+REAL-00486,Facultad de Ingeniería y Ciencias Básicas,Vicerrectoría Académica,0.59043145,0
+REAL-00487,Contratación,Vicerrectoría Administrativa,0.5678211,0
+REAL-00488,Rectoría,Vicerrectoría Administrativa,0.5678211,0
+REAL-00489,Talento Humano,Rectoría,0.28124884,0
+REAL-00490,Talento Humano,Rectoría,0.20590846,0
+REAL-00491,Rectoría,Vicerrectoría Administrativa,0.584938,0
+REAL-00492,Contratación,Vicerrectoría Administrativa,0.584938,0
+REAL-00493,Rectoría,Vicerrectoría Administrativa,0.9432744,0
+REAL-00494,Centro de Investigación,Vicerrectoría Administrativa,0.9432744,0
+REAL-00495,Rectoría,Vicerrectoría Administrativa,0.68006593,0
+REAL-00496,Secretaría Ejecutiva,Vicerrectoría Administrativa,0.68006593,0
+REAL-00497,Talento Humano,Talento Humano,0.9913809,1
+REAL-00498,Logística de Eventos,Biblioteca,0.38244784,0
+REAL-00499,Consejo Académico,Archivo Central,0.23317224,0
+REAL-00500,Ventanilla Única,Vicerrectoría Administrativa,0.6294435,0
+REAL-00501,Rectoría,Posgrados,0.14160593,0
+REAL-00502,Vicerrectoría Académica,Posgrados,0.14160593,0
+REAL-00503,Talento Humano,Vicerrectoría Académica,0.20935442,0
+REAL-00504,Contratación,Rectoría,0.4975047,0
+REAL-00505,Rectoría,Vicerrectoría Administrativa,0.28374055,0
+REAL-00506,Control Interno,Vicerrectoría Administrativa,0.28374055,0
+REAL-00507,Registro y Control Académico,Tesorería,0.35643378,0
+REAL-00508,Rectoría,Vicerrectoría Administrativa,0.36194974,0
+REAL-00509,Bienestar Universitario,Vicerrectoría Administrativa,0.36194974,0
+REAL-00510,Rectoría,Rectoría,0.6126127,1
+REAL-00511,Vicerrectoría Académica,Rectoría,0.654784,0
+REAL-00512,Registro y Control Académico,Planeación,0.22594959,0
+REAL-00513,Consejo Académico,Planeación,0.59913653,0
+REAL-00514,Rectoría,Control Interno,0.98822826,0
+REAL-00515,Vicerrectoría Administrativa,Control Interno,0.98822826,0
+REAL-00516,Vicerrectoría Académica,Control Interno,0.98822826,0
+REAL-00517,Logística de Eventos,Logística de Eventos,0.88052136,1
+REAL-00518,Contratación,Secretaría Ejecutiva,0.28543693,0
+REAL-00519,Talento Humano,Secretaría Ejecutiva,0.28543693,0
+REAL-00520,Rectoría,Secretaría Ejecutiva,0.28543693,0
+REAL-00521,Rectoría,Secretaría Ejecutiva,0.8835971,0
+REAL-00522,Consejo Académico,Secretaría Ejecutiva,0.8835971,0
+REAL-00523,Rectoría,Vicerrectoría Académica,0.5806021,0
+REAL-00524,Talento Humano,Talento Humano,0.99176687,1
+REAL-00525,Logística de Eventos,Vicerrectoría Administrativa,0.808556,0
+REAL-00526,Logística de Eventos,Vicerrectoría Administrativa,0.7386796,0
+REAL-00527,Contratación,Control Interno,0.3961548,0
+REAL-00528,Rectoría,Control Interno,0.7890942,0
+REAL-00529,Talento Humano,Rectoría,0.43665653,0
+REAL-00530,Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,0.38700363,1
+REAL-00531,Contratación,Rectoría,0.645665,0

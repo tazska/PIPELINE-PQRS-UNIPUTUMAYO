@@ -1,0 +1,52 @@
+{
+  "modelo_proxy": "distilbeto",
+  "epocas": 8,
+  "semillas": [
+    42,
+    1337,
+    2026
+  ],
+  "filas": [
+    {
+      "n_por_clase": 25,
+      "registros_train": 875,
+      "f1_macro_media": 0.7648812797153214,
+      "f1_macro_std": 0.024379049952904984,
+      "f1_macro_ic95_low": 0.7372937876516432,
+      "f1_macro_ic95_high": 0.7924687717789995
+    },
+    {
+      "n_por_clase": 50,
+      "registros_train": 1750,
+      "f1_macro_media": 0.803091138603056,
+      "f1_macro_std": 0.005927328235452368,
+      "f1_macro_ic95_low": 0.7963837352805212,
+      "f1_macro_ic95_high": 0.8097985419255909
+    },
+    {
+      "n_por_clase": 100,
+      "registros_train": 3500,
+      "f1_macro_media": 0.8302429839141617,
+      "f1_macro_std": 0.0043649918624697045,
+      "f1_macro_ic95_low": 0.8253035306296193,
+      "f1_macro_ic95_high": 0.8351824371987042
+    },
+    {
+      "n_por_clase": 200,
+      "registros_train": 4776,
+      "f1_macro_media": 0.8484853541215306,
+      "f1_macro_std": 0.007498461675564141,
+      "f1_macro_ic95_low": 0.8400000459424163,
+      "f1_macro_ic95_high": 0.8569706623006449
+    },
+    {
+      "n_por_clase": 400,
+      "registros_train": 5298,
+      "f1_macro_media": 0.8545490795697104,
+      "f1_macro_std": 0.0014272197324175018,
+      "f1_macro_ic95_low": 0.8529340284041705,
+      "f1_macro_ic95_high": 0.8561641307352502
+    }
+  ],
+  "codo_n_por_clase": 200
+}

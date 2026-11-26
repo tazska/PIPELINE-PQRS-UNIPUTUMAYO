@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+torch>=2.3
+transformers>=4.45
+scikit-learn>=1.4
+# Implementación elegida de Simula (OpenSimula). Instalar por separado:
+#   pip install git+ssh://git@github.com/altaidevorg/afterimage.git
+# o, para desarrollo:
+#   git clone git@github.com:altaidevorg/afterimage.git vendor/afterimage
+#   pip install -e vendor/afterimage

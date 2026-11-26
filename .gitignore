@@ -1,0 +1,32 @@
+# =============================================================================
+# PIPELINE PQRS UNIPUTUMAYO
+# =============================================================================
+# Entorno y temporales
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Pesos entrenados (2,5 GB): regenerar con `make train` o usar Git LFS/release
+modelos_v6/
+*.pt
+
+# Salidas crudas de generación (reproducibles con `make generar`)
+outputs/
+
+# -----------------------------------------------------------------------------
+# PRIVACIDAD / LEY 1581 de 2012
+# El corpus ya está anonimizado, pero si el repositorio va a ser PÚBLICO y no
+# tienes autorización institucional, descomenta estas líneas antes de `git add`:
+# -----------------------------------------------------------------------------
+# data/real_anonimizado/
+# data/crudo/
+# resultados_v6/real/
+# resultados_v6_corregido/real/
+# resultados_v6_cv_real/

@@ -1,0 +1,34 @@
+{
+  "origen": "/home/taszka/Documents/TESISI/COLAB NOTEBOOK/pqrs_v6_afterimage/outputs/simula/v1",
+  "aceptados_etiqueta": 7544,
+  "rechazados_etiqueta": 0,
+  "clusters_casi_duplicados": 7544,
+  "duplicados_exactos_eliminados": 0,
+  "casi_duplicados_eliminados": 1,
+  "splits": {
+    "train": 5298,
+    "val": 1123,
+    "test": 1123
+  },
+  "clases": {
+    "en_catalogo": 35,
+    "en_train": 35,
+    "faltantes_en_train": []
+  },
+  "longitud_tokens": {
+    "min": 16,
+    "p50": 176,
+    "p95": 421,
+    "max": 1277
+  },
+  "cobertura_taxonomica": {
+    "hojas_distintas": 5906,
+    "meta": ">= 80 % de hojas del borrador",
+    "nota": "verificar contra data/taxonomias_v6.json"
+  },
+  "advertencias": [
+    "No se usa texto real como semilla.",
+    "Las 6 clases sin datos reales solo se validan en sintético.",
+    "El test real se evalúa aparte con data/real_anonimizado/v1/test_real_v6.csv"
+  ]
+}

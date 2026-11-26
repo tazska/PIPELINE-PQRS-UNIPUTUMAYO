@@ -1,0 +1,19 @@
+{
+  "modelo": "LSTM",
+  "familia": "clasico",
+  "n_muestras_evaluadas": 1123,
+  "n_clases": 35,
+  "accuracy": 0.7506678539626002,
+  "precision_weighted": 0.7574141984103184,
+  "recall_weighted": 0.7506678539626002,
+  "f1_weighted": 0.7507533942123182,
+  "f1_macro": 0.7599165307704839,
+  "accuracy_top3": 0.8646482635796973,
+  "tasa_enrutamiento_correcto": 0.7506678539626002,
+  "tiempo_inferencia_ms_por_solicitud": 0.30446944256157754,
+  "tiempo_total_segundos": 0.34191918399665155,
+  "umbral_confianza": 0.6,
+  "cobertura_automatica": 0.8406055209260909,
+  "accuracy_sobre_umbral": 0.8305084745762712,
+  "confianza_promedio": 0.8563005328178406
+}

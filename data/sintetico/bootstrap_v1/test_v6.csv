@@ -1,0 +1,526 @@
+﻿id,titulo,descripcion,tipo_pqrs,oficina_responsable,etiqueta,clase_id,clase_nombre,origen,modelo_generador,version_prompt,complejidad,hash_registro
+BT-C19-013,Radicación de solicitud - Secretaría Ejecutiva,"Agradezco su atención y colaboración.
+
+Me dirijo a Secretaría Ejecutiva porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de secretaría ejecutiva sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Secretaría Ejecutiva,Secretaría Ejecutiva,C19,Secretaría Ejecutiva,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,8a6e351a7ac51a0c
+BT-C33-015,Demora en respuesta - Moodle,"Con la presente solicitud.
+
+Me dirijo a Moodle porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de moodle sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Moodle,Moodle,C33,Moodle,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,3e209a3251e4de33
+BT-C30-015,Demora en respuesta - Apoyo Psicosocial,"Con la presente solicitud.
+
+Me dirijo a Apoyo Psicosocial porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de apoyo psicosocial sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Apoyo Psicosocial,Apoyo Psicosocial,C30,Apoyo Psicosocial,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,9e414f4ffab15b67
+BT-C05-014,Documentos faltantes - Vicerrectoría Académica,"Reciban un atento saludo.
+
+Me dirijo a Vicerrectoría Académica porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de vicerrectoría académica sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Vicerrectoría Académica,Vicerrectoría Académica,C05,Vicerrectoría Académica,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,dea4a3d67b9c4b33
+BT-C02-014,Documentos faltantes - Talento Humano,"Reciban un atento saludo.
+
+Me dirijo a Talento Humano porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de talento humano sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Talento Humano,Talento Humano,C02,Talento Humano,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,4a3e2b515f28f24c
+BT-C05-015,Demora en respuesta - Vicerrectoría Académica,"Con la presente solicitud.
+
+Me dirijo a Vicerrectoría Académica porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de vicerrectoría académica sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Vicerrectoría Académica,Vicerrectoría Académica,C05,Vicerrectoría Académica,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,0654bda5fbd66404
+BT-C24-014,Documentos faltantes - Admisiones,"Reciban un atento saludo.
+
+Me dirijo a Admisiones porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de admisiones sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Admisiones,Admisiones,C24,Admisiones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c4778659bf33b19a
+BT-C31-015,Demora en respuesta - Articulación,"Con la presente solicitud.
+
+Me dirijo a Articulación porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de articulación sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Articulación,Articulación,C31,Articulación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,4551566b8378f9d4
+BT-C07-013,Radicación de solicitud - Facultad de Ingeniería y Ciencias Básicas,"Agradezco su atención y colaboración.
+
+Me dirijo a Facultad de Ingeniería y Ciencias Básicas porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de facultad de ingeniería y ciencias básicas sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,C07,Facultad de Ingeniería y Ciencias Básicas,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,0e06933c3cfe5027
+BT-C05-013,Radicación de solicitud - Vicerrectoría Académica,"Agradezco su atención y colaboración.
+
+Me dirijo a Vicerrectoría Académica porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de vicerrectoría académica sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Vicerrectoría Académica,Vicerrectoría Académica,C05,Vicerrectoría Académica,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,904aa028cf9170c9
+BT-C10-014,Documentos faltantes - Tesorería,"Reciban un atento saludo.
+
+Me dirijo a Tesorería porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de tesorería sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Tesorería,Tesorería,C10,Tesorería,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,face2331c31ca81b
+BT-C34-013,Radicación de solicitud - Posgrados,"Agradezco su atención y colaboración.
+
+Me dirijo a Posgrados porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de posgrados sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Posgrados,Posgrados,C34,Posgrados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,9076e2734eea1214
+BT-C04-015,Demora en respuesta - Contratación,"Con la presente solicitud.
+
+Me dirijo a Contratación porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de contratación sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Contratación,Contratación,C04,Contratación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,bbe7f86db03207fb
+BT-C25-014,Documentos faltantes - Atención al Usuario,"Reciban un atento saludo.
+
+Me dirijo a Atención al Usuario porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de atención al usuario sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Atención al Usuario,Atención al Usuario,C25,Atención al Usuario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c5cce4c0cf924202
+BT-C01-015,Demora en respuesta - Rectoría,"Con la presente solicitud.
+
+Me dirijo a Rectoría porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de rectoría sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Rectoría,Rectoría,C01,Rectoría,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1e7e3f097e97b74e
+BT-C29-014,Documentos faltantes - Recursos Físicos y Mantenimiento,"Reciban un atento saludo.
+
+Me dirijo a Recursos Físicos y Mantenimiento porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de recursos físicos y mantenimiento sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Recursos Físicos y Mantenimiento,Recursos Físicos y Mantenimiento,C29,Recursos Físicos y Mantenimiento,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ac68c7809c047346
+BT-C18-014,Documentos faltantes - Jardín Botánico,"Reciban un atento saludo.
+
+Me dirijo a Jardín Botánico porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de jardín botánico sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Jardín Botánico,Jardín Botánico,C18,Jardín Botánico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,50e6af7d85c82b78
+BT-C24-015,Demora en respuesta - Admisiones,"Con la presente solicitud.
+
+Me dirijo a Admisiones porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de admisiones sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Admisiones,Admisiones,C24,Admisiones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c2b152d6547c441e
+BT-C21-014,Documentos faltantes - Presupuesto,"Reciban un atento saludo.
+
+Me dirijo a Presupuesto porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de presupuesto sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Presupuesto,Presupuesto,C21,Presupuesto,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,719e16ba2e95f414
+BT-C17-015,Demora en respuesta - Planeación,"Con la presente solicitud.
+
+Me dirijo a Planeación porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de planeación sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Planeación,Planeación,C17,Planeación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,179ae921e08cf0fc
+BT-C27-015,Demora en respuesta - Biblioteca,"Con la presente solicitud.
+
+Me dirijo a Biblioteca porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de biblioteca sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Biblioteca,Biblioteca,C27,Biblioteca,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,239a6ca0174f4faa
+BT-C03-014,Documentos faltantes - Vicerrectoría Administrativa,"Reciban un atento saludo.
+
+Me dirijo a Vicerrectoría Administrativa porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de vicerrectoría administrativa sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Vicerrectoría Administrativa,Vicerrectoría Administrativa,C03,Vicerrectoría Administrativa,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,19e0aa7070d89f90
+BT-C06-013,Radicación de solicitud - Logística de Eventos,"Agradezco su atención y colaboración.
+
+Me dirijo a Logística de Eventos porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de logística de eventos sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Logística de Eventos,Logística de Eventos,C06,Logística de Eventos,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,a06d6658c9532f92
+BT-C31-014,Documentos faltantes - Articulación,"Reciban un atento saludo.
+
+Me dirijo a Articulación porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de articulación sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Articulación,Articulación,C31,Articulación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,b045367e1990809e
+BT-C14-014,"Documentos faltantes - Facultad de Administración, Ciencias Económicas y Contables","Reciban un atento saludo.
+
+Me dirijo a Facultad de Administración, Ciencias Económicas y Contables porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de facultad de administración, ciencias económicas y contables sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,"Facultad de Administración, Ciencias Económicas y Contables","Facultad de Administración, Ciencias Económicas y Contables",C14,"Facultad de Administración, Ciencias Económicas y Contables",bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,963a2612fb2d558a
+BT-C35-015,Demora en respuesta - Gratuidad,"Con la presente solicitud.
+
+Me dirijo a Gratuidad porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de gratuidad sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Gratuidad,Gratuidad,C35,Gratuidad,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,b19ad6bfd410361c
+BT-C16-015,Demora en respuesta - Facultad TIC,"Con la presente solicitud.
+
+Me dirijo a Facultad TIC porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de facultad tic sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Facultad TIC,Facultad TIC,C16,Facultad TIC,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,f4131b2ea04ebbac
+BT-C09-013,Radicación de solicitud - Consejo Académico,"Agradezco su atención y colaboración.
+
+Me dirijo a Consejo Académico porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de consejo académico sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Consejo Académico,Consejo Académico,C09,Consejo Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1a03618699431b3c
+BT-C19-014,Documentos faltantes - Secretaría Ejecutiva,"Reciban un atento saludo.
+
+Me dirijo a Secretaría Ejecutiva porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de secretaría ejecutiva sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Secretaría Ejecutiva,Secretaría Ejecutiva,C19,Secretaría Ejecutiva,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,9dc309104b4a53ce
+BT-C08-014,Documentos faltantes - Registro y Control Académico,"Reciban un atento saludo.
+
+Me dirijo a Registro y Control Académico porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de registro y control académico sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Registro y Control Académico,Registro y Control Académico,C08,Registro y Control Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,b7548ec9418b733c
+BT-C11-014,Documentos faltantes - Ventanilla Única,"Reciban un atento saludo.
+
+Me dirijo a Ventanilla Única porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de ventanilla única sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Ventanilla Única,Ventanilla Única,C11,Ventanilla Única,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,d106155552666b35
+BT-C02-015,Demora en respuesta - Talento Humano,"Con la presente solicitud.
+
+Me dirijo a Talento Humano porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de talento humano sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Talento Humano,Talento Humano,C02,Talento Humano,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,6a3664b3b1b8025f
+BT-C11-013,Radicación de solicitud - Ventanilla Única,"Agradezco su atención y colaboración.
+
+Me dirijo a Ventanilla Única porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de ventanilla única sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Ventanilla Única,Ventanilla Única,C11,Ventanilla Única,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,414088699dc6e5e0
+BT-C20-014,Documentos faltantes - Internacionalización,"Reciban un atento saludo.
+
+Me dirijo a Internacionalización porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de internacionalización sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Internacionalización,Internacionalización,C20,Internacionalización,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ed0b1128f034cc3f
+BT-C32-013,Radicación de solicitud - Egresados,"Agradezco su atención y colaboración.
+
+Me dirijo a Egresados porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de egresados sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Egresados,Egresados,C32,Egresados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,538c4f4b0c2c86fc
+BT-C18-015,Demora en respuesta - Jardín Botánico,"Con la presente solicitud.
+
+Me dirijo a Jardín Botánico porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de jardín botánico sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Jardín Botánico,Jardín Botánico,C18,Jardín Botánico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,a028c8f522578b1a
+BT-C31-013,Radicación de solicitud - Articulación,"Agradezco su atención y colaboración.
+
+Me dirijo a Articulación porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de articulación sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Articulación,Articulación,C31,Articulación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ac9bff3239120fcc
+BT-C06-014,Documentos faltantes - Logística de Eventos,"Reciban un atento saludo.
+
+Me dirijo a Logística de Eventos porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de logística de eventos sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Logística de Eventos,Logística de Eventos,C06,Logística de Eventos,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,66770fb8b2672a22
+BT-C15-014,Documentos faltantes - Consejo Directivo,"Reciban un atento saludo.
+
+Me dirijo a Consejo Directivo porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de consejo directivo sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Consejo Directivo,Consejo Directivo,C15,Consejo Directivo,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c86a583172cc7bc7
+BT-C28-014,Documentos faltantes - Comunicaciones,"Reciban un atento saludo.
+
+Me dirijo a Comunicaciones porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de comunicaciones sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Comunicaciones,Comunicaciones,C28,Comunicaciones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,d0a3522486e1504d
+BT-C03-013,Radicación de solicitud - Vicerrectoría Administrativa,"Agradezco su atención y colaboración.
+
+Me dirijo a Vicerrectoría Administrativa porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de vicerrectoría administrativa sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Vicerrectoría Administrativa,Vicerrectoría Administrativa,C03,Vicerrectoría Administrativa,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,4aefeba7a904f0a0
+BT-C24-013,Radicación de solicitud - Admisiones,"Agradezco su atención y colaboración.
+
+Me dirijo a Admisiones porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de admisiones sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Admisiones,Admisiones,C24,Admisiones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c6df8ef5d8d7b070
+BT-C21-013,Radicación de solicitud - Presupuesto,"Agradezco su atención y colaboración.
+
+Me dirijo a Presupuesto porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de presupuesto sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Presupuesto,Presupuesto,C21,Presupuesto,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1fcec289852cb272
+BT-C07-014,Documentos faltantes - Facultad de Ingeniería y Ciencias Básicas,"Reciban un atento saludo.
+
+Me dirijo a Facultad de Ingeniería y Ciencias Básicas porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de facultad de ingeniería y ciencias básicas sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,C07,Facultad de Ingeniería y Ciencias Básicas,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,df5c427a5e002d5e
+BT-C02-013,Radicación de solicitud - Talento Humano,"Agradezco su atención y colaboración.
+
+Me dirijo a Talento Humano porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de talento humano sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Talento Humano,Talento Humano,C02,Talento Humano,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,632d4df42ebb98c5
+BT-C10-013,Radicación de solicitud - Tesorería,"Agradezco su atención y colaboración.
+
+Me dirijo a Tesorería porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de tesorería sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Tesorería,Tesorería,C10,Tesorería,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,a0c0cddaeb42eb1a
+BT-C15-013,Radicación de solicitud - Consejo Directivo,"Agradezco su atención y colaboración.
+
+Me dirijo a Consejo Directivo porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de consejo directivo sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Consejo Directivo,Consejo Directivo,C15,Consejo Directivo,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ab98bc6b6d1ac32d
+BT-C11-015,Demora en respuesta - Ventanilla Única,"Con la presente solicitud.
+
+Me dirijo a Ventanilla Única porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de ventanilla única sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Ventanilla Única,Ventanilla Única,C11,Ventanilla Única,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,fa49af27853d044d
+BT-C35-014,Documentos faltantes - Gratuidad,"Reciban un atento saludo.
+
+Me dirijo a Gratuidad porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de gratuidad sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Gratuidad,Gratuidad,C35,Gratuidad,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,6e05aed29cf9c86b
+BT-C20-015,Demora en respuesta - Internacionalización,"Con la presente solicitud.
+
+Me dirijo a Internacionalización porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de internacionalización sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Internacionalización,Internacionalización,C20,Internacionalización,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,df103bf4099def53
+BT-C23-015,Demora en respuesta - Administración de Empresas (Mocoa),"Con la presente solicitud.
+
+Me dirijo a Administración de Empresas (Mocoa) porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de administración de empresas (mocoa) sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Administración de Empresas (Mocoa),Administración de Empresas (Mocoa),C23,Administración de Empresas (Mocoa),bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,db76affe3dcc8332
+BT-C21-015,Demora en respuesta - Presupuesto,"Con la presente solicitud.
+
+Me dirijo a Presupuesto porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de presupuesto sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Presupuesto,Presupuesto,C21,Presupuesto,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,b29a0c9ff19f1620
+BT-C16-013,Radicación de solicitud - Facultad TIC,"Agradezco su atención y colaboración.
+
+Me dirijo a Facultad TIC porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de facultad tic sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Facultad TIC,Facultad TIC,C16,Facultad TIC,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,75810abc7e504052
+BT-C07-015,Demora en respuesta - Facultad de Ingeniería y Ciencias Básicas,"Con la presente solicitud.
+
+Me dirijo a Facultad de Ingeniería y Ciencias Básicas porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de facultad de ingeniería y ciencias básicas sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Facultad de Ingeniería y Ciencias Básicas,Facultad de Ingeniería y Ciencias Básicas,C07,Facultad de Ingeniería y Ciencias Básicas,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,b93112303e4185ac
+BT-C27-013,Radicación de solicitud - Biblioteca,"Agradezco su atención y colaboración.
+
+Me dirijo a Biblioteca porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de biblioteca sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Biblioteca,Biblioteca,C27,Biblioteca,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,b035153b491494a5
+BT-C23-013,Radicación de solicitud - Administración de Empresas (Mocoa),"Agradezco su atención y colaboración.
+
+Me dirijo a Administración de Empresas (Mocoa) porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de administración de empresas (mocoa) sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Administración de Empresas (Mocoa),Administración de Empresas (Mocoa),C23,Administración de Empresas (Mocoa),bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,5798129503ffdb36
+BT-C09-015,Demora en respuesta - Consejo Académico,"Con la presente solicitud.
+
+Me dirijo a Consejo Académico porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de consejo académico sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Consejo Académico,Consejo Académico,C09,Consejo Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,4c4cbe39193f9b4b
+BT-C15-015,Demora en respuesta - Consejo Directivo,"Con la presente solicitud.
+
+Me dirijo a Consejo Directivo porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de consejo directivo sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Consejo Directivo,Consejo Directivo,C15,Consejo Directivo,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,2f4104b4a6efae35
+BT-C28-015,Demora en respuesta - Comunicaciones,"Con la presente solicitud.
+
+Me dirijo a Comunicaciones porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de comunicaciones sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Comunicaciones,Comunicaciones,C28,Comunicaciones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,bd9f6fa082c43b66
+BT-C33-014,Documentos faltantes - Moodle,"Reciban un atento saludo.
+
+Me dirijo a Moodle porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de moodle sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Moodle,Moodle,C33,Moodle,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,68c7d60be03b907a
+BT-C08-013,Radicación de solicitud - Registro y Control Académico,"Agradezco su atención y colaboración.
+
+Me dirijo a Registro y Control Académico porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de registro y control académico sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Registro y Control Académico,Registro y Control Académico,C08,Registro y Control Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,0fb2d4fc2bbe6a13
+BT-C32-015,Demora en respuesta - Egresados,"Con la presente solicitud.
+
+Me dirijo a Egresados porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de egresados sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Egresados,Egresados,C32,Egresados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,84d010793121f34e
+BT-C14-015,"Demora en respuesta - Facultad de Administración, Ciencias Económicas y Contables","Con la presente solicitud.
+
+Me dirijo a Facultad de Administración, Ciencias Económicas y Contables porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de facultad de administración, ciencias económicas y contables sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,"Facultad de Administración, Ciencias Económicas y Contables","Facultad de Administración, Ciencias Económicas y Contables",C14,"Facultad de Administración, Ciencias Económicas y Contables",bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,729ecd6a487457a9
+BT-C22-013,Radicación de solicitud - Control Interno,"Agradezco su atención y colaboración.
+
+Me dirijo a Control Interno porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de control interno sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Control Interno,Control Interno,C22,Control Interno,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,9d74c39b8bfb50bb
+BT-C26-014,Documentos faltantes - Archivo Central,"Reciban un atento saludo.
+
+Me dirijo a Archivo Central porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de archivo central sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Archivo Central,Archivo Central,C26,Archivo Central,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,d0948e18943f97c1
+BT-C20-013,Radicación de solicitud - Internacionalización,"Agradezco su atención y colaboración.
+
+Me dirijo a Internacionalización porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de internacionalización sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Internacionalización,Internacionalización,C20,Internacionalización,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,a021adf10a51124c
+BT-C26-015,Demora en respuesta - Archivo Central,"Con la presente solicitud.
+
+Me dirijo a Archivo Central porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de archivo central sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Archivo Central,Archivo Central,C26,Archivo Central,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,53bca45e8ef99612
+BT-C30-013,Radicación de solicitud - Apoyo Psicosocial,"Agradezco su atención y colaboración.
+
+Me dirijo a Apoyo Psicosocial porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de apoyo psicosocial sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Apoyo Psicosocial,Apoyo Psicosocial,C30,Apoyo Psicosocial,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,3207447d9820533a
+BT-C25-015,Demora en respuesta - Atención al Usuario,"Con la presente solicitud.
+
+Me dirijo a Atención al Usuario porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de atención al usuario sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Atención al Usuario,Atención al Usuario,C25,Atención al Usuario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,99844591b7ac1682
+BT-C08-015,Demora en respuesta - Registro y Control Académico,"Con la presente solicitud.
+
+Me dirijo a Registro y Control Académico porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de registro y control académico sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Registro y Control Académico,Registro y Control Académico,C08,Registro y Control Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,2d851f115aeaf893
+BT-C18-013,Radicación de solicitud - Jardín Botánico,"Agradezco su atención y colaboración.
+
+Me dirijo a Jardín Botánico porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de jardín botánico sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Jardín Botánico,Jardín Botánico,C18,Jardín Botánico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,e0ffeaf705dd6e6b
+BT-C10-015,Demora en respuesta - Tesorería,"Con la presente solicitud.
+
+Me dirijo a Tesorería porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de tesorería sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Tesorería,Tesorería,C10,Tesorería,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,eed26a8303f82076
+BT-C09-014,Documentos faltantes - Consejo Académico,"Reciban un atento saludo.
+
+Me dirijo a Consejo Académico porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de consejo académico sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Consejo Académico,Consejo Académico,C09,Consejo Académico,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1311cc938530fc5a
+BT-C14-013,"Radicación de solicitud - Facultad de Administración, Ciencias Económicas y Contables","Agradezco su atención y colaboración.
+
+Me dirijo a Facultad de Administración, Ciencias Económicas y Contables porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de facultad de administración, ciencias económicas y contables sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,"Facultad de Administración, Ciencias Económicas y Contables","Facultad de Administración, Ciencias Económicas y Contables",C14,"Facultad de Administración, Ciencias Económicas y Contables",bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,2cc6dbd194eb009a
+BT-C06-015,Demora en respuesta - Logística de Eventos,"Con la presente solicitud.
+
+Me dirijo a Logística de Eventos porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de logística de eventos sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Logística de Eventos,Logística de Eventos,C06,Logística de Eventos,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,283871ad0921d5df
+BT-C22-015,Demora en respuesta - Control Interno,"Con la presente solicitud.
+
+Me dirijo a Control Interno porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de control interno sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Control Interno,Control Interno,C22,Control Interno,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,a3fca72b33c7d398
+BT-C13-014,Documentos faltantes - Bienestar Universitario,"Reciban un atento saludo.
+
+Me dirijo a Bienestar Universitario porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de bienestar universitario sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Bienestar Universitario,Bienestar Universitario,C13,Bienestar Universitario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,225ac117d3a996d0
+BT-C25-013,Radicación de solicitud - Atención al Usuario,"Agradezco su atención y colaboración.
+
+Me dirijo a Atención al Usuario porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de atención al usuario sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Atención al Usuario,Atención al Usuario,C25,Atención al Usuario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,dc43cae54ba47ce6
+BT-C16-014,Documentos faltantes - Facultad TIC,"Reciban un atento saludo.
+
+Me dirijo a Facultad TIC porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de facultad tic sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Facultad TIC,Facultad TIC,C16,Facultad TIC,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,6dce4a5e8dc76e97
+BT-C34-014,Documentos faltantes - Posgrados,"Reciban un atento saludo.
+
+Me dirijo a Posgrados porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de posgrados sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Posgrados,Posgrados,C34,Posgrados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,6ff05d493d888585
+BT-C33-013,Radicación de solicitud - Moodle,"Agradezco su atención y colaboración.
+
+Me dirijo a Moodle porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de moodle sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Moodle,Moodle,C33,Moodle,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,69dedf56ced1ee5e
+BT-C04-013,Radicación de solicitud - Contratación,"Agradezco su atención y colaboración.
+
+Me dirijo a Contratación porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de contratación sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Contratación,Contratación,C04,Contratación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,4f4a7488f7babf3b
+BT-C03-015,Demora en respuesta - Vicerrectoría Administrativa,"Con la presente solicitud.
+
+Me dirijo a Vicerrectoría Administrativa porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de vicerrectoría administrativa sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Vicerrectoría Administrativa,Vicerrectoría Administrativa,C03,Vicerrectoría Administrativa,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,2e2fdfb8fde80f7f
+BT-C29-015,Demora en respuesta - Recursos Físicos y Mantenimiento,"Con la presente solicitud.
+
+Me dirijo a Recursos Físicos y Mantenimiento porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de recursos físicos y mantenimiento sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Recursos Físicos y Mantenimiento,Recursos Físicos y Mantenimiento,C29,Recursos Físicos y Mantenimiento,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,4e723ba688f614f2
+BT-C04-014,Documentos faltantes - Contratación,"Reciban un atento saludo.
+
+Me dirijo a Contratación porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de contratación sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Contratación,Contratación,C04,Contratación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ce24db04f267d55c
+BT-C34-015,Demora en respuesta - Posgrados,"Con la presente solicitud.
+
+Me dirijo a Posgrados porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de posgrados sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Posgrados,Posgrados,C34,Posgrados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,64f8457fba1248ef
+BT-C01-014,Documentos faltantes - Rectoría,"Reciban un atento saludo.
+
+Me dirijo a Rectoría porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de rectoría sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Rectoría,Rectoría,C01,Rectoría,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,8cdff2c6c6cec3bc
+BT-C30-014,Documentos faltantes - Apoyo Psicosocial,"Reciban un atento saludo.
+
+Me dirijo a Apoyo Psicosocial porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de apoyo psicosocial sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Apoyo Psicosocial,Apoyo Psicosocial,C30,Apoyo Psicosocial,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,6c0c36012f74e160
+BT-C13-015,Demora en respuesta - Bienestar Universitario,"Con la presente solicitud.
+
+Me dirijo a Bienestar Universitario porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de bienestar universitario sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Bienestar Universitario,Bienestar Universitario,C13,Bienestar Universitario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,ae792c7516389474
+BT-C29-013,Radicación de solicitud - Recursos Físicos y Mantenimiento,"Agradezco su atención y colaboración.
+
+Me dirijo a Recursos Físicos y Mantenimiento porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de recursos físicos y mantenimiento sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Recursos Físicos y Mantenimiento,Recursos Físicos y Mantenimiento,C29,Recursos Físicos y Mantenimiento,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c7be344b9e2b77ef
+BT-C35-013,Radicación de solicitud - Gratuidad,"Agradezco su atención y colaboración.
+
+Me dirijo a Gratuidad porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de gratuidad sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Gratuidad,Gratuidad,C35,Gratuidad,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,9db17838ef53aa32
+BT-C19-015,Demora en respuesta - Secretaría Ejecutiva,"Con la presente solicitud.
+
+Me dirijo a Secretaría Ejecutiva porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de secretaría ejecutiva sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Secretaría Ejecutiva,Secretaría Ejecutiva,C19,Secretaría Ejecutiva,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1a4bd1d9397e1306
+BT-C22-014,Documentos faltantes - Control Interno,"Reciban un atento saludo.
+
+Me dirijo a Control Interno porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de control interno sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Control Interno,Control Interno,C22,Control Interno,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,004508c4ac91a830
+BT-C17-013,Radicación de solicitud - Planeación,"Agradezco su atención y colaboración.
+
+Me dirijo a Planeación porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de planeación sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Planeación,Planeación,C17,Planeación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,7cb5db5321277384
+BT-C28-013,Radicación de solicitud - Comunicaciones,"Agradezco su atención y colaboración.
+
+Me dirijo a Comunicaciones porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de comunicaciones sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Comunicaciones,Comunicaciones,C28,Comunicaciones,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,dfddc42f08b90413
+BT-C12-014,Documentos faltantes - Centro de Investigación,"Reciban un atento saludo.
+
+Me dirijo a Centro de Investigación porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de centro de investigación sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Centro de Investigación,Centro de Investigación,C12,Centro de Investigación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,7cef30273d821818
+BT-C13-013,Radicación de solicitud - Bienestar Universitario,"Agradezco su atención y colaboración.
+
+Me dirijo a Bienestar Universitario porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de bienestar universitario sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Bienestar Universitario,Bienestar Universitario,C13,Bienestar Universitario,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,1c394e7aa6f3c1b8
+BT-C27-014,Documentos faltantes - Biblioteca,"Reciban un atento saludo.
+
+Me dirijo a Biblioteca porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de biblioteca sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Biblioteca,Biblioteca,C27,Biblioteca,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,02b000257f1db2bf
+BT-C23-014,Documentos faltantes - Administración de Empresas (Mocoa),"Reciban un atento saludo.
+
+Me dirijo a Administración de Empresas (Mocoa) porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de administración de empresas (mocoa) sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Administración de Empresas (Mocoa),Administración de Empresas (Mocoa),C23,Administración de Empresas (Mocoa),bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,25526b0c0f63c2f8
+BT-C01-013,Radicación de solicitud - Rectoría,"Agradezco su atención y colaboración.
+
+Me dirijo a Rectoría porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de rectoría sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Rectoría,Rectoría,C01,Rectoría,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,a771d5d78021603d
+BT-C12-013,Radicación de solicitud - Centro de Investigación,"Agradezco su atención y colaboración.
+
+Me dirijo a Centro de Investigación porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de centro de investigación sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Centro de Investigación,Centro de Investigación,C12,Centro de Investigación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,2afc2b050231592f
+BT-C32-014,Documentos faltantes - Egresados,"Reciban un atento saludo.
+
+Me dirijo a Egresados porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de egresados sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Egresados,Egresados,C32,Egresados,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,c4e6cb7e133785d9
+BT-C12-015,Demora en respuesta - Centro de Investigación,"Con la presente solicitud.
+
+Me dirijo a Centro de Investigación porque el solicitante indica que venció el plazo sin respuesta. Mi intención es obtener una respuesta de centro de investigación sobre demora en respuesta. El caso involucra a peticionario y tiene urgencia alta. Espero como resultado: respuesta de fondo y disculpa institucional.
+
+Agradezco indicar el número de radicado.",Petición,Centro de Investigación,Centro de Investigación,C12,Centro de Investigación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,eca27c1f0d56efca
+BT-C26-013,Radicación de solicitud - Archivo Central,"Agradezco su atención y colaboración.
+
+Me dirijo a Archivo Central porque se radica una solicitud formal y se aportan documentos. Mi intención es obtener una respuesta de archivo central sobre radicación de solicitud. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: número de radicado y responsable asignado.
+
+Agradezco su gestión y pronta respuesta.",Petición,Archivo Central,Archivo Central,C26,Archivo Central,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,a1791680c35d67e9
+BT-C17-014,Documentos faltantes - Planeación,"Reciban un atento saludo.
+
+Me dirijo a Planeación porque la solicitud fue devuelta por documentación incompleta. Mi intención es obtener una respuesta de planeación sobre documentos faltantes. El caso involucra a solicitante y tiene urgencia media. Espero como resultado: lista de documentos y nueva fecha límite.
+
+Solicito respuesta por escrito al correo registrado.",Petición,Planeación,Planeación,C17,Planeación,bootstrap,plantilla_bootstrap_no_simula,bootstrap-v1,baja,873c19dda25eeeb7

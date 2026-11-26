@@ -1,0 +1,19 @@
+{
+  "modelo": "RNN",
+  "familia": "clasico",
+  "n_muestras_evaluadas": 1123,
+  "n_clases": 35,
+  "accuracy": 0.39715048975957257,
+  "precision_weighted": 0.3955701677867572,
+  "recall_weighted": 0.39715048975957257,
+  "f1_weighted": 0.390209486958812,
+  "f1_macro": 0.3811259867924086,
+  "accuracy_top3": 0.6019590382902938,
+  "tasa_enrutamiento_correcto": 0.39715048975957257,
+  "tiempo_inferencia_ms_por_solicitud": 0.36836211754493037,
+  "tiempo_total_segundos": 0.41367065800295677,
+  "umbral_confianza": 0.6,
+  "cobertura_automatica": 0.6215494211932324,
+  "accuracy_sobre_umbral": 0.5243553008595988,
+  "confianza_promedio": 0.6947458982467651
+}

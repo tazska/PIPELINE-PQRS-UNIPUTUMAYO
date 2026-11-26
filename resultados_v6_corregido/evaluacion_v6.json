@@ -1,0 +1,1701 @@
+{
+  "modelos": [
+    {
+      "modelo": "RNN",
+      "clave": "rnn",
+      "sintetico": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.40279014544375186,
+          "std": 0.009008008848615922,
+          "ic95": [
+            0.38041301095512436,
+            0.42516727993237935
+          ]
+        },
+        "f1_macro": {
+          "media": 0.40041183340522674,
+          "std": 0.01817973821676946,
+          "ic95": [
+            0.355250860111201,
+            0.4455728066992525
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.4035411042874502,
+          "std": 0.01578951133869243,
+          "ic95": [
+            0.3643177837208949,
+            0.4427644248540055
+          ]
+        },
+        "ece": {
+          "media": 0.2652531670167065,
+          "std": 0.029544962205835298,
+          "ic95": [
+            0.1918594122089528,
+            0.33864692182446016
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.5799940635203326,
+          "std": 0.03608700979767869,
+          "ic95": [
+            0.49034896157761526,
+            0.6696391654630498
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.5399739011317521,
+          "std": 0.013776906091378955,
+          "ic95": [
+            0.5057501691589148,
+            0.5741976331045895
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.668043335278829,
+          "std": 0.023197598813446997,
+          "ic95": [
+            0.6104173052442906,
+            0.7256693653133673
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.40041183340522674,
+          "std": 0.01817973821676946,
+          "ic95": [
+            0.355250860111201,
+            0.4455728066992525
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.0,
+          "std": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "real": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.09878903760356916,
+          "std": 0.034434525581236705,
+          "ic95": [
+            0.013248934020987604,
+            0.18432914118615074
+          ]
+        },
+        "f1_macro": {
+          "media": 0.05965861093258976,
+          "std": 0.013410526821298908,
+          "ic95": [
+            0.026345015521361863,
+            0.09297220634381767
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.10905990237918055,
+          "std": 0.026368167929834818,
+          "ic95": [
+            0.043557742034912236,
+            0.17456206272344887
+          ]
+        },
+        "ece": {
+          "media": 0.4900224819503977,
+          "std": 0.047699571347997335,
+          "ic95": [
+            0.371530177930512,
+            0.6085147859702834
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.4608030592734225,
+          "std": 0.08181679883493177,
+          "ic95": [
+            0.25755886383287807,
+            0.664047254713967
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.15165479256016925,
+          "std": 0.057917227280934826,
+          "ic95": [
+            0.007780424111584028,
+            0.2955291610087545
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.5888114968935648,
+          "std": 0.03933614031165583,
+          "ic95": [
+            0.4910951073106782,
+            0.6865278864764515
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.0498993371832509,
+          "std": 0.011033229799852282,
+          "ic95": [
+            0.0224912749550303,
+            0.07730739941147151
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.13957934990439771,
+          "std": 0.023495613245591785,
+          "ic95": [
+            0.08121301098032259,
+            0.19794568882847285
+          ]
+        }
+      },
+      "real_ic95_bootstrap": {
+        "f1_macro_ic95_bootstrap": [
+          0.04158299113222411,
+          0.0725481828514409
+        ],
+        "accuracy_ic95_bootstrap": [
+          0.08094327597195666,
+          0.11918419375398343
+        ],
+        "nota": "media de 3 semillas, mismos índices remuestreados"
+      },
+      "brecha_dominio_f1_macro": 0.34075322247263695,
+      "semillas_corridas": [
+        42,
+        1337,
+        2026
+      ]
+    },
+    {
+      "modelo": "LSTM",
+      "clave": "lstm",
+      "sintetico": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.7521519738794894,
+          "std": 0.0033712723928763836,
+          "ic95": [
+            0.7437772689917624,
+            0.7605266787672164
+          ]
+        },
+        "f1_macro": {
+          "media": 0.7589388598957125,
+          "std": 0.0013269263748594998,
+          "ic95": [
+            0.7556425920472079,
+            0.7622351277442172
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.7509502748424675,
+          "std": 0.0012309867577564363,
+          "ic95": [
+            0.7478923342148595,
+            0.7540082154700755
+          ]
+        },
+        "ece": {
+          "media": 0.11977945126617436,
+          "std": 0.01630369076475877,
+          "ic95": [
+            0.07927883819672152,
+            0.1602800643356272
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.8593054318788959,
+          "std": 0.016918967052537807,
+          "ic95": [
+            0.8172763877798254,
+            0.9013344759779663
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.8245856668987542,
+          "std": 0.005226966937823826,
+          "ic95": [
+            0.8116011612104339,
+            0.8375701725870746
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.8708571394284567,
+          "std": 0.01397382912090259,
+          "ic95": [
+            0.8361442235316676,
+            0.9055700553252457
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.7589388598957125,
+          "std": 0.0013269263748594998,
+          "ic95": [
+            0.7556425920472079,
+            0.7622351277442172
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.0,
+          "std": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "real": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.16188655194391333,
+          "std": 0.022325404573788392,
+          "ic95": [
+            0.10642717251208228,
+            0.21734593137574437
+          ]
+        },
+        "f1_macro": {
+          "media": 0.11857323064974849,
+          "std": 0.01437616538833201,
+          "ic95": [
+            0.08286085605823312,
+            0.15428560524126386
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.18119590087376825,
+          "std": 0.020809570178174364,
+          "ic95": [
+            0.12950206282885027,
+            0.23288973891868622
+          ]
+        },
+        "ece": {
+          "media": 0.4239371676328001,
+          "std": 0.05370078928832659,
+          "ic95": [
+            0.29053701181090985,
+            0.5573373234546903
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.45825366475462076,
+          "std": 0.04428082522034864,
+          "ic95": [
+            0.3482539969173276,
+            0.5682533325919139
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.2305069079630283,
+          "std": 0.04131144383704578,
+          "ic95": [
+            0.12788359240056713,
+            0.3331302235254895
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.5858236948649088,
+          "std": 0.032217767817269705,
+          "ic95": [
+            0.5057903228416131,
+            0.6658570668882046
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.10095401389263485,
+          "std": 0.009334488053108386,
+          "ic95": [
+            0.0777658601000254,
+            0.1241421676852443
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.06118546845124282,
+          "std": 0.003824091778202681,
+          "ic95": [
+            0.05168589785181516,
+            0.07068503905067047
+          ]
+        }
+      },
+      "real_ic95_bootstrap": {
+        "f1_macro_ic95_bootstrap": [
+          0.08638405921875277,
+          0.14020745351357086
+        ],
+        "accuracy_ic95_bootstrap": [
+          0.13765137029955385,
+          0.18739643084767366
+        ],
+        "nota": "media de 3 semillas, mismos índices remuestreados"
+      },
+      "brecha_dominio_f1_macro": 0.6403656292459641,
+      "semillas_corridas": [
+        42,
+        1337,
+        2026
+      ]
+    },
+    {
+      "modelo": "GRU",
+      "clave": "gru",
+      "sintetico": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.7655090531314931,
+          "std": 0.014829321456570883,
+          "ic95": [
+            0.728670976461557,
+            0.8023471298014292
+          ]
+        },
+        "f1_macro": {
+          "media": 0.769621333299407,
+          "std": 0.019768154388244818,
+          "ic95": [
+            0.7205145154918653,
+            0.8187281511069486
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.7619188416613886,
+          "std": 0.014396827913368195,
+          "ic95": [
+            0.7261551385122108,
+            0.7976825448105663
+          ]
+        },
+        "ece": {
+          "media": 0.09732035691021952,
+          "std": 0.0211836713008977,
+          "ic95": [
+            0.04469720015833637,
+            0.14994351366210268
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.8557435440783615,
+          "std": 0.04247280504973046,
+          "ic95": [
+            0.7502352473305063,
+            0.9612518408262167
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.8454270481146149,
+          "std": 0.003884998222445414,
+          "ic95": [
+            0.8357761775201552,
+            0.8550779187090746
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.8617567817370096,
+          "std": 0.03358133399430782,
+          "ic95": [
+            0.7783361235508662,
+            0.9451774399231531
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.769621333299407,
+          "std": 0.019768154388244818,
+          "ic95": [
+            0.7205145154918653,
+            0.8187281511069486
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.0,
+          "std": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "real": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.18164435946462718,
+          "std": 0.00505879791790553,
+          "ic95": [
+            0.169077608780634,
+            0.19421111014862036
+          ]
+        },
+        "f1_macro": {
+          "media": 0.1366243346776098,
+          "std": 0.016473128517188414,
+          "ic95": [
+            0.09570281489755225,
+            0.17754585445766732
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.1967317978694194,
+          "std": 0.009187915379569023,
+          "ic95": [
+            0.17390775078266116,
+            0.21955584495617766
+          ]
+        },
+        "ece": {
+          "media": 0.45562940872991975,
+          "std": 0.060337778923645745,
+          "ic95": [
+            0.30574205666243714,
+            0.6055167607974024
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.5251752708731677,
+          "std": 0.09974455148242004,
+          "ic95": [
+            0.2773960689940658,
+            0.7729544727522697
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.22600774695104653,
+          "std": 0.020727179035582268,
+          "ic95": [
+            0.1745185798505558,
+            0.27749691405153726
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.6372737685839335,
+          "std": 0.06298769610352778,
+          "ic95": [
+            0.4808036573168908,
+            0.7937438798509762
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.11653252075443184,
+          "std": 0.014050609617601885,
+          "ic95": [
+            0.0816288715302651,
+            0.15143616997859857
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.07074569789674952,
+          "std": 0.005058797917905526,
+          "ic95": [
+            0.05817894721275635,
+            0.08331244858074269
+          ]
+        }
+      },
+      "real_ic95_bootstrap": {
+        "f1_macro_ic95_bootstrap": [
+          0.10006718541070651,
+          0.15856583302432406
+        ],
+        "accuracy_ic95_bootstrap": [
+          0.15742511153601021,
+          0.20779158699808795
+        ],
+        "nota": "media de 3 semillas, mismos índices remuestreados"
+      },
+      "brecha_dominio_f1_macro": 0.6329969986217971,
+      "semillas_corridas": [
+        42,
+        1337,
+        2026
+      ]
+    },
+    {
+      "modelo": "DistilBERT",
+      "clave": "distilbert",
+      "sintetico": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.8406055209260908,
+          "std": 0.013297581943960897,
+          "ic95": [
+            0.8075724961440073,
+            0.8736385457081742
+          ]
+        },
+        "f1_macro": {
+          "media": 0.8555159277090866,
+          "std": 0.008814006045368156,
+          "ic95": [
+            0.8336207229001922,
+            0.877411132517981
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.8408500780666249,
+          "std": 0.011720536591640789,
+          "ic95": [
+            0.8117346511173804,
+            0.8699655050158694
+          ]
+        },
+        "ece": {
+          "media": 0.12771697701102872,
+          "std": 0.014729223714403574,
+          "ic95": [
+            0.09112755691727152,
+            0.1643063971047859
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.9706144256455921,
+          "std": 0.003210642275569013,
+          "ic95": [
+            0.9626387480899112,
+            0.9785901032012729
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.858130736076257,
+          "std": 0.012927875478667254,
+          "ic95": [
+            0.8260161130668874,
+            0.8902453590856266
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.9683224757512411,
+          "std": 0.0017038643913973085,
+          "ic95": [
+            0.9640898419608626,
+            0.9725551095416196
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.8555159277090866,
+          "std": 0.008814006045368156,
+          "ic95": [
+            0.8336207229001922,
+            0.877411132517981
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.0,
+          "std": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "real": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.218610579987253,
+          "std": 0.024954457553157287,
+          "ic95": [
+            0.15662027090318212,
+            0.28060088907132386
+          ]
+        },
+        "f1_macro": {
+          "media": 0.16486302462629068,
+          "std": 0.013949849572466255,
+          "ic95": [
+            0.13020967723008303,
+            0.19951637202249833
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.22423811446962638,
+          "std": 0.021627345613432,
+          "ic95": [
+            0.17051280962624188,
+            0.2779634193130109
+          ]
+        },
+        "ece": {
+          "media": 0.6552604241896162,
+          "std": 0.043572840737314884,
+          "ic95": [
+            0.5470194873059612,
+            0.7635013610732712
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.874442319949012,
+          "std": 0.030009579010818518,
+          "ic95": [
+            0.7998943930144866,
+            0.9489902468835374
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.2308006293949052,
+          "std": 0.02977978068882588,
+          "ic95": [
+            0.15682355313813862,
+            0.3047777056516718
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.8738709688186646,
+          "std": 0.022579499429383972,
+          "ic95": [
+            0.8177803827736868,
+            0.9299615548636423
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.14552404417366852,
+          "std": 0.019034598744810484,
+          "ic95": [
+            0.09823947960364929,
+            0.19280860874368774
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.052899936265137025,
+          "std": 0.015920963667044992,
+          "ic95": [
+            0.013350070012423734,
+            0.09244980251785032
+          ]
+        }
+      },
+      "real_ic95_bootstrap": {
+        "f1_macro_ic95_bootstrap": [
+          0.11621047237003392,
+          0.1952170167464388
+        ],
+        "accuracy_ic95_bootstrap": [
+          0.18865519439133205,
+          0.24665391969407266
+        ],
+        "nota": "media de 3 semillas, mismos índices remuestreados"
+      },
+      "brecha_dominio_f1_macro": 0.6906529030827959,
+      "semillas_corridas": [
+        42,
+        1337,
+        2026
+      ]
+    },
+    {
+      "modelo": "DistilBETO",
+      "clave": "distilbeto",
+      "sintetico": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.8257643217571978,
+          "std": 0.003598799540807997,
+          "ic95": [
+            0.8168244081008469,
+            0.8347042354135488
+          ]
+        },
+        "f1_macro": {
+          "media": 0.8413250446015906,
+          "std": 0.003520177911847179,
+          "ic95": [
+            0.8325804378987005,
+            0.8500696513044808
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.8243356359850565,
+          "std": 0.0027122038114680727,
+          "ic95": [
+            0.8175981482150357,
+            0.8310731237550774
+          ]
+        },
+        "ece": {
+          "media": 0.1415305251925166,
+          "std": 0.012709667746857983,
+          "ic95": [
+            0.10995796023872983,
+            0.17310309014630337
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.9715048975957258,
+          "std": 0.011678430141232455,
+          "ic95": [
+            0.9424940688678485,
+            1.000515726323603
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.8461083104340626,
+          "std": 0.012674584567358937,
+          "ic95": [
+            0.8146228969295176,
+            0.8775937239386077
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.9671644171079,
+          "std": 0.009485568673657484,
+          "ic95": [
+            0.94360095824827,
+            0.9907278759675301
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.8413250446015906,
+          "std": 0.003520177911847179,
+          "ic95": [
+            0.8325804378987005,
+            0.8500696513044808
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.0,
+          "std": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "real": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.2517527087316762,
+          "std": 0.022811383260896458,
+          "ic95": [
+            0.1950860913160931,
+            0.3084193261472593
+          ]
+        },
+        "f1_macro": {
+          "media": 0.1712027793714256,
+          "std": 0.009346787694842632,
+          "ic95": [
+            0.1479840715749431,
+            0.19442148716790814
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.2642876105904894,
+          "std": 0.01945208140469429,
+          "ic95": [
+            0.21596596160105097,
+            0.3126092595799278
+          ]
+        },
+        "ece": {
+          "media": 0.6256023680825686,
+          "std": 0.03797586605240844,
+          "ic95": [
+            0.5312650870854017,
+            0.7199396490797356
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.8795411089866155,
+          "std": 0.009935281878980151,
+          "ic95": [
+            0.8548605005941713,
+            0.9042217173790598
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.27034557025823075,
+          "std": 0.022065073429930394,
+          "ic95": [
+            0.21553288923840044,
+            0.32515825127806103
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.877122143904368,
+          "std": 0.015874954659110825,
+          "ic95": [
+            0.8376865703633443,
+            0.9165577174453918
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.14903592164563398,
+          "std": 0.009972709419686268,
+          "ic95": [
+            0.12426233808786358,
+            0.17380950520340438
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.06054811982154238,
+          "std": 0.008621892452816242,
+          "ic95": [
+            0.039130151632846,
+            0.08196608801023876
+          ]
+        }
+      },
+      "real_ic95_bootstrap": {
+        "f1_macro_ic95_bootstrap": [
+          0.12482617508814861,
+          0.19944672976281932
+        ],
+        "accuracy_ic95_bootstrap": [
+          0.218610579987253,
+          0.28935627788400253
+        ],
+        "nota": "media de 3 semillas, mismos índices remuestreados"
+      },
+      "brecha_dominio_f1_macro": 0.670122265230165,
+      "semillas_corridas": [
+        42,
+        1337,
+        2026
+      ]
+    },
+    {
+      "modelo": "ALBETO",
+      "clave": "albeto",
+      "sintetico": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.7874740279014545,
+          "std": 0.007677362514916895,
+          "ic95": [
+            0.7684024021513711,
+            0.8065456536515379
+          ]
+        },
+        "f1_macro": {
+          "media": 0.8071078900228569,
+          "std": 0.007222756233459003,
+          "ic95": [
+            0.7891655688805416,
+            0.8250502111651722
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.7898423021924738,
+          "std": 0.008907583238324461,
+          "ic95": [
+            0.7677146387495968,
+            0.8119699656353507
+          ]
+        },
+        "ece": {
+          "media": 0.1582135435876028,
+          "std": 0.01308417386760374,
+          "ic95": [
+            0.1257106538559902,
+            0.19071643331921542
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.9465716829919858,
+          "std": 0.014820406925283417,
+          "ic95": [
+            0.9097557512454035,
+            0.9833876147385681
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.8207302454933029,
+          "std": 0.01109594901843162,
+          "ic95": [
+            0.7931663800889578,
+            0.848294110897648
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.9454881548881531,
+          "std": 0.010325244122204359,
+          "ic95": [
+            0.9198388265811568,
+            0.9711374831951494
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.8071078900228569,
+          "std": 0.007222756233459003,
+          "ic95": [
+            0.7891655688805416,
+            0.8250502111651722
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.0,
+          "std": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "real": {
+        "n_semillas": 3,
+        "accuracy": {
+          "media": 0.18801784576163164,
+          "std": 0.007727441461429015,
+          "ic95": [
+            0.16882181701195273,
+            0.20721387451131054
+          ]
+        },
+        "f1_macro": {
+          "media": 0.15062680800172903,
+          "std": 0.008567273895430126,
+          "ic95": [
+            0.1293445198311969,
+            0.17190909617226116
+          ]
+        },
+        "f1_weighted": {
+          "media": 0.2051418439728181,
+          "std": 0.0032810336165315255,
+          "ic95": [
+            0.19699130463247155,
+            0.21329238331316464
+          ]
+        },
+        "ece": {
+          "media": 0.6125969139489875,
+          "std": 0.012783364158972304,
+          "ic95": [
+            0.5808412769586468,
+            0.6443525509393282
+          ]
+        },
+        "cobertura_automatica": {
+          "media": 0.774378585086042,
+          "std": 0.019405146395969824,
+          "ic95": [
+            0.7261735291217774,
+            0.8225836410503066
+          ]
+        },
+        "precision_sobre_umbral": {
+          "media": 0.20824325763841892,
+          "std": 0.004392003457416129,
+          "ic95": [
+            0.1973329162197137,
+            0.21915359905712414
+          ]
+        },
+        "confianza_promedio": {
+          "media": 0.8006147543589274,
+          "std": 0.010748861628816279,
+          "ic95": [
+            0.7739131018283988,
+            0.827316406889456
+          ]
+        },
+        "f1_macro_union": {
+          "media": 0.1271867040288773,
+          "std": 0.005637032894418418,
+          "ic95": [
+            0.11318353803347539,
+            0.1411898700242792
+          ]
+        },
+        "pct_pred_clases_sin_datos": {
+          "media": 0.04333970681963034,
+          "std": 0.009035976340827168,
+          "ic95": [
+            0.02089309722889782,
+            0.06578631641036287
+          ]
+        }
+      },
+      "real_ic95_bootstrap": {
+        "f1_macro_ic95_bootstrap": [
+          0.10858572603716435,
+          0.179725459804642
+        ],
+        "accuracy_ic95_bootstrap": [
+          0.16124920331421289,
+          0.2173518164435946
+        ],
+        "nota": "media de 3 semillas, mismos índices remuestreados"
+      },
+      "brecha_dominio_f1_macro": 0.6564810820211279,
+      "semillas_corridas": [
+        42,
+        1337,
+        2026
+      ]
+    }
+  ],
+  "clases_reales": [
+    "Administración de Empresas (Mocoa)",
+    "Admisiones",
+    "Archivo Central",
+    "Atención al Usuario",
+    "Biblioteca",
+    "Bienestar Universitario",
+    "Centro de Investigación",
+    "Comunicaciones",
+    "Consejo Académico",
+    "Consejo Directivo",
+    "Contratación",
+    "Control Interno",
+    "Facultad TIC",
+    "Facultad de Administración, Ciencias Económicas y Contables",
+    "Facultad de Ingeniería y Ciencias Básicas",
+    "Internacionalización",
+    "Jardín Botánico",
+    "Logística de Eventos",
+    "Planeación",
+    "Presupuesto",
+    "Rectoría",
+    "Recursos Físicos y Mantenimiento",
+    "Registro y Control Académico",
+    "Secretaría Ejecutiva",
+    "Talento Humano",
+    "Tesorería",
+    "Ventanilla Única",
+    "Vicerrectoría Académica",
+    "Vicerrectoría Administrativa"
+  ],
+  "clases_sin_datos_reales": [
+    "Apoyo Psicosocial",
+    "Articulación",
+    "Egresados",
+    "Gratuidad",
+    "Moodle",
+    "Posgrados"
+  ],
+  "linea_base_mayoritaria": {
+    "clase": "Rectoría",
+    "accuracy": 0.14722753346080306,
+    "f1_macro": 0.008850574712643678
+  },
+  "mcnemar": [
+    {
+      "modelo_a": "RNN",
+      "modelo_b": "LSTM",
+      "b00": 20,
+      "b10": 81,
+      "p_value": 2.3692931662846902e-09,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 2.606222482913159e-08,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "RNN",
+      "modelo_b": "GRU",
+      "b00": 17,
+      "b10": 79,
+      "p_value": 4.791464048427674e-10,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 5.749756858113209e-09,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "RNN",
+      "modelo_b": "DistilBERT",
+      "b00": 18,
+      "b10": 113,
+      "p_value": 2.1605666741167646e-16,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 3.240850011175147e-15,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "RNN",
+      "modelo_b": "DistilBETO",
+      "b00": 21,
+      "b10": 115,
+      "p_value": 1.527709304515895e-15,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 2.138793026322253e-14,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "RNN",
+      "modelo_b": "ALBETO",
+      "b00": 20,
+      "b10": 88,
+      "p_value": 1.140271075004485e-10,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 1.4823523975058303e-09,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "LSTM",
+      "modelo_b": "GRU",
+      "b00": 45,
+      "b10": 46,
+      "p_value": 1.0,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 1.0,
+      "significativo_holm": false
+    },
+    {
+      "modelo_a": "LSTM",
+      "modelo_b": "DistilBERT",
+      "b00": 46,
+      "b10": 80,
+      "p_value": 0.0032834609860690426,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 0.03283460986069042,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "LSTM",
+      "modelo_b": "DistilBETO",
+      "b00": 50,
+      "b10": 83,
+      "p_value": 0.005524383307810583,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 0.03867068315467408,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "LSTM",
+      "modelo_b": "ALBETO",
+      "b00": 53,
+      "b10": 60,
+      "p_value": 0.5724598115575816,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 1.0,
+      "significativo_holm": false
+    },
+    {
+      "modelo_a": "GRU",
+      "modelo_b": "DistilBERT",
+      "b00": 46,
+      "b10": 79,
+      "p_value": 0.004207551285491751,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 0.03366041028393401,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "GRU",
+      "modelo_b": "DistilBETO",
+      "b00": 41,
+      "b10": 73,
+      "p_value": 0.003691159562058205,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 0.033220436058523845,
+      "significativo_holm": true
+    },
+    {
+      "modelo_a": "GRU",
+      "modelo_b": "ALBETO",
+      "b00": 50,
+      "b10": 56,
+      "p_value": 0.6272203523314155,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 1.0,
+      "significativo_holm": false
+    },
+    {
+      "modelo_a": "DistilBERT",
+      "modelo_b": "DistilBETO",
+      "b00": 42,
+      "b10": 41,
+      "p_value": 1.0,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 1.0,
+      "significativo_holm": false
+    },
+    {
+      "modelo_a": "DistilBERT",
+      "modelo_b": "ALBETO",
+      "b00": 63,
+      "b10": 36,
+      "p_value": 0.008972548596117702,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 0.05383529157670622,
+      "significativo_holm": false
+    },
+    {
+      "modelo_a": "DistilBETO",
+      "modelo_b": "ALBETO",
+      "b00": 63,
+      "b10": 37,
+      "p_value": 0.01241933065155227,
+      "metodo": "chi2_con_correccion",
+      "p_holm": 0.06209665325776135,
+      "significativo_holm": false
+    }
+  ],
+  "mcnemar_por_semilla": {
+    "42": [
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "LSTM",
+        "b00": 20,
+        "b10": 81,
+        "p_value": 2.3692931662846902e-09,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 2.606222482913159e-08,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "GRU",
+        "b00": 17,
+        "b10": 79,
+        "p_value": 4.791464048427674e-10,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 5.749756858113209e-09,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "DistilBERT",
+        "b00": 18,
+        "b10": 113,
+        "p_value": 2.1605666741167646e-16,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 3.240850011175147e-15,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "DistilBETO",
+        "b00": 21,
+        "b10": 115,
+        "p_value": 1.527709304515895e-15,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 2.138793026322253e-14,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "ALBETO",
+        "b00": 20,
+        "b10": 88,
+        "p_value": 1.140271075004485e-10,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.4823523975058303e-09,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "GRU",
+        "b00": 45,
+        "b10": 46,
+        "p_value": 1.0,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "DistilBERT",
+        "b00": 46,
+        "b10": 80,
+        "p_value": 0.0032834609860690426,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.03283460986069042,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "DistilBETO",
+        "b00": 50,
+        "b10": 83,
+        "p_value": 0.005524383307810583,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.03867068315467408,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "ALBETO",
+        "b00": 53,
+        "b10": 60,
+        "p_value": 0.5724598115575816,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "DistilBERT",
+        "b00": 46,
+        "b10": 79,
+        "p_value": 0.004207551285491751,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.03366041028393401,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "DistilBETO",
+        "b00": 41,
+        "b10": 73,
+        "p_value": 0.003691159562058205,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.033220436058523845,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "ALBETO",
+        "b00": 50,
+        "b10": 56,
+        "p_value": 0.6272203523314155,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "DistilBERT",
+        "modelo_b": "DistilBETO",
+        "b00": 42,
+        "b10": 41,
+        "p_value": 1.0,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "DistilBERT",
+        "modelo_b": "ALBETO",
+        "b00": 63,
+        "b10": 36,
+        "p_value": 0.008972548596117702,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.05383529157670622,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "DistilBETO",
+        "modelo_b": "ALBETO",
+        "b00": 63,
+        "b10": 37,
+        "p_value": 0.01241933065155227,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.06209665325776135,
+        "significativo_holm": false
+      }
+    ],
+    "1337": [
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "LSTM",
+        "b00": 22,
+        "b10": 58,
+        "p_value": 9.111162110385754e-05,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.001002227832142433,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "GRU",
+        "b00": 23,
+        "b10": 64,
+        "p_value": 1.7992417668314007e-05,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.00021590901201976807,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "DistilBERT",
+        "b00": 32,
+        "b10": 91,
+        "p_value": 1.69800136453665e-07,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 2.37720191035131e-06,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "DistilBETO",
+        "b00": 26,
+        "b10": 97,
+        "p_value": 2.760092338374533e-10,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 4.1401385075617994e-09,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "ALBETO",
+        "b00": 27,
+        "b10": 75,
+        "p_value": 3.2604142082421435e-06,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 4.238538470714787e-05,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "GRU",
+        "b00": 31,
+        "b10": 36,
+        "p_value": 0.6250698391291288,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "DistilBERT",
+        "b00": 44,
+        "b10": 67,
+        "p_value": 0.03678452322577587,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.2574916625804311,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "DistilBETO",
+        "b00": 42,
+        "b10": 77,
+        "p_value": 0.00182841129392492,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.0182841129392492,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "ALBETO",
+        "b00": 33,
+        "b10": 45,
+        "p_value": 0.21294627515559753,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "DistilBERT",
+        "b00": 43,
+        "b10": 61,
+        "p_value": 0.09551696030594439,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.5731017618356664,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "DistilBETO",
+        "b00": 40,
+        "b10": 70,
+        "p_value": 0.0056915552846872955,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.05122399756218566,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "ALBETO",
+        "b00": 31,
+        "b10": 38,
+        "p_value": 0.4701007598741287,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "DistilBERT",
+        "modelo_b": "DistilBETO",
+        "b00": 47,
+        "b10": 59,
+        "p_value": 0.2853336023493621,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "DistilBERT",
+        "modelo_b": "ALBETO",
+        "b00": 48,
+        "b10": 37,
+        "p_value": 0.27807568662088195,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "DistilBETO",
+        "modelo_b": "ALBETO",
+        "b00": 64,
+        "b10": 41,
+        "p_value": 0.03179486110380598,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.2543588888304478,
+        "significativo_holm": false
+      }
+    ],
+    "2026": [
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "LSTM",
+        "b00": 39,
+        "b10": 41,
+        "p_value": 0.910979292510634,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "GRU",
+        "b00": 34,
+        "b10": 61,
+        "p_value": 0.007640794824709996,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.05348556377296997,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "DistilBERT",
+        "b00": 48,
+        "b10": 82,
+        "p_value": 0.003800152373455722,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.0342013713611015,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "DistilBETO",
+        "b00": 40,
+        "b10": 115,
+        "p_value": 2.784502070943533e-09,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 3.898302899320946e-08,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "RNN",
+        "modelo_b": "ALBETO",
+        "b00": 40,
+        "b10": 64,
+        "p_value": 0.024112274563005354,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.14467364737803212,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "GRU",
+        "b00": 25,
+        "b10": 50,
+        "p_value": 0.005583616806378756,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.04466893445103005,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "DistilBERT",
+        "b00": 39,
+        "b10": 71,
+        "p_value": 0.0031192595342575914,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.031192595342575916,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "DistilBETO",
+        "b00": 28,
+        "b10": 101,
+        "p_value": 2.3089153638870897e-10,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 3.4633730458306345e-09,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "LSTM",
+        "modelo_b": "ALBETO",
+        "b00": 33,
+        "b10": 55,
+        "p_value": 0.02518146440445963,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.14467364737803212,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "DistilBERT",
+        "b00": 55,
+        "b10": 62,
+        "p_value": 0.5790997419539188,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "DistilBETO",
+        "b00": 37,
+        "b10": 85,
+        "p_value": 2.0888084684383208e-05,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.0002506570162125985,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "GRU",
+        "modelo_b": "ALBETO",
+        "b00": 46,
+        "b10": 43,
+        "p_value": 0.8321073651069549,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "DistilBERT",
+        "modelo_b": "DistilBETO",
+        "b00": 32,
+        "b10": 73,
+        "p_value": 9.477225139792301e-05,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 0.001042494765377153,
+        "significativo_holm": true
+      },
+      {
+        "modelo_a": "DistilBERT",
+        "modelo_b": "ALBETO",
+        "b00": 56,
+        "b10": 46,
+        "p_value": 0.37285793639518305,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 1.0,
+        "significativo_holm": false
+      },
+      {
+        "modelo_a": "DistilBETO",
+        "modelo_b": "ALBETO",
+        "b00": 81,
+        "b10": 30,
+        "p_value": 2.076941295729767e-06,
+        "metodo": "chi2_con_correccion",
+        "p_holm": 2.7000236844486974e-05,
+        "significativo_holm": true
+      }
+    ]
+  },
+  "mcnemar_semillas_significativas_holm": {
+    "RNN vs LSTM": 2,
+    "RNN vs GRU": 2,
+    "RNN vs DistilBERT": 3,
+    "RNN vs DistilBETO": 3,
+    "RNN vs ALBETO": 2,
+    "LSTM vs GRU": 1,
+    "LSTM vs DistilBERT": 2,
+    "LSTM vs DistilBETO": 3,
+    "LSTM vs ALBETO": 0,
+    "GRU vs DistilBERT": 1,
+    "GRU vs DistilBETO": 2,
+    "GRU vs ALBETO": 0,
+    "DistilBERT vs DistilBETO": 1,
+    "DistilBERT vs ALBETO": 0,
+    "DistilBETO vs ALBETO": 1
+  }
+}

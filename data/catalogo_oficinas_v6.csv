@@ -1,0 +1,36 @@
+﻿clase_id,clase_nombre,alias_fuente,padre,nivel,n_real_plan,n_real_observado,n_sintetico_objetivo,no_validable_con_datos_reales,hash_catalogo
+C01,Rectoría,Rectoria,,1,77,77,450,False,08b36f74b9de7a49b0c6a345d0c592c7
+C02,Talento Humano,Talento Humano,Vicerrectoría Administrativa,3,76,76,450,False,b4d186a4448899b929c3991d679c08f7
+C03,Vicerrectoría Administrativa,Vicerrectoria Administrativo,Rectoría,2,62,62,450,False,efa137a3ca1de303e61159de75d19e84
+C04,Contratación,Contratacion,Vicerrectoría Administrativa,3,46,46,400,False,a480d2cce4c04774fa0a805b525ab039
+C05,Vicerrectoría Académica,Vicerrectoria Academica,Rectoría,2,40,40,373,False,46be029e2d900f790e6e5af01abfda38
+C06,Logística de Eventos,logisticaeventos,Vicerrectoría Administrativa,3,30,30,323,False,4c8c96ca9aadeb235c22f0fbb0d18ac7
+C07,Facultad de Ingeniería y Ciencias Básicas,Facultad De Ingenieria Y Ciencias Basicas,Vicerrectoría Académica,3,27,27,306,False,7e81787305ee9e03a67ce4c3805eca7b
+C08,Registro y Control Académico,Registro y Control Academico,Vicerrectoría Académica,3,22,22,276,False,f510ac7efe052c7a2996ac7f7e1b5380
+C09,Consejo Académico,Consejo Academico,Rectoría,2,22,22,276,False,08893172bb8713d35e6558d5801d701a
+C10,Tesorería,Tesoreria,Vicerrectoría Administrativa,3,18,18,250,False,784df278006e3552b3b707d81f1b8ead
+C11,Ventanilla Única,Ventanilla Unica,Vicerrectoría Académica,3,15,15,228,False,f385f04781b52ddbff3812520ef39530
+C12,Centro de Investigación,Centro De Investigacion,Rectoría,2,13,13,213,False,ab9d8d8d2bd5598315f5d4cdacdeebdb
+C13,Bienestar Universitario,Bienestar Universitario,Vicerrectoría Académica,3,13,13,213,False,97bfe30332a4a2725ca124efa306a84c
+C14,"Facultad de Administración, Ciencias Económicas y Contables",Facultad De Administracion Ciencias Economicas Y Contables,Vicerrectoría Académica,3,12,12,204,False,4d0b90cc55d89e8b9d02e51c46a58aac
+C15,Consejo Directivo,Consejo Directivo,Rectoría,2,7,7,156,False,d40cef1731c7258170a04667be86a05b
+C16,Facultad TIC,Facultad TIC,Vicerrectoría Académica,3,7,7,156,False,316c8dd0ac5b445aa9ebf23946ec55eb
+C17,Planeación,Planeacion,Rectoría,2,5,5,150,False,41beabbefbfb4ba0ced48dc2487b01c9
+C18,Jardín Botánico,Jardin Botanico,Vicerrectoría Administrativa,3,5,5,150,False,450321270403174a367d508cc0ee6d56
+C19,Secretaría Ejecutiva,Secretaria Ejecutiva,Rectoría,2,4,4,150,False,10ecc35d9c3fb444f457e18c59c7bd12
+C20,Internacionalización,Internacionalizacion,Rectoría,2,4,4,150,False,ef210a708df37ca425ee5495109424af
+C21,Presupuesto,Presupuesto,Rectoría,2,3,3,150,False,e21a8c5c0a68237062fbbc58946a2ff3
+C22,Control Interno,Control Interno,Rectoría,2,3,3,150,False,5ce54d9ee22bc5a39dc2481d2606f91e
+C23,Administración de Empresas (Mocoa),Administracion De Empresas Mocoa,Vicerrectoría Académica,3,2,2,150,False,bc3fb408e88119cab9c9476be4cbff71
+C24,Admisiones,Admisiones,Vicerrectoría Académica,3,4,4,150,False,53e670ffa89aacef3bb49394b465a5fa
+C25,Atención al Usuario,Atencion Al Usuario,Vicerrectoría Académica,3,2,2,150,False,672f6eb30a73c3e4ff5ad97857cdb35a
+C26,Archivo Central,Archivo Central,Vicerrectoría Administrativa,3,1,1,150,False,ff89828944140133ac140cde8c4e50e1
+C27,Biblioteca,Biblioteca,Vicerrectoría Académica,3,1,1,150,False,10552180b9baddd398dd0051aeea6661
+C28,Comunicaciones,Comunicaciones,Vicerrectoría Administrativa,3,1,1,150,False,3b4a637e9c6358d86f08cebeface313b
+C29,Recursos Físicos y Mantenimiento,Recursos Fisicos Y Mantenimiento,Vicerrectoría Administrativa,3,1,1,150,False,8c2a802195d4eb5f4f08df638f0a794b
+C30,Apoyo Psicosocial,,Vicerrectoría Académica,3,0,0,150,True,493dab4d2e9ddf54345b941021b078e1
+C31,Articulación,,Vicerrectoría Académica,3,0,0,150,True,44693df421ed0f2604f3f0794c9b1c3d
+C32,Egresados,,Vicerrectoría Académica,3,0,0,150,True,a4eae5e5e2a0acdcbf3257480887704e
+C33,Moodle,,Vicerrectoría Académica,3,0,0,150,True,f2254052ff73c7261e932783f0f732bc
+C34,Posgrados,,Vicerrectoría Académica,3,0,0,150,True,3f9fe4d649d5bdbe68444a324cd7beb8
+C35,Gratuidad,,Vicerrectoría Académica,3,0,0,150,True,2e29d8a37393aa4082816f99b2ce3b01
